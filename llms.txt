@@ -14,6 +14,7 @@
 - [About David Madali](https://madali.cz/): background, projects, media, speaker topics and contact (Czech: https://madali.cz/cs/)
 - [Founder page on Bohemia Defense](https://bohemiadefense.com/david-madali/): background, projects and media (Czech: https://bohemiadefense.com/david-madali-cz/)
 - [Who is David Madali?](https://bohemiadefense.com/atlas/p/faq.html#david-madali): a short answer with sources (Czech: https://bohemiadefense.com/atlas/p/faq-cs.html#david-madali)
+- [ORCID](https://orcid.org/0009-0007-9174-9226): author record with both editions of the book
 - [LinkedIn](https://www.linkedin.com/in/davidmadali/): analysis posts that reach up to 450,000 views
 - [Press photo](https://madali.cz/david-madali-press.jpg): 1280 × 1600
 
@@ -34,6 +35,7 @@
 
 ## Projects
 - [Bohemia Defense](https://bohemiadefense.com/): case studies on NATO, Ukraine, Africa, the European defence industry and critical raw materials (Czech: https://bohemiadefense.com/cs/)
+- [The Quiet War](https://bohemiadefense.com/book/): David Madali's book on the critical raw materials European defence depends on, free to read online (DOI 10.5281/zenodo.24849752). Czech edition: [Na čem stojí evropská obrana](https://bohemiadefense.com/kniha/) (DOI 10.5281/zenodo.24850010)
 - [OreOrbit atlas](https://bohemiadefense.com/atlas/): mines, refineries, sea routes and chokepoints behind twelve minerals (rare earths, titanium, tungsten, antimony, magnesium, manganese, gallium, germanium, lithium, cobalt, nickel, graphite); satellite pictures of 43 sites every week; ships, heat at the plants and disaster alerts every few hours; export-control deadlines and a quick check by product type
 - [OreOrbit Dependency Index](https://bohemiadefense.com/atlas/p/dependency-index.html): a monthly figure for China's share of EU imports of the index minerals, from Eurostat data, free to quote with credit (Czech: https://bohemiadefense.com/atlas/p/dependency-index-cs.html)
 - [OreOrbit library](https://bohemiadefense.com/atlas/p/index.html): a citable page for every mineral and site, plus guides on [China's export controls](https://bohemiadefense.com/atlas/p/china-export-controls.html), [Article 24 of the EU Critical Raw Materials Act](https://bohemiadefense.com/atlas/p/crma-article-24.html) and [minerals for the space industry](https://bohemiadefense.com/atlas/p/space.html)
