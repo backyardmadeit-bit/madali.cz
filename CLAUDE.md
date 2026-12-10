@@ -24,8 +24,8 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
 | `fonts/` | Hanken Grotesk and DM Mono as self-hosted woff2, with their OFL licences |
 | `david-madali.jpg` (600×750), `david-madali-square.jpg` (800), `david-madali-press.jpg` (1280×1600) | Portraits. The press photo is the download in "Speaking and media". |
 | `og-david-madali-2026-11.jpg` | The share image (1200×630) |
-| `oreorbit-2026-11-28.jpg` | Atlas screenshot (1600×1000) in the Work section, live look since atlas build 80. A new look means a new filename. |
-| `og-david-madali.jpg`, `oreorbit.jpg`, `oreorbit-2026-11.jpg` | Older versions. They stay for old links and caches; nothing on the page uses them. |
+| `oreorbit-2026-12-10.jpg` | Atlas screenshot (1600×1000) in the Work section, live look since atlas build 94. A new look means a new filename. bohemiadefense.com hotlinks it. |
+| `og-david-madali.jpg`, `oreorbit.jpg`, `oreorbit-2026-11.jpg`, `oreorbit-2026-11-28.jpg` | Older versions. They stay for old links and caches; nothing on the page uses them. |
 
 ## Inside each page, top to bottom
 1. **`<head>`:**
@@ -43,7 +43,7 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
    The Organization and the WebApplication use the same `@id`s as bohemiadefense.com, so search engines treat them as one entity. Keep their facts aligned with the site-wide JSON-LD there: `docs/wordpress/jsonld-sitewide.html` in `oreorbit-updater`.
 3. **Inline `<style>`.**
 4. **Content:**
-   - **hero:** the name, mineral buttons (`data-m`, `--c`, `title`), `#readout` and the `#globe` canvas. The `#sound` pill is off by default and remembered in `localStorage` (`madali-sound`). The notes are generated in the browser.
+   - **hero:** centred name, the brand line "Every rocket was once a rock." (English on both pages), intro, a large globe, then mineral buttons (`data-m`, `--c`, `title`), `#readout` and the `#globe` canvas. The `#sound` pill is off by default and remembered in `localStorage` (`madali-sound`). The notes are generated in the browser.
    - **Work:** two project cards. OreOrbit shows the atlas screenshot; Bohemia Defense shows an inline SVG dot picture.
    - **In the press**
    - **Path**
