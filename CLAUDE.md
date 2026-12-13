@@ -43,7 +43,7 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
    The Organization and the WebApplication use the same `@id`s as bohemiadefense.com, so search engines treat them as one entity. Keep their facts aligned with the site-wide JSON-LD there: `docs/wordpress/jsonld-sitewide.html` in `oreorbit-updater`.
 3. **Inline `<style>`.**
 4. **Content:**
-   - **hero:** centred name, the brand line "Every rocket was once a rock." (English on both pages), intro, a large globe, then mineral buttons (`data-m`, `--c`, `title`), `#readout` and the `#globe` canvas. The `#sound` pill is off by default and remembered in `localStorage` (`madali-sound`). The notes are generated in the browser.
+   - **hero:** centred name, the brand line "Every rocket was once a rock." (Czech page: „Každá raketa začíná v dole.“, its own share image), intro, a large globe, then mineral buttons (`data-m`, `--c`, `title`), `#readout` and the `#globe` canvas. The `#sound` pill is off by default and remembered in `localStorage` (`madali-sound`). The notes are generated in the browser.
    - **Work:** two project cards. OreOrbit shows the atlas screenshot; Bohemia Defense shows an inline SVG dot picture.
    - **In the press**
    - **Path**
