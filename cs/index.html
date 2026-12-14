@@ -517,6 +517,12 @@ main{max-width:none;padding:0}
 .orbit figcaption{position:absolute;left:0;right:0;bottom:0;padding:64px 24px 20px!important;background:linear-gradient(transparent,rgba(5,6,7,.85));font-size:clamp(17px,1.7vw,24px)!important;color:#eceee9!important}
 .orbit-c{margin:10px clamp(20px,4vw,56px) 14px!important}
 @media(max-width:700px){.orbit figure:nth-child(n+2){display:block}}
+/* 14 Dec 2026, audit: six mineral buttons a row, square controls, no status dot */
+.minerals,.hero .minerals{display:grid;grid-template-columns:repeat(6,max-content);justify-content:center}
+@media (min-width:900px){.minerals,.hero .minerals{grid-template-columns:repeat(12,max-content)}}
+.minerals button,.pill{border-radius:0}
+.top{background:rgba(5,6,7,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+#sound i{display:none}
 </style>
 </head>
 <body>
@@ -546,7 +552,7 @@ main{max-width:none;padding:0}
     <h2 id="h-work">Projekty</h2>
     <div>
       <article class="project">
-        <a class="shot" href="https://bohemiadefense.com/atlas/" aria-label="Otevřít OreOrbit"><img src="/oreorbit-2026-12-14.jpg" alt="OreOrbit" width="1600" height="1000" loading="lazy" decoding="async"></a>
+        <a class="shot" href="https://bohemiadefense.com/atlas/" aria-label="Otevřít OreOrbit"><img src="/oreorbit-2026-12-14b.jpg" alt="OreOrbit" width="1600" height="1000" loading="lazy" decoding="async"></a>
         <div>
           <h3>OreOrbit</h3>
           <p class="role mono">Autor, 2026</p>
@@ -716,7 +722,7 @@ main{max-width:none;padding:0}
   function fmt(v, pos, neg) { return Math.abs(v).toFixed(2) + "° " + (v >= 0 ? pos : neg); }
   function show(i) {
     if (i < 0) {
-      read.innerHTML = pick ? "<strong>" + L.minerals[pick] + "</strong><span class='mono'>" + D.sites.filter(s => s[1] === pick).length + " " + L.sites + "</span>" : "<span>" + L.hover + "</span>";
+      read.innerHTML = pick ? "<strong>" + L.minerals[pick] + "</strong><span class='mono'>" + D.sites.filter(s => s[1] === pick).length + " " + L.sites + "</span>" : "<span>" + (matchMedia("(pointer: coarse)").matches ? "Klepněte na lokalitu a\u00a0uvidíte detail." : L.hover) + "</span>";
       return;
     }
     const s = D.sites[i];
