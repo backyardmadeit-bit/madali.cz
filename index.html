@@ -39,7 +39,7 @@
    "mainEntity": {
     "@id": "https://madali.cz/#person"
    },
-   "dateModified": "2026-12-07"
+   "dateModified": "2026-12-14"
   },
   {
    "@type": "Person",
@@ -498,6 +498,8 @@ footer{max-width:1440px;margin:0 auto;padding:28px clamp(20px,4vw,48px) calc(36p
 .hero .minerals{order:2;justify-content:center;margin:20px 0 0}
 .hero .readout{order:3}
 @media (min-width:861px){.hero .globe{height:min(60vh,600px);overflow:hidden;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}.hero .globe .hint{display:none}}
+.orbit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin:0}.orbit figure{margin:0;position:relative}.orbit img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}.orbit figcaption{padding:12px 16px 0;font-size:15px;color:#a3aaae}.orbit-c{margin:10px 16px 0;font-size:13px;color:#6f777c;text-align:right}@media(max-width:700px){.orbit{grid-template-columns:1fr}.orbit figure:nth-child(n+2){display:none}}
+.kit-more summary{cursor:pointer;padding:12px 0;text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -522,6 +524,7 @@ footer{max-width:1440px;margin:0 auto;padding:28px clamp(20px,4vw,48px) calc(36p
   </div>
 </section>
 <main>
+  <div class="orbit"><figure><img src="/orbit-bayan-obo-2026-12.jpg" alt="Bayan Obo, China. Rare earths." width="700" height="700" loading="lazy" decoding="async"><figcaption>Bayan Obo, China. Rare earths.</figcaption></figure><figure><img src="/orbit-mittersill-2026-12.jpg" alt="Mittersill, Austria. Tungsten." width="700" height="700" loading="lazy" decoding="async"><figcaption>Mittersill, Austria. Tungsten.</figcaption></figure><figure><img src="/orbit-mountain-pass-2026-12.jpg" alt="Mountain Pass, United States. Rare earths." width="700" height="700" loading="lazy" decoding="async"><figcaption>Mountain Pass, United States. Rare earths.</figcaption></figure></div><p class="orbit-c">Contains modified Copernicus Sentinel data 2026</p>
   <section class="block" aria-labelledby="h-work">
     <h2 id="h-work">Work</h2>
     <div>
@@ -530,7 +533,7 @@ footer{max-width:1440px;margin:0 auto;padding:28px clamp(20px,4vw,48px) calc(36p
         <div>
           <h3>OreOrbit</h3>
           <p class="role mono">Creator, 2026</p>
-          <p>A free, live atlas of the mines, refineries, sea routes and chokepoints behind the twelve minerals Europe's defence and space industries depend on. Satellite pictures of 43 sites update every week; ships, heat at the plants and disaster alerts every few hours.</p>
+          <p>A live atlas of the minerals behind Europe’s defence.</p>
           <a class="go" href="https://bohemiadefense.com/atlas/">Open OreOrbit</a>
         </div>
       </article>
@@ -539,7 +542,7 @@ footer{max-width:1440px;margin:0 auto;padding:28px clamp(20px,4vw,48px) calc(36p
         <div>
           <h3>Bohemia Defense</h3>
           <p class="role mono">Founder, since 2024</p>
-          <p>Independent analysis of Europe's defence industry, security and foreign policy, with case studies on NATO, Ukraine and Africa.</p>
+          <p>Independent analysis of Europe’s defence industry.</p>
           <a class="go" href="https://bohemiadefense.com/">Read Bohemia Defense</a>
         </div>
       </article>
@@ -548,7 +551,7 @@ footer{max-width:1440px;margin:0 auto;padding:28px clamp(20px,4vw,48px) calc(36p
         <div>
           <h3>The Quiet War</h3>
           <p class="role mono">Author, 2026</p>
-          <p>A book on the critical raw materials European defence depends on, who controls them and what Europe can do about it. Free to read online. Czech edition: Na čem stojí evropská obrana.</p>
+          <p>A book on who controls Europe’s critical raw materials. Free to read.</p>
           <a class="go" href="https://bohemiadefense.com/book/">Read the book</a>
         </div>
       </article>
@@ -580,7 +583,7 @@ footer{max-width:1440px;margin:0 auto;padding:28px clamp(20px,4vw,48px) calc(36p
     <h2 id="h-speak">Speaking and media</h2>
     <div>
       <p class="kit-lede">For conferences, podcasts, panels and interviews on critical raw materials, Europe&#x27;s defence industry and the space economy.</p>
-      <div class="kit-grid">
+      <details class="kit-more"><summary>Topics and bios</summary><div class="kit-grid">
         <div><h3>Topics</h3><ul class="kit-list"><li>Europe&#x27;s defence runs on twelve minerals: where the dependency really sits</li><li>Export controls as a weapon: what China&#x27;s licensing means for European factories</li><li>Watching supply chains from orbit: satellites, ships and open data</li><li>Central Europe&#x27;s defence-industry boom and its raw-material bottlenecks</li></ul></div>
         <div><h3>Media</h3><ul class="kit-list"><li>BBC News Chinese, July 2025: quoted as an analyst on the security of the Taiwanese vice-president&#x27;s visit to Prague<a href="https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad" rel="noopener">Read</a></li><li>OreOrbit Dependency Index: a monthly figure, free to quote with credit<a href="https://bohemiadefense.com/atlas/p/dependency-index.html" rel="noopener">Open</a></li></ul></div>
       </div>
@@ -588,6 +591,7 @@ footer{max-width:1440px;margin:0 auto;padding:28px clamp(20px,4vw,48px) calc(36p
         <div><h3>Short bio</h3><p id="bio-s">David Madali is a Prague-based analyst of the defence industry, critical raw materials and the space economy. He founded Bohemia Defense and built OreOrbit, an open atlas of the minerals behind Europe&#x27;s defence. BBC News has quoted him as an analyst.</p><button class="pill kit-copy" type="button" data-t="bio-s" data-c="Copied"><span>Copy</span></button></div>
         <div><h3>Long bio</h3><p id="bio-l">David Madali is a Prague-based analyst of the defence industry, critical raw materials and the space economy. In 2024 he founded Bohemia Defense, an independent analysis project on Europe&#x27;s defence industry, security and foreign policy. In 2026 he built OreOrbit, a free, live atlas of the mines, refineries and sea routes behind the twelve minerals Europe&#x27;s defence depends on, and its monthly Dependency Index. BBC News Chinese has quoted him as an analyst. His background is in economics, economic diplomacy at the Czech Ministry of Foreign Affairs and export consulting at CzechTrade, where he set up a cluster of 12 security-industry companies.</p><button class="pill kit-copy" type="button" data-t="bio-l" data-c="Copied"><span>Copy</span></button></div>
       </div>
+      </details>
       <div class="kit-photos"><a class="pill kit-dl" href="/david-madali-press.jpg" download>Press photo, 1280 × 1600</a><a class="pill kit-dl" href="/david-madali-square.jpg" download>Square, 800 × 800</a></div>
       <p class="kit-book">To invite David, write to <a href="mailto:david@madali.cz?subject=Invitation">david@madali.cz</a> or <a href="https://calendly.com/david-madali/30min" target="_blank" rel="noopener">pick a date</a></p>
     </div>
