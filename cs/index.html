@@ -441,8 +441,9 @@ main{max-width:1440px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
 .wordmark{position:relative;display:block;aspect-ratio:16/10;border-radius:14px;border:1px solid var(--rule);background:#0a0d0f;overflow:hidden;text-decoration:none}
 .wordmark svg{position:absolute;inset:0;width:100%;height:100%}
 .wordmark span{position:absolute;left:clamp(16px,2.4vw,28px);bottom:clamp(14px,2vw,24px);font-size:clamp(24px,2.8vw,38px);font-weight:300;letter-spacing:-.04em;color:var(--paper)}
-.press{max-width:52ch}
-.press p{margin:0 0 10px;font-size:clamp(20px,2vw,26px);line-height:1.4;letter-spacing:-.01em}
+.press{max-width:none}.press p{max-width:32ch}.press .meta{margin-top:18px}
+.latest li.pic{grid-template-columns:200px 120px minmax(0,1fr);align-items:center}.latest a.th img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:left}@media (max-width:900px){.latest li.pic{grid-template-columns:minmax(0,1fr)}.latest a.th{margin-bottom:10px}}
+.press p{margin:0 0 10px;font-size:clamp(22px,2.8vw,38px);line-height:1.3;letter-spacing:-.01em}
 .press .meta{color:var(--faint);margin-bottom:14px}
 ol.path{list-style:none;margin:0;padding:0}
 ol.path li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;padding:14px 0;border-top:1px solid var(--rule)}
@@ -575,7 +576,7 @@ main{max-width:none;padding:0}
         <div>
           <h3>Na čem stojí evropská obrana</h3>
           <p class="role mono">Autor, 2026</p>
-          <p>Kniha o tom, kdo ovládá kritické suroviny pro Evropu. Zdarma.</p>
+          <p>Kniha o&nbsp;tom, kdo ovládá kritické suroviny pro Evropu. Zdarma.</p>
           <a class="go" href="https://bohemiadefense.com/kniha/">Číst knihu</a>
         </div>
       </article>
@@ -594,6 +595,7 @@ main{max-width:none;padding:0}
     <div class="press">
       <p>&bdquo;David Madali pro nás připravil přehled deseti českých firem z&nbsp;obranného a&nbsp;kosmického průmyslu, kde by naše technologie mohla najít uplatnění, včetně postupu, jak je oslovit, a&nbsp;zprostředkoval kontakt na oborové sdružení. Pracoval rychle, věcně a&nbsp;s&nbsp;dobrou znalostí oboru.&ldquo;</p>
       <div class="meta mono">Prof. RNDr. Dalibor Štys, CSc., Spectral Spaces s.r.o., 2026</div>
+      <div class="meta mono"><a href="https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad" target="_blank" rel="noopener">Citován v&nbsp;BBC News</a></div>
     </div>
   </section>
   <section class="block" aria-labelledby="h-path">
@@ -817,7 +819,7 @@ ooHit("madali:cs");
 document.querySelectorAll(".kit-copy").forEach(function(b){b.addEventListener("click",function(){var t=document.getElementById(b.getAttribute("data-t")).textContent,sp=b.querySelector("span"),o=sp.textContent;var d=function(){sp.textContent=b.getAttribute("data-c");setTimeout(function(){sp.textContent=o;},2000);};ooHit("act:bio-copy");if(navigator.clipboard)navigator.clipboard.writeText(t).then(d,function(){});else d();});});
 document.querySelectorAll(".kit-dl").forEach(function(a){a.addEventListener("click",function(){ooHit("act:press-photo");});});
 var box=document.getElementById("latest"),ul=box&&box.querySelector(".latest");
-if(ul)fetch("https://bohemiadefense.com/wp-json/wp/v2/posts?per_page=30&_fields=link,title,date,excerpt").then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(ps){function isCz(p){var d=document.createElement("div");d.innerHTML=((p.title&&p.title.rendered)||"")+" "+((p.excerpt&&p.excerpt.rendered)||"");return (d.textContent.match(/[áčďěéíňřšťůúýž]/gi)||[]).length>=5;}ps=(ps||[]).filter(function(p){return isCz(p)===true;}).slice(0,3);if(!ps.length)return;var tmp=document.createElement("div");ps.forEach(function(p){var li=document.createElement("li"),t=document.createElement("time"),a=document.createElement("a");t.className="mono";t.textContent=new Date(p.date).toLocaleDateString("cs-CZ",{day:"numeric",month:"short",year:"numeric"});tmp.innerHTML=(p.title&&p.title.rendered)||"";a.textContent=tmp.textContent;a.href=p.link;li.appendChild(t);li.appendChild(a);ul.appendChild(li);});box.hidden=false;}).catch(function(){});
+if(ul)fetch("https://bohemiadefense.com/wp-json/wp/v2/posts?per_page=30&_embed=wp:featuredmedia&_fields=link,title,date,excerpt,_links,_embedded").then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(ps){function isCz(p){var d=document.createElement("div");d.innerHTML=((p.title&&p.title.rendered)||"")+" "+((p.excerpt&&p.excerpt.rendered)||"");return (d.textContent.match(/[áčďěéíňřšťůúýž]/gi)||[]).length>=5;}ps=(ps||[]).filter(function(p){return isCz(p)===true;}).slice(0,3);if(!ps.length)return;var tmp=document.createElement("div");ps.forEach(function(p){var li=document.createElement("li"),t=document.createElement("time"),a=document.createElement("a");t.className="mono";t.textContent=new Date(p.date).toLocaleDateString("cs-CZ",{day:"numeric",month:"short",year:"numeric"});tmp.innerHTML=(p.title&&p.title.rendered)||"";a.textContent=tmp.textContent;a.href=p.link;var m=((p._embedded||{})["wp:featuredmedia"]||[])[0],z=((m||{}).media_details||{}).sizes||{},src=(z.medium_large||z.medium||{}).source_url||(m||{}).source_url;if(src){var th=document.createElement("a"),im=document.createElement("img");th.href=p.link;th.tabIndex=-1;th.className="th";th.setAttribute("aria-hidden","true");im.src=src;im.alt="";im.loading="lazy";th.appendChild(im);li.appendChild(th);li.className="pic";}li.appendChild(t);li.appendChild(a);ul.appendChild(li);});box.hidden=false;}).catch(function(){});
 })();</script>
 </body>
 </html>
