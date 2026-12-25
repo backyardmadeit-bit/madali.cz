@@ -530,6 +530,10 @@ main{max-width:none;padding:0}
 h2,h3{text-wrap:balance}.kit-bios p{max-width:60ch}.press p{line-height:1.4}
 /* reference, 25 Dec 2026: one line to remember, the rest in body text; quote marks hang so the letters align */
 .press p.q{text-wrap:balance;text-indent:-.42em}.press p.full{max-width:62ch;margin:18px 0 0;font-size:18px;line-height:1.6;letter-spacing:0;color:var(--dim);text-indent:-.42em;text-wrap:pretty}
+/* wide screens, 25 Dec 2026: press and references share a row on the Work grid; top bar and footer use the page's side margin */
+@media (min-width:1000px){.duo{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(20px,3vw,44px);padding:0 clamp(20px,4vw,56px);border-top:1px solid var(--rule)}.duo .block{border-top:0;padding-left:0;padding-right:0;align-content:start}}
+.top,footer{padding-left:clamp(20px,4vw,56px);padding-right:clamp(20px,4vw,56px)}
+footer{max-width:none}
 </style>
 </head>
 <body>
@@ -588,6 +592,7 @@ h2,h3{text-wrap:balance}.kit-bios p{max-width:60ch}.press p{line-height:1.4}
       </article>
     </div>
   </section>
+  <div class="duo">
   <section class="block" aria-labelledby="h-press">
     <h2 id="h-press">V médiích</h2>
     <div class="press">
@@ -604,6 +609,7 @@ h2,h3{text-wrap:balance}.kit-bios p{max-width:60ch}.press p{line-height:1.4}
       <div class="meta mono">Prof. RNDr. Dalibor Štys, CSc., Spectral Spaces s.r.o., 2026</div>
     </div>
   </section>
+  </div>
   <section class="block" aria-labelledby="h-path">
     <h2 id="h-path">Cesta</h2>
     <ol class="path"><li><time class="mono">2024</time><span>Založil jsem Bohemia Defense.</span></li><li><time class="mono">2025</time><span>Čínská služba BBC News mě citovala jako analytika.</span></li><li><time class="mono">2025–26</time><span>Ekonomická diplomacie na Ministerstvu zahraničních věcí ČR, kancelář hlavního ekonoma.</span></li><li><time class="mono">2026</time><span>Exportní poradenství v CzechTrade; založil jsem Chytrou bezpečnost, klastr 12 firem z bezpečnostního průmyslu.</span></li><li><time class="mono">2026</time><span>Kurzy EUSPA o kosmických technologiích a budování kosmického byznysu. Vytvořil jsem OreOrbit.</span></li></ol>
