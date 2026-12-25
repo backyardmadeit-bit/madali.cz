@@ -40,7 +40,7 @@
    "mainEntity": {
     "@id": "https://madali.cz/#person"
    },
-   "dateModified": "2026-12-22"
+   "dateModified": "2026-12-25"
   },
   {
    "@type": "Person",
@@ -526,6 +526,8 @@ main{max-width:none;padding:0}
 .top{background:rgba(5,6,7,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 #sound i{display:none}
 @media(max-width:760px){.orbit{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.orbit figure{flex:0 0 78%;scroll-snap-align:start}}
+/* typography, 25 Dec 2026: readable line length, no lone last word in a headline */
+h2,h3{text-wrap:balance}.kit-bios p{max-width:60ch}.press p{line-height:1.4}
 </style>
 </head>
 <body>
@@ -540,7 +542,7 @@ main{max-width:none;padding:0}
   <div>
     <h1><span>David</span> <span>Madali</span></h1>
     <p class="claim" lang="en">Every rocket was once a&nbsp;rock.</p>
-    <p class="intro">Prague-based analyst of the defence industry, critical raw materials and the space economy. I&nbsp;founded Bohemia Defense and built OreOrbit, an open atlas of the minerals behind Europe's defence.</p>
+    <p class="intro">Prague-based analyst of the defence industry, critical raw materials and the space economy. I&nbsp;founded Bohemia Defense and built OreOrbit, an open atlas of the minerals behind Europe’s defence.</p>
     <ul class="minerals" aria-label="All minerals"><li><button type="button" data-m="ree" style="--c:#a78bfa" aria-pressed="false" title="Rare earths">Nd<span class="sr"> Rare earths</span></button></li><li><button type="button" data-m="ti" style="--c:#fb923c" aria-pressed="false" title="Titanium">Ti<span class="sr"> Titanium</span></button></li><li><button type="button" data-m="w" style="--c:#facc15" aria-pressed="false" title="Tungsten">W<span class="sr"> Tungsten</span></button></li><li><button type="button" data-m="sb" style="--c:#a9b8cc" aria-pressed="false" title="Antimony">Sb<span class="sr"> Antimony</span></button></li><li><button type="button" data-m="mg" style="--c:#2dd4bf" aria-pressed="false" title="Magnesium">Mg<span class="sr"> Magnesium</span></button></li><li><button type="button" data-m="mn" style="--c:#e879f9" aria-pressed="false" title="Manganese">Mn<span class="sr"> Manganese</span></button></li><li><button type="button" data-m="ga" style="--c:#22d3ee" aria-pressed="false" title="Gallium">Ga<span class="sr"> Gallium</span></button></li><li><button type="button" data-m="ge" style="--c:#4ade80" aria-pressed="false" title="Germanium">Ge<span class="sr"> Germanium</span></button></li><li><button type="button" data-m="li" style="--c:#f472b6" aria-pressed="false" title="Lithium">Li<span class="sr"> Lithium</span></button></li><li><button type="button" data-m="co" style="--c:#60a5fa" aria-pressed="false" title="Cobalt">Co<span class="sr"> Cobalt</span></button></li><li><button type="button" data-m="ni" style="--c:#a3e635" aria-pressed="false" title="Nickel">Ni<span class="sr"> Nickel</span></button></li><li><button type="button" data-m="gr" style="--c:#e4e4e7" aria-pressed="false" title="Graphite">C<span class="sr"> Graphite</span></button></li></ul>
     <div class="readout" id="readout" aria-live="polite"></div>
   </div>
@@ -587,7 +589,7 @@ main{max-width:none;padding:0}
   <section class="block" aria-labelledby="h-press">
     <h2 id="h-press">In the press</h2>
     <div class="press">
-      <p>BBC News Chinese quoted me as an analyst on the security of the Taiwanese vice-president's visit to Prague.</p>
+      <p>BBC News Chinese quoted me as an analyst on the security of the Taiwanese vice-president’s visit to Prague.</p>
       <div class="meta mono">BBC 中文, July 2025</div>
       <a href="https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad" rel="noopener">Read the article</a>
     </div>
@@ -610,14 +612,14 @@ main{max-width:none;padding:0}
   <section class="block kit" aria-labelledby="h-speak" id="speaking">
     <h2 id="h-speak">Speaking and media</h2>
     <div>
-      <p class="kit-lede">For conferences, podcasts, panels and interviews on critical raw materials, Europe&#x27;s defence industry and the space economy.</p>
+      <p class="kit-lede">For conferences, podcasts, panels and interviews on critical raw materials, Europe’s defence industry and the space economy.</p>
       <details class="kit-more"><summary>Topics and bios</summary><div class="kit-grid">
-        <div><h3>Topics</h3><ul class="kit-list"><li>Europe&#x27;s defence runs on twelve minerals: where the dependency really sits</li><li>Export controls as a&nbsp;weapon: what China&#x27;s licensing means for European factories</li><li>Watching supply chains from orbit: satellites, ships and open data</li><li>Central Europe&#x27;s defence-industry boom and its raw-material bottlenecks</li></ul></div>
-        <div><h3>Media</h3><ul class="kit-list"><li>BBC News Chinese, July 2025: quoted as an analyst on the security of the Taiwanese vice-president&#x27;s visit to Prague<a href="https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad" rel="noopener">Read</a></li><li>OreOrbit Dependency Index: a&nbsp;monthly figure, free to quote with credit<a href="https://bohemiadefense.com/atlas/p/dependency-index.html" rel="noopener">Open</a></li></ul></div>
+        <div><h3>Topics</h3><ul class="kit-list"><li>Europe’s defence runs on twelve minerals: where the dependency really sits</li><li>Export controls as a&nbsp;weapon: what China’s licensing means for European factories</li><li>Watching supply chains from orbit: satellites, ships and open data</li><li>Central Europe’s defence-industry boom and its raw-material bottlenecks</li></ul></div>
+        <div><h3>Media</h3><ul class="kit-list"><li>BBC News Chinese, July 2025: quoted as an analyst on the security of the Taiwanese vice-president’s visit to Prague<a href="https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad" rel="noopener">Read</a></li><li>OreOrbit Dependency Index: a&nbsp;monthly figure, free to quote with credit<a href="https://bohemiadefense.com/atlas/p/dependency-index.html" rel="noopener">Open</a></li></ul></div>
       </div>
       <div class="kit-bios">
-        <div><h3>Short bio</h3><p id="bio-s">David Madali is a&nbsp;Prague-based analyst of the defence industry, critical raw materials and the space economy. He founded Bohemia Defense and built OreOrbit, an open atlas of the minerals behind Europe&#x27;s defence. BBC News has quoted him as an analyst.</p><button class="pill kit-copy" type="button" data-t="bio-s" data-c="Copied"><span>Copy</span></button></div>
-        <div><h3>Long bio</h3><p id="bio-l">David Madali is a&nbsp;Prague-based analyst of the defence industry, critical raw materials and the space economy. In 2024 he founded Bohemia Defense, an independent analysis project on Europe&#x27;s defence industry, security and foreign policy. In 2026 he built OreOrbit, a&nbsp;free, live atlas of the mines, refineries and sea routes behind the twelve minerals Europe&#x27;s defence depends on, and its monthly Dependency Index. BBC News Chinese has quoted him as an analyst. His background is in economics, economic diplomacy at the Czech Ministry of Foreign Affairs and export consulting at CzechTrade, where he set up a&nbsp;cluster of 12 security-industry companies.</p><button class="pill kit-copy" type="button" data-t="bio-l" data-c="Copied"><span>Copy</span></button></div>
+        <div><h3>Short bio</h3><p id="bio-s">David Madali is a&nbsp;Prague-based analyst of the defence industry, critical raw materials and the space economy. He founded Bohemia Defense and built OreOrbit, an open atlas of the minerals behind Europe’s defence. BBC News has quoted him as an analyst.</p><button class="pill kit-copy" type="button" data-t="bio-s" data-c="Copied"><span>Copy</span></button></div>
+        <div><h3>Long bio</h3><p id="bio-l">David Madali is a&nbsp;Prague-based analyst of the defence industry, critical raw materials and the space economy. In 2024 he founded Bohemia Defense, an independent analysis project on Europe’s defence industry, security and foreign policy. In 2026 he built OreOrbit, a&nbsp;free, live atlas of the mines, refineries and sea routes behind the twelve minerals Europe’s defence depends on, and its monthly Dependency Index. BBC News Chinese has quoted him as an analyst. His background is in economics, economic diplomacy at the Czech Ministry of Foreign Affairs and export consulting at CzechTrade, where he set up a&nbsp;cluster of 12 security-industry companies.</p><button class="pill kit-copy" type="button" data-t="bio-l" data-c="Copied"><span>Copy</span></button></div>
       </div>
       </details>
       <div class="kit-photos"><a class="pill kit-dl" href="/david-madali-press.jpg" download>Press photo, 1280 × 1600</a><a class="pill kit-dl" href="/david-madali-square.jpg" download>Square, 800 × 800</a></div>

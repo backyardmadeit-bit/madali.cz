@@ -20,6 +20,7 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
 | `llms.txt` | Summary for AI search: expertise, profile links, background, projects, answers with links to the OreOrbit FAQ. English only. |
 | `robots.txt`, `sitemap.xml` | Allow all. The sitemap lists `/` and `/cs/` with hreflang pairs and `lastmod`. |
 | `CNAME` | `madali.cz` |
+| `404.html` | Own page for missing addresses, English and Czech on one page. Same design as the bohemiadefense.com 404. |
 | `_config.yml` | Pages builds this repo with Jekyll (legacy build). The `exclude` list keeps `CLAUDE.md` off the website; without it, the file would be served as `/CLAUDE.html`. Add any new repo-only note to it. |
 | `fonts/` | Hanken Grotesk and DM Mono as self-hosted woff2, with their OFL licences |
 | `david-madali.jpg` (600×750), `david-madali-square.jpg` (800), `david-madali-press.jpg` (1280×1600) | Portraits. The press photo is the download in "Speaking and media". |
