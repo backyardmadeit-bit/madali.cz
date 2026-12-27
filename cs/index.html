@@ -19,11 +19,11 @@
 <meta property="og:title" content="David Madali">
 <meta property="og:description" content="David Madali je pražský analytik obranného průmyslu, kritických surovin a kosmické ekonomiky, zakladatel Bohemia Defense a autor OreOrbit.">
 <meta property="og:url" content="https://madali.cz/cs/">
-<meta property="og:image" content="https://madali.cz/og-david-madali-cs-2026-12b.jpg">
+<meta property="og:image" content="https://madali.cz/og-david-madali-portret-cs-2026-12.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="David Madali. Každá raketa začíná v dole.">
-<meta name="twitter:image" content="https://madali.cz/og-david-madali-cs-2026-12b.jpg">
+<meta name="twitter:image" content="https://madali.cz/og-david-madali-portret-cs-2026-12.jpg">
 <meta property="profile:first_name" content="David">
 <meta property="profile:last_name" content="Madali">
 <meta name="twitter:card" content="summary_large_image">
@@ -40,7 +40,7 @@
    "mainEntity": {
     "@id": "https://madali.cz/#person"
    },
-   "dateModified": "2026-12-26"
+   "dateModified": "2026-12-27"
   },
   {
    "@type": "Person",
@@ -408,7 +408,7 @@ a:hover{color:#fff}
 header.top{position:fixed;left:0;right:0;top:0;z-index:5;display:flex;gap:28px;align-items:center;padding:16px 4vw;background:#050607;border-bottom:1px solid rgba(236,238,233,.2);font-size:15px}
 header.top b{margin-right:auto;font-weight:700}
 header.top a{text-decoration:none;padding:4px 0}
-.scena{min-height:170vh;padding:0 4vw;scroll-margin-top:0}
+.scena{min-height:142vh;padding:0 4vw;scroll-margin-top:0}
 .obsah{position:sticky;top:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center;width:min(40vw,560px);padding:90px 0 40px}
 h1{font-size:clamp(64px,9vw,148px);line-height:.94;letter-spacing:-.025em;font-weight:600}
 h1 span{display:block}
@@ -450,19 +450,19 @@ ul,ol{list-style:none}
 .kit-book{margin-top:22px}
 .pill{font:600 15px "Hanken Grotesk",system-ui,sans-serif;color:inherit;background:none;border:1px solid rgba(236,238,233,.4);padding:9px 16px;cursor:pointer;text-decoration:none;display:inline-block}
 .pill:hover{border-color:#eceee9}
-#kontakt{margin-top:170vh;min-height:130vh}
+#kontakt{margin-top:110vh;min-height:120vh}
 #kontakt .obsah{justify-content:flex-start;padding-top:110px;width:min(62vw,900px)}
 .mail{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-bottom:14px}
 .addr{font-size:clamp(22px,2.2vw,32px);font-weight:600}
 .links{display:flex;flex-wrap:wrap;gap:8px 26px;font-weight:600}
-#kontakt .obsah::before{content:"";position:absolute;top:0;bottom:0;left:-4vw;width:100%;z-index:-1;background:linear-gradient(90deg,rgba(5,6,7,.9) 55%,rgba(5,6,7,0));-webkit-mask-image:linear-gradient(180deg,#000 68%,transparent 92%);mask-image:linear-gradient(180deg,#000 68%,transparent 92%)}
+#kontakt .obsah::before{content:"";position:absolute;top:0;bottom:0;left:-4vw;width:100%;z-index:-1;background:linear-gradient(90deg,rgba(5,6,7,.9) 55%,rgba(5,6,7,0));-webkit-mask-image:linear-gradient(180deg,transparent,#000 110px,#000 68%,transparent 92%);mask-image:linear-gradient(180deg,transparent,#000 110px,#000 68%,transparent 92%)}
 footer{background:#050607;display:flex;flex-wrap:wrap;gap:6px 28px;font:400 13px/1.6 "DM Mono",ui-monospace,monospace;color:#8a8d87;padding:24px 4vw 30px}
 @media (max-width:820px),(orientation:portrait){
  body{font-size:17px}
  header.top{gap:16px;font-size:14px}
  header.top a.skryt{display:none}
  .stin{background:linear-gradient(0deg,rgba(5,6,7,.94),rgba(5,6,7,.82) 30%,rgba(5,6,7,0) 58%)}
- .scena{min-height:122vh}
+ .scena{min-height:128vh}
  .obsah{width:100%;justify-content:flex-end;padding-bottom:34px}
  h1{font-size:clamp(58px,17vw,110px)}
  h2{margin-bottom:12px}
@@ -481,7 +481,7 @@ footer{background:#050607;display:flex;flex-wrap:wrap;gap:6px 28px;font:400 13px
  .path time{margin-right:10px}
  .q{font-size:20px}
  #kontakt{margin-top:105vh;min-height:118vh}
- #kontakt .obsah{width:100vw;margin-left:-4vw;padding:80px 4vw 56px;min-height:0;background:linear-gradient(180deg,rgba(5,6,7,.94) 76%,rgba(5,6,7,0))}
+ #kontakt .obsah{width:100vw;margin-left:-4vw;padding:80px 4vw 56px;min-height:0;background:linear-gradient(180deg,rgba(5,6,7,0),rgba(5,6,7,.94) 70px,rgba(5,6,7,.94) 76%,rgba(5,6,7,0))}
  #kontakt h2{font-size:34px;margin-bottom:10px}
 }
 @media (max-height:520px) and (orientation:landscape){
@@ -494,14 +494,30 @@ footer{background:#050607;display:flex;flex-wrap:wrap;gap:6px 28px;font:400 13px
 .scena .pill{text-shadow:none}
 @media (min-width:821px) and (orientation:landscape){#uvod p{max-width:min(34ch,25vw)}#uvod .claim{max-width:none}#uvod h1{font-size:min(9vw,148px,21vh)}}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+/* první obrazovka: fotka bez rámu, stejná kompozice jako náhled při sdílení */
+#uvod{background:#050607;box-shadow:0 30px 60px 30px #050607}
+#uvod .obsah{text-shadow:0 0 12px rgba(5,6,7,.9)}
+.foto{position:absolute;right:-4vw;top:54px;height:calc(100% - 54px);width:auto;max-width:none;z-index:-1;-webkit-mask-image:linear-gradient(90deg,transparent,rgba(0,0,0,.35) 18%,#000 48%),linear-gradient(180deg,#000 74%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,rgba(0,0,0,.35) 18%,#000 48%),linear-gradient(180deg,#000 74%,transparent);mask-composite:intersect}
+#uvod .obsah{width:auto;margin-right:0;justify-content:center}
+#uvod h1,#uvod p{max-width:min(40vw,560px)}
+@media (max-width:820px),(orientation:portrait){
+ .foto{left:0;right:auto;width:100vw;margin-left:-4vw;height:64%;object-fit:cover;object-position:50% 12%;-webkit-mask-image:linear-gradient(180deg,#000 56%,transparent);mask-image:linear-gradient(180deg,#000 56%,transparent)}
+ #uvod .obsah{justify-content:flex-end}
+ #uvod h1,#uvod p{max-width:none}
+}
+h2,#uvod p{text-wrap:balance}
+@media (orientation:portrait) and (min-width:600px){.stin{background:linear-gradient(0deg,rgba(5,6,7,.94),rgba(5,6,7,.8) 22%,rgba(5,6,7,0) 44%)}}
+@media (orientation:portrait) and (max-height:620px){.foto{height:54%}#uvod h1{font-size:42px;margin-bottom:8px}#uvod p{font-size:15px;margin-bottom:8px}}
+#kontakt{margin-top:45vh}
+@media (max-width:820px),(orientation:portrait){#kontakt{margin-top:35vh}}
 </style>
 </head>
 <body>
 <canvas id="film" aria-hidden="true"></canvas><div class="stin"></div>
 <header class="top"><b>David Madali</b><a class="skryt" href="#oreorbit">OreOrbit</a><a class="skryt" href="#kniha">Kniha</a><a href="#h-path">Cesta</a><a href="#kontakt">Kontakt</a><a href="/" hreflang="en" lang="en">English</a></header>
 <main>
-<section class="scena" id="uvod" data-s="0"><div class="obsah"><h1><span>David</span> <span>Madali</span></h1><p class="claim">Každá raketa začíná v&nbsp;dole.</p><p>Pražský analytik obranného průmyslu, kritických surovin a kosmické ekonomiky.</p></div></section>
-<section class="scena" id="praha" data-s="1"><div class="obsah"><h2>Z&nbsp;Prahy se dívám na&nbsp;celou Evropu.</h2><p>Založil jsem Bohemia Defense a vytvořil OreOrbit, otevřený atlas surovin, na kterých stojí evropská obrana.</p></div></section>
+<section class="scena" id="uvod" data-s="0"><div class="obsah"><img class="foto" src="/david-madali-bw-2026-12.jpg" alt="David Madali" width="1179" height="1579" fetchpriority="high"><h1><span>David</span> <span>Madali</span></h1><p class="claim">Každá raketa začíná v&nbsp;dole.</p><p>Pražský analytik obranného průmyslu, kritických surovin a kosmické ekonomiky.</p></div></section>
+<section class="scena" id="praha" data-s="0"><div class="obsah"><h2>Z&nbsp;Prahy se dívám na&nbsp;celou Evropu.</h2><p>Založil jsem Bohemia Defense a vytvořil OreOrbit, otevřený atlas surovin, na kterých stojí evropská obrana.</p></div></section>
 <section class="scena" id="oreorbit" data-s="2"><div class="obsah"><p class="role mono">Autor, 2026</p><h2>OreOrbit.</h2><p>Živý atlas surovin, na kterých stojí evropská obrana.</p><p class="odkazy"><a class="go" href="https://bohemiadefense.com/atlas/">Otevřít OreOrbit</a></p></div></section>
 <section class="scena" id="kniha" data-s="3"><div class="obsah"><p class="role mono">Autor, 2026</p><h2>Na čem stojí evropská obrana.</h2><p>Kniha o&nbsp;tom, kdo ovládá kritické suroviny pro Evropu. Zdarma ke čtení.</p><p class="odkazy"><a class="go" href="https://bohemiadefense.com/kniha/">Číst knihu</a><a class="go" href="https://books.apple.com/book/id6843178101">Apple Books</a></p></div></section>
 <section class="scena" id="bohemia" data-s="4"><div class="obsah"><p class="role mono">Zakladatel, od roku 2024</p><h2>Bohemia Defense.</h2><p>Nezávislé analýzy evropského obranného průmyslu.</p><p class="odkazy"><a class="go" href="https://bohemiadefense.com/">Číst Bohemia Defense</a></p></div></section>
@@ -556,19 +572,33 @@ footer{background:#050607;display:flex;flex-wrap:wrap;gap:6px 28px;font:400 13px
 <footer><span>David Madali, Praha</span><span class="mono">50.08° N, 14.44° E</span><span>Fotografie Prahy: <a href="https://commons.wikimedia.org/wiki/File:Old_Town_Square_Prague_at_Sunset_(34801174120).jpg">Nan Palmero</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, upraveno. Noční Země: NASA Black Marble 2016.</span></footer>
 
 <script>(()=>{
-const I={"l": {"n": 580, "stopy": [15, 75, 135, 195, 255, 315, 375, 579]}, "p": {"n": 580, "stopy": [15, 75, 135, 195, 255, 315, 375, 579]}}, V='/film/2612/', EN=false, cv=document.getElementById('film'), cx=cv.getContext('2d');
+const I={"l": {"n": 382, "stopy": [15, 15, 85, 145, 205, 265, 265, 381]}, "p": {"n": 382, "stopy": [15, 15, 85, 145, 205, 265, 265, 381]}}, V='/film/2612c/', EN=false, cv=document.getElementById('film'), cx=cv.getContext('2d');
 const klid=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let k, n, cache=new Map(), body=[], cil=0, ted=0, posl=-1, svit=klid?15:0;
+let k, n, cache=new Map(), vadne=new Set(), beha=0, body=[], cil=0, ted=0, posl=-1, svit=klid?15:0;
 const sekce=[...document.querySelectorAll('[data-s]')];
-function url(i){ return V+k+(EN&&i>=136&&i<=254?'-en':'')+'/'+String(i).padStart(4,'0')+'.webp'; }
-function nacti(i){ if(i<0||i>=n) return; let m=cache.get(i); if(m) return m;
-  m=new Image(); m.onload=()=>{posl=-1}; m.src=url(i); if(m.decode) m.decode().catch(()=>{}); cache.set(i,m); return m; }
-function uklid(i){ for(const [j] of cache) if((j<i-24||j>i+52)&&j%12&&!I[k].stopy.includes(j)) cache.delete(j); }
-function rozmer(){ const nk=innerHeight>innerWidth?'p':'l'; if(nk!==k){k=nk;n=I[k].n;cache=new Map();posl=-1}
-  const d=Math.min(devicePixelRatio||1,2), sw=Math.round(cv.clientWidth*d), sh=Math.round(cv.clientHeight*d); if(cv.width!==sw||cv.height!==sh){cv.width=sw;cv.height=sh;posl=-1}
+function url(i){ return V+k+(EN&&i>=86&&i<=204?'-en':'')+'/'+String(i).padStart(4,'0')+'.webp'; }
+function nacti(i){ if(i<0||i>=n||beha>=8||cache.has(i)) return; const u=url(i), M=cache; if(vadne.has(u)) return; M.set(i,null); beha++;
+  fetch(u).then(r=>r.ok?r.blob():Promise.reject()).then(b=>createImageBitmap(b)).then(m=>{ if(M!==cache||!M.has(i)){ m.close(); return; } M.set(i,m); posl=-1; })
+  .catch(()=>{ vadne.add(u); M.delete(i); }).finally(()=>{ beha--; }); }
+let predem='';
+async function prednacti(){ const K=k; if(predem===K||navigator.connection?.saveData) return; predem=K; const videl=new Set();
+  const c=navigator.connection, sit=c?.type; if(sit==='cellular'||/2g|3g/.test(c?.effectiveType||'')) return;
+  for(const krok of (K==='p'&&sit!=='wifi'&&sit!=='ethernet')?[6]:[6,2,1]){ const rada=[]; for(let i=0;i<n;i+=krok) if(!videl.has(i)){ videl.add(i); rada.push(i); }
+    for(let a=0;a<rada.length;a+=4){ if(k!==K) return; await Promise.all(rada.slice(a,a+4).map(i=>fetch(url(i),{priority:'low'}).then(r=>r.blob()).catch(()=>{}))); } } }
+const ostre=new Map();
+function ostry(i){ const u=V+k+'-h'+(EN&&i===I[k].stopy[3]?'-en':'')+'/'+String(i).padStart(4,'0')+'.webp'; let m=ostre.get(u);
+  if(!m){ m=new Image(); m.src=u; if(m.decode) m.decode().catch(()=>{}); ostre.set(u,m); if(ostre.size>4) ostre.delete(ostre.keys().next().value); } return m; }
+function uklid(i){ for(const [j,m] of cache) if((j<i-14||j>i+30)&&!I[k].stopy.includes(j)){ if(m) m.close(); cache.delete(j); } }
+function rozmer(){ const nk=innerHeight>innerWidth?'p':'l'; if(nk!==k){k=nk;n=I[k].n;for(const m of cache.values()) if(m) m.close();cache=new Map();posl=-1;setTimeout(prednacti,1500)}
+  const d=Math.min(devicePixelRatio||1,2), sw=Math.round(cv.clientWidth*d), sh=Math.round(cv.clientHeight*d); if(cv.width!==sw||cv.height!==sh){cv.width=sw;cv.height=sh;posl=-1;cv.dataset.h=''}
   body=[]; const vh=innerHeight; I[k].stopy.forEach(nacti);
-  sekce.forEach(s=>{ const f=I[k].stopy[+s.dataset.s], t=s.getBoundingClientRect().top+scrollY, h=s.offsetHeight;
-    const od=Math.max(0,t-vh*.12), ko=Math.max(od,t+h-vh*1.05); body.push([od,f],[ko,f]); }); posun(); }
+  // film stojí na zastávce, dokud je její text uprostřed obrazovky; u dlouhé sekce po celé její délce
+  const konec=document.documentElement.scrollHeight-vh; let drive=0;
+  sekce.forEach(s=>{ const f=I[k].stopy[+s.dataset.s], r=s.getBoundingClientRect(), t=r.top+scrollY, h=r.height, o=s.querySelector('.obsah');
+    let od, ko;
+    if(!o||h>vh*2){ od=t-vh*.12; ko=t+h-vh*1.3; }
+    else{ od=t-vh*.2; ko=t+h-Math.max(o.offsetHeight,vh)+vh*.12; }
+    od=Math.min(konec,Math.max(drive,od,0)); ko=Math.min(konec,Math.max(od,ko)); drive=ko; body.push([od,f],[ko,f]); }); posun(); }
 function posun(){ const y=scrollY; let f=body[0][1];
   for(let i=0;i<body.length;i++){ const [p,q]=body[i]; if(y>=p){f=q; const d=body[i+1]; if(d&&y<d[0]&&d[0]>p) f=q+(d[1]-q)*(y-p)/(d[0]-p);} }
   if(klid) f=I[k].stopy.reduce((a,b)=>Math.abs(b-f)<Math.abs(a-f)?b:a);
@@ -576,14 +606,17 @@ function posun(){ const y=scrollY; let f=body[0][1];
 let cas=0;
 function kresli(now){
   const dt=cas?Math.min(250,now-cas):16.7; cas=now;
-  ted+= klid||Math.abs(cil-ted)>170 ? cil-ted : (cil-ted)*(1-Math.pow(.82,dt/16.7));
+  ted+= klid||Math.abs(cil-ted)>170 ? cil-ted : (cil-ted)*(1-Math.pow(.87,dt/16.7));
   let i=Math.round(ted); if(scrollY<8&&svit<15){ svit+=.35; i=Math.min(15,Math.round(svit)); ted=i; }
-  nacti(i); for(let j=i+1;j<=i+48;j++) nacti(j); for(let j=i-1;j>=i-12;j--) nacti(j);
-  let m=nacti(i), j=i; while(!(m&&m.complete&&m.naturalWidth)&&j>0&&i-j<80){ m=cache.get(--j); }
-  if(m&&m.complete&&m.naturalWidth&&j!==posl){
-    const s=Math.max(cv.width/m.naturalWidth,cv.height/m.naturalHeight), w=m.naturalWidth*s, h=m.naturalHeight*s;
-    cx.drawImage(m,(cv.width-w)/2,(cv.height-h)*(k==='p'?.08:.2),w,h); posl=j; cv.dataset.f=j; uklid(j); }
+  nacti(i); for(let j=1;j<=30;j++){ nacti(i+j); if(j<=14) nacti(i-j); }
+  let j=-1; for(let d=0;d<90;d++){ if(cache.get(i-d)){ j=i-d; break; } if(cache.get(i+d)){ j=i+d; break; } }
+  if(j>=0&&j!==posl&&(posl<0||Math.abs(j-i)<=Math.abs(posl-i))){ vykresli(cache.get(j)); posl=j; cv.dataset.h=''; cv.dataset.f=j; uklid(i); }
+  const s=I[k].stopy.indexOf(i);
+  if(s>=0&&Math.abs(cil-ted)<.6){ const h=ostry(i); if(h.complete&&h.naturalWidth&&cv.dataset.h!==h.src+cv.width){ vykresli(h,true); cv.dataset.h=h.src+cv.width; posl=i; } }
+  else cv.dataset.h='';
   requestAnimationFrame(kresli); }
+function vykresli(m,ostre_){ const mw=m.naturalWidth||m.width, mh=m.naturalHeight||m.height, s=Math.max(cv.width/mw,cv.height/mh), w=mw*s, h=mh*s;
+  cx.imageSmoothingQuality=ostre_?'high':'low'; cx.drawImage(m,(cv.width-w)/2,(cv.height-h)*(k==='p'?.08:cv.width/cv.height>1.95?0:.2),w,h); }
 addEventListener('scroll',posun,{passive:true}); addEventListener('resize',rozmer);
 addEventListener('load',rozmer); document.fonts.ready.then(rozmer); new ResizeObserver(rozmer).observe(document.body);
 rozmer(); requestAnimationFrame(kresli);
