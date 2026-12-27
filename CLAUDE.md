@@ -17,7 +17,7 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
 | File | What |
 |---|---|
 | `index.html`, `cs/index.html` | The story in EN and CS. Each holds its own head, JSON-LD, CSS and content. |
-| `media/index.html`, `cs/media/index.html` | Topics, media, bios with copy buttons, press photos, latest analysis (loaded from the WordPress REST API), path in full, three mine photos |
+| `media/index.html`, `cs/media/index.html` | Topics, media, bios with copy buttons, press photos, latest analysis (loaded from the WordPress REST API), short reference, path in full, three mine photos |
 | `pribeh/2612a/` | The scene: `pribeh.js` (all motion), `three.min.js`, ore, book covers (EN and CS), Earth textures, Europe at night. Shared by both languages. A changed file means a new folder name, because browsers cache it. |
 | `llms.txt` | Summary for AI search: expertise, profile links, background, projects, answers with links to the OreOrbit FAQ. English only. |
 | `robots.txt`, `sitemap.xml` | Allow all. The sitemap lists `/`, `/cs/`, `/media/` and `/cs/media/` with hreflang pairs and `lastmod`. |
@@ -39,6 +39,8 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
 4. **Content:** nine `<section class="sp">`, one per chapter: `#uvod` (photograph), `#ruda`, `#bohemia`, `#oreorbit`, `#kniha`, `#cesta`, `#media`, `#reference`, `#kontakt`. In each, `.card[data-k]` holds the text. Without JavaScript or WebGL this is an ordinary readable page.
 5. **Scene:** the class `js` on `<html>` fixes the canvas and the texts, and the sections only give the page its height. `pribeh.js` turns scroll into `u` (0 to 8). The same twelve pieces run through the story: the ore breaks into the twelve squares, which become sites on the globe, the row under the book, the path, and the launch from Prague.
    - `size()` measures the texts and fits each chapter to the free space; `wide` puts the text left and the scene right.
+   - The inline head script sets `js` and `wide` before the first paint, with the same condition as `size()`; keep the two in step, or the first screen jumps.
+   - `hlidej()` lowers the canvas resolution when frames are slow and puts it back when that does not help.
    - Tab brings up the chapter that holds the focused link. `prefers-reduced-motion` jumps between chapters.
 6. **Footer:** credits for the Earth images (NASA) and the ore photograph (GeoDIL, CC0).
 7. **Inline script:** the `ooHit("madali:en" | "madali:cs")` counter (`madali:en-media`, `madali:cs-media` on the media pages).

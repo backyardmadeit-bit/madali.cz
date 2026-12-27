@@ -7,22 +7,34 @@ SITES=[[41.8028,109.9736],[35.47861,-115.5325],[-28.86,122.54778],[3.97,103.38],
   'use strict';
   var root = document.documentElement, T = window.THREE, cv = document.getElementById('c'), ren;
   // bez WebGL zůstane stránka obyčejným čitelným textem
-  try { ren = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, powerPreference: 'high-performance' }); } catch (e) { root.classList.remove('js'); return; }
+  try { ren = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, powerPreference: 'high-performance' }); } catch (e) { root.classList.remove('js', 'wide'); return; }
   var klid = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var scene = new T.Scene(), cam = new T.PerspectiveCamera(35, 1, 0.1, 100);
   cam.position.z = 16;
   var W = 0, H = 0, VH = 0, probe = document.getElementById('sonda');
   // H = výška plátna (telefon bez lišty prohlížeče), VH = nejmenší viditelná výška (s lištou): text se nikdy nepřekryje
+  // ostrost scény: začíná naplno, a když zařízení nestíhá, ubere (nejníž na 1 bod obrazu na 1 bod stránky)
+  var ubrat = 1, soucet = 0, pocet = 0, drive = 0, hlidat = true;
+  function hustota() { var p = Math.min(devicePixelRatio || 1, 2, Math.sqrt(3.6e6 / (W * H))); return Math.max(Math.min(1, p), p * ubrat); }
+  function hlidej(dt) {
+    if (!hlidat) return;
+    soucet += dt; if (++pocet < 24) return;
+    var d = soucet / pocet; soucet = pocet = 0;
+    if (drive && d > drive * 0.85) { ubrat = 1; hlidat = false; } // nepomohlo to (brzdí prohlížeč nebo úsporný režim): zpět na plnou ostrost
+    else if (d > 23 && hustota() > 1) { drive = d; ubrat *= 0.6; }
+    else { drive = 0; return; }
+    ren.setPixelRatio(hustota());
+  }
   function size(force) {
     var w = innerWidth, h = cv.clientHeight, v = Math.min(probe.offsetHeight || h, h);
     if (force !== true && w === W && h === H && v === VH) return;
     W = w; H = h; VH = v;
-    ren.setPixelRatio(Math.min(devicePixelRatio || 1, 2, Math.sqrt(3.6e6 / (W * H))));
+    ren.setPixelRatio(hustota());
     ren.setSize(W, H, false);
     cam.aspect = W / H;
     var wide = W >= 700 && W > H * 1.15;
     root.classList.toggle('wide', wide);
-    document.querySelectorAll('.card,#intro').forEach(function (el) { el.style.bottom = wide ? Math.max(20, (VH - 56 - el.offsetHeight) / 2) + 'px' : ''; });
+    document.querySelectorAll('.card').forEach(function (el) { el.style.bottom = wide ? Math.max(20, (VH - 56 - el.offsetHeight) / 2) + 'px' : ''; });
     // každá kapitola: scéna se vejde mezi hlavičku a horní okraj svého textu
     var hh = 2 * 16 * Math.tan(cam.fov * Math.PI / 360), zw = Math.min(W < 700 ? 1 : 1.4, hh * cam.aspect / 4.7);
     if (wide) {
@@ -332,13 +344,16 @@ SITES=[[41.8028,109.9736],[35.47861,-115.5325],[-28.86,122.54778],[3.97,103.38],
     var c = e.target.closest && e.target.closest('.card'); if (!c || !e.target.matches(':focus-visible')) return;
     if (Math.abs(target() - c.dataset.k) > 0.25) scrollTo({ top: step() * c.dataset.k, behavior: 'instant' });
   });
+  // při otevření uprostřed stránky (kotva, návrat) scéna naskočí rovnou na místo, nepřehrává se od začátku
+  var nacteno = 0; addEventListener('load', function () { nacteno = performance.now(); setTimeout(function () { root.classList.add('hladce'); }, 400); });
   var last = 0, t = 0, lastU = -1, lastOver = -1, skip = false;
   function loop(now) {
     requestAnimationFrame(loop);
     var dt = last ? Math.min(100, now - last) : 16.7; last = now;
     var tg = target(); if (klid) tg = Math.round(tg);
-    cur.u = klid || Math.abs(tg - cur.u) < 0.0005 ? tg : cur.u + (tg - cur.u) * (1 - Math.pow(0.84, dt / 16.7));
+    cur.u = klid || !nacteno || now < nacteno + 250 || Math.abs(tg - cur.u) < 0.0005 ? tg : cur.u + (tg - cur.u) * (1 - Math.pow(0.84, dt / 16.7));
     if (!klid) t += dt / 1000;
+    if (nacteno && now > nacteno + 800 && Math.abs(tg - cur.u) > 0.002) hlidej(dt); // jen za pohybu, po načtení
     var stoji = cur.u === lastU && over === lastOver && !dirty;
     if (stoji && (klid || (skip = !skip))) return; // v klidu stačí poloviční počet snímků
     lastU = cur.u; lastOver = over; dirty = false;

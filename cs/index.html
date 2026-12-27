@@ -441,15 +441,16 @@ h1{font-size:84px;margin-bottom:20px}h2{font-size:52px;margin-bottom:14px}p{font
 @media (max-height:600px) and (max-width:699px){h1{font-size:42px;margin-bottom:10px}h2{font-size:29px}.js #foto{height:58vh}}
 .wide{--pad:max(40px,6vw)}
 .wide #intro,.wide .card{width:min(36vw,620px)}
+.wide #intro{top:56px;bottom:auto;height:calc(100vh - 56px);height:calc(100svh - 56px);display:flex;flex-direction:column;justify-content:center}
 .wide #foto{left:42%;width:58%;height:calc(100vh - 56px);object-position:50% 18%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 34%);mask-image:linear-gradient(90deg,transparent,#000 34%)}
 .wide #europa{height:100vh;-webkit-mask-image:none;mask-image:none}
 .wide #europa::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 8%,rgba(5,6,7,.72) 34%,transparent 58%)}
 .wide h1{font-size:clamp(52px,7.4vw,120px)}.wide h2{font-size:clamp(32px,4.1vw,66px)}
 @media (max-width:1100px){.wide p{font-size:18px}.wide p.lead,.wide .addr{font-size:20px}.wide .path li{font-size:16px;grid-template-columns:84px 1fr;padding:9px 0}.wide .odkazy a{font-size:17px}}
 @media (max-height:500px){.wide h1{font-size:46px;margin-bottom:10px}.wide h2{font-size:28px;margin-bottom:8px}.wide p{font-size:15px}.wide p.lead,.wide .addr{font-size:16px}.wide .path li{font-size:14px;padding:4px 0;grid-template-columns:68px 1fr}.wide .path time,.wide .mono{font-size:13px;margin-bottom:4px}.wide .odkazy{margin-top:6px;gap:2px 20px}.wide .odkazy a{font-size:15px}}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media (prefers-reduced-motion:no-preference){html.hladce{scroll-behavior:smooth}}
 </style>
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.classList.add('js');if(innerWidth>=700&&innerWidth>innerHeight*1.15)document.documentElement.classList.add('wide')</script>
 </head>
 <body>
 <div id="europa"></div>
@@ -467,8 +468,8 @@ h1{font-size:84px;margin-bottom:20px}h2{font-size:52px;margin-bottom:14px}p{font
 <section class="sp" id="kontakt"><div class="card" data-k="8"><p class="mono">Kontakt</p><h2>Z&nbsp;Prahy se dívám na&nbsp;celou Evropu.</h2><p><a class="addr" href="mailto:david@madali.cz">david@madali.cz</a></p><div class="odkazy"><a href="https://calendly.com/david-madali/30min" rel=noopener>Domluvit hovor</a><a href="https://www.linkedin.com/in/davidmadali/" rel=me>LinkedIn</a></div></div></section>
 </main>
 <footer><span>David Madali, Praha</span><span>Země: NASA Blue Marble a&nbsp;Black Marble. Ruda titanu: ilmenit, GeoDIL č. 1401.</span></footer>
-<script src="/pribeh/2612a/three.min.js" defer onerror="document.documentElement.classList.remove('js')"></script>
-<script src="/pribeh/2612a/pribeh.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+<script src="/pribeh/2612a/three.min.js" defer onerror="document.documentElement.classList.remove('js','wide')"></script>
+<script src="/pribeh/2612a/pribeh.js" defer onerror="document.documentElement.classList.remove('js','wide')"></script>
 <script>(function(){function ooHit(e){try{if(navigator.doNotTrack==="1"||navigator.globalPrivacyControl)return;var u="https://bohemiadefense.com/atlas/count.php?e="+encodeURIComponent(e);if(navigator.sendBeacon)navigator.sendBeacon(u);else fetch(u,{method:"POST",mode:"no-cors",keepalive:true});}catch(x){}}document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a,button");if(!a)return;var h=a.getAttribute("href")||"";if(/^mailto:/.test(h))ooHit("act:mail");else if(/linkedin\.com/.test(h))ooHit("act:linkedin");},true);
 ooHit("madali:cs");})();</script>
 </body>
