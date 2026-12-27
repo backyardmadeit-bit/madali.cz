@@ -154,26 +154,26 @@ SITES=[[41.8028,109.9736],[35.47861,-115.5325],[-28.86,122.54778],[3.97,103.38],
 
   /* ---------- zeměkoule, která se rozbalí do mapy ---------- */
   var R = 1.85;
-  var globeMat = new T.ShaderMaterial({ transparent: true, side: T.DoubleSide,
-    uniforms: { night: { value: tex('night') }, day: { value: tex('day') }, water: { value: tex('water') }, flat: { value: 0 }, op: { value: 0 }, lon0: { value: 0 } },
-    vertexShader: 'uniform float flat_; varying vec2 vUv; uniform float flat0; void main(){ vUv=uv; gl_Position=vec4(0.0); }',
-    fragmentShader: 'void main(){gl_FragColor=vec4(1.0);}' });
-  globeMat.vertexShader = 'uniform float flat1, lon0; varying vec2 vUv; varying float vF;' +
-    'void main(){ float lon=(uv.x-0.5)*6.28318+0.0; float lat=(uv.y-0.5)*3.14159; float d=lon-lon0; d=mod(d+3.14159,6.28318)-3.14159;' +
-    'vec3 s=vec3(cos(lat)*sin(d), sin(lat), cos(lat)*cos(d))*' + R.toFixed(2) + ';' +
-    'vec3 f=vec3(position.x, position.y, 0.0);' +
-    'vec3 p=mix(s,f,flat1); vF=cos(lat)*cos(d); vUv=uv;' +
-    'gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.0); }';
-  globeMat.fragmentShader = 'uniform sampler2D night, day, water; uniform float flat1, op, lon0; varying vec2 vUv; varying float vF;' +
-    'void main(){ vec2 t=vec2(flat1>0.5? fract(vUv.x + lon0/6.28318) : vUv.x, vUv.y);' +
-    'float w=texture2D(water,t).r; vec3 d=texture2D(day,t).rgb; vec3 n=texture2D(night,t).rgb;' +
-    'vec3 land=mix(vec3(0.25,0.27,0.26),vec3(0.035,0.045,0.055),w);' +
-    'vec3 c=land+d*0.12+pow(n,vec3(1.4))*1.1;' +
-    'c*=mix(0.35+0.75*clamp(vF,0.0,1.0),1.0,flat1);' +
-    'gl_FragColor=vec4(c,op); }';
-  globeMat.uniforms = { night: { value: tex('night') }, day: { value: tex('day') }, water: { value: tex('water') }, flat1: { value: 0 }, op: { value: 0 }, lon0: { value: 0 } };
+  var BW = 2.3, BH = 3.45; // kniha; mapa leží na její dvoustraně
+  // flat1 = rozvinutí: koule se rozevírá od zadního poledníku (poloměr roste, přední bod drží), nic se nepřekládá a textura neskáče
+  // fold = zavírání knihy: levá půlka mapy se otáčí s deskou kolem hřbetu
+  var globeMat = new T.ShaderMaterial({ transparent: true, depthWrite: false,
+    uniforms: { night: { value: tex('night') }, day: { value: tex('day') }, water: { value: tex('water') }, flat1: { value: 0 }, op: { value: 0 }, lon0: { value: 0 }, fold: { value: 0 }, sc: { value: 1 } },
+    vertexShader: 'uniform float flat1, lon0, fold, sc; varying vec2 vUv; varying float vF;' +
+      'void main(){ float d=(uv.x-0.5)*6.28318, lat=(uv.y-0.5)*3.14159, k=max(1.0-flat1,0.002), r=' + R.toFixed(2) + '/k*sc;' +
+      'vec3 p=vec3(cos(k*lat)*sin(k*d)*r, sin(k*lat)*r, (cos(k*lat)*cos(k*d)-1.0)*r+mix(' + R.toFixed(2) + '*sc,-0.03,flat1));' +
+      'if(fold>0.0 && p.x<0.0){ float a=(fold-1.0)*3.14159, q=-p.x; p=vec3(q*cos(a)+0.03*sin(a), p.y, 0.03*cos(a)-q*sin(a)); }' +
+      'p.x-=' + (BW / 2).toFixed(2) + '; vF=cos(k*lat)*cos(k*d); vUv=vec2(uv.x+lon0/6.28318, uv.y);' +
+      'gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.0); }',
+    fragmentShader: 'uniform sampler2D night, day, water; uniform float flat1, op; varying vec2 vUv; varying float vF;' +
+      'void main(){ float w=texture2D(water,vUv).r; vec3 d=texture2D(day,vUv).rgb; vec3 n=texture2D(night,vUv).rgb;' +
+      'vec3 land=mix(vec3(0.25,0.27,0.26),vec3(0.035,0.045,0.055),w);' +
+      'vec3 c=land+d*0.12+pow(n,vec3(1.4))*1.1;' +
+      'c*=mix(0.35+0.75*clamp(vF,0.0,1.0),1.0,flat1);' +
+      'gl_FragColor=vec4(c,op); }' });
+  ['night', 'day', 'water'].forEach(function (k) { globeMat.uniforms[k].value.wrapS = T.RepeatWrapping; });
   var globe = new T.Mesh(new T.PlaneGeometry(4.2, 2.1, 128, 64), globeMat);
-  globe.frustumCulled = false; scene.add(globe);
+  globe.frustumCulled = false; globe.renderOrder = 1; scene.add(globe); // kreslí se před čtverci, nikdy je neořízne
 
   var dotGeo = new T.PlaneGeometry(0.07, 0.07);
   var dots = SITES.map(function (s) {
@@ -181,25 +181,33 @@ SITES=[[41.8028,109.9736],[35.47861,-115.5325],[-28.86,122.54778],[3.97,103.38],
     m.renderOrder = 3; scene.add(m);
     return { m: m, lat: s[0] * Math.PI / 180, lon: s[1] * Math.PI / 180 };
   });
-  var TARGET = [0, 3, 7, 10, 14, 18, 22, 26, 30, 34, 38, 41]; // 12 ze 43 míst, na která díly dosednou
+  var TARGET = [12, 22, 5, 0, 39, 32, 38, 6, 24, 37, 29, 3], PORADI = [5, 8, 11, 3, 6, 9, 0, 10, 4, 2, 1, 7]; // 12 ze 43 míst, na která díly dosednou: jsou vidět po celou dobu a cesty k nim se nekříží
+  // stejný výpočet jako ve vertexovém shaderu, aby body držely na mapě; vrací, jak moc je místo přivrácené
   function place(lat, lon, lon0, flat, out) {
     var d = lon - lon0; d = ((d + Math.PI) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI) - Math.PI;
-    var fx = (((lon - lon0) / (2 * Math.PI) + 1.5) % 1 - 0.5) * 4.2, fy = lat / Math.PI * 2.1;
-    out.set(mix(Math.cos(lat) * Math.sin(d) * R * 1.012, fx, flat), mix(Math.sin(lat) * R * 1.012, fy, flat), mix(Math.cos(lat) * Math.cos(d) * R * 1.012, 0.02, flat));
-    return mix(Math.cos(lat) * Math.cos(d), 1, flat);
+    var k = Math.max(1 - flat, 0.002), r = R / k * roll(flat), v = Math.cos(k * lat) * Math.cos(k * d);
+    out.set(Math.cos(k * lat) * Math.sin(k * d) * r, Math.sin(k * lat) * r, (v - 1) * r + mix(R * roll(flat), -0.03, flat) + 0.02);
+    return v;
   }
+  // měřítko při rozvíjení: šířka na obrazovce jde plynule od koule (1,85) k mapě (2,1)
+  function roll(flat) { var k = Math.max(1 - flat, 0.002), a = k >= 0.5 ? R / k : R / k * Math.sin(k * Math.PI); return mix(R, 2.1, flat) / a; }
 
   /* ---------- kniha ---------- */
   var book = new T.Group(); scene.add(book);
-  var BW = 2.3, BH = 3.45;
   var coverTex = tex('kniha');
-  var pageMat = new T.MeshBasicMaterial({ color: 0xd9d8d0, transparent: true });
-  var page = new T.Mesh(new T.PlaneGeometry(BW * 0.97, BH * 0.97), pageMat); page.position.z = -0.06; book.add(page);
+  // list papíru, který se ke hřbetu ztmavuje; strana 1 = pravá stránka, -1 = levá (vnitřek desky)
+  function list(strana, barva) {
+    var g = new T.PlaneGeometry(BW * 0.97, BH * 0.97, 24, 1), x = g.attributes.position, c = [], b = new T.Color(barva);
+    for (var i = 0; i < x.count; i++) { var v = 0.66 + 0.34 * sm(0, 0.3, x.getX(i) / (BW * 0.97) + 0.5); c.push(b.r * v, b.g * v, b.b * v); }
+    g.setAttribute('color', new T.Float32BufferAttribute(c, 3));
+    return new T.Mesh(g, new T.MeshBasicMaterial({ vertexColors: true, side: strana > 0 ? T.FrontSide : T.BackSide, transparent: true }));
+  }
+  var page = list(1, 0xd9d8d0), pageMat = page.material; page.position.set(-BW * 0.015, 0, -0.06); book.add(page);
   var hinge = new T.Group(); hinge.position.x = -BW / 2; book.add(hinge);
   var cover = new T.Mesh(new T.PlaneGeometry(BW, BH), new T.MeshBasicMaterial({ map: coverTex, side: T.FrontSide, transparent: true }));
   cover.position.x = BW / 2; hinge.add(cover);
-  var inside = new T.Mesh(new T.PlaneGeometry(BW, BH), new T.MeshBasicMaterial({ color: 0x1a1c1d, side: T.BackSide, transparent: true }));
-  inside.position.x = BW / 2; inside.position.z = -0.005; hinge.add(inside);
+  var inside = list(-1, 0xd3d2c9); // otevřená deska leží ve stejné rovině jako stránka
+  inside.position.set(BW * 0.485, 0, 0.055); hinge.add(inside);
 
   /* ---------- start z Prahy: světelná dráha jako na snímku s dlouhou expozicí ---------- */
   var P0 = new T.Vector2(), P1 = new T.Vector2(), P2 = new T.Vector2(), SEG = 90;
@@ -245,12 +253,13 @@ SITES=[[41.8028,109.9736],[35.47861,-115.5325],[-28.86,122.54778],[3.97,103.38],
 
   /* ---------- díly v jednotlivých kapitolách ---------- */
   var tmp = new T.Vector3(), ap = new T.Vector2();
+  function unroll(u) { return sm(3.16, 3.56, u); }
   // stav dílu v kapitole k: [x, y, z, měřítko, m (0 kámen, 1 čtverec), rotY]
   function state(p, k, u, t, lon0) {
     var i = p.i, c = p.c, rr = p.r;
     if (k <= 1) return [p.home.x, p.home.y, 0, 1, 0, 0];
     if (k === 2) return [(c - 1.5) * 0.9, (1 - rr) * 0.9, 0, 1, 1, 0];
-    if (k === 3) { var s = dots[TARGET[i]]; var f = place(s.lat, s.lon, lon0, 0, tmp); return [tmp.x, tmp.y, tmp.z + 0.05, f > 0 ? 0.17 : 0.0, 1, 0]; }
+    if (k === 3) { var s = dots[TARGET[i]]; place(s.lat, s.lon, lon0, unroll(u), tmp); return [tmp.x, tmp.y, tmp.z + 0.05, 0.17, 1, 0]; }
     if (k === 4) return [(i - 5.5) * 0.3, -BH / 2 - 0.35, 0, 0.24, 1, 0];
     if (k === 5) { var lit = sm(-0.05, 0.05, (u - 4.55) * 1.3 - i / 12); return [-1.3 + i * 0.24 + Math.sin(i * 1.3) * 0.22, 1.75 - i * 0.31, 0, 0.16 + 0.09 * lit, 1, 0]; }
     if (k === 6) return [(i % 6 - 2.5) * 0.62, 0.6 - Math.floor(i / 6) * 0.62, 0, 0.62, 1, 0];
@@ -264,8 +273,8 @@ SITES=[[41.8028,109.9736],[35.47861,-115.5325],[-28.86,122.54778],[3.97,103.38],
     aim(u);
     var k = Math.floor(u), f = u - k;
     var e = sm(0.12, 0.88, f);
-    var lon0 = mix(1.75, 0.3, sm(2.3, 3.9, u)) ; // od Číny k Evropě a Africe
-    var flat = sm(3.35, 3.68, u);
+    var lon0 = mix(1.75, 0.17, sm(2.3, 3.6, u)); // od Číny k Evropě a Africe
+    var flat = unroll(u);
     /* kámen se vynoří z tmy */
     var born = sm(0.42, 0.92, u);
     var rockPhase = 1 - sm(1.15, 1.9, u);
@@ -276,11 +285,13 @@ SITES=[[41.8028,109.9736],[35.47861,-115.5325],[-28.86,122.54778],[3.97,103.38],
     pieces.forEach(function (p) {
       var a = state(p, k, u, t, lon0), b = state(p, Math.min(k + 1, 8), u, t, lon0);
       var d = k === 4 ? sm(0.4 + rnd(p.i) * 0.08, 0.84 + rnd(p.i + 5) * 0.12, f) // čtverce počkají, až kniha zmizí
+        : k === 2 ? sm(0.34, 0.86, f) // nejdřív se zmenší na místě, až potom se rozejdou po zeměkouli
+        : k === 3 ? sm(0.14 + PORADI[p.i] * 0.018, 0.6 + PORADI[p.i] * 0.026, f) // jeden po druhém sjedou z mapy do řady pod knihou, pořadí hlídá, aby se nepřekryly
         : sm(0.08 + rnd(p.i) * 0.14, 0.82 + rnd(p.i + 5) * 0.14, f);
-      var arc = (k > 1) ? Math.sin(Math.PI * d) : 0;
+      var arc = k > 3 ? Math.sin(Math.PI * d) : 0;
       p.mesh.position.set(mix(a[0], b[0], d), mix(a[1], b[1], d),
         mix(a[2], b[2], d) + arc * (rnd(p.i + 9) * 1.4));
-      p.mesh.scale.setScalar(mix(a[3], b[3], d));
+      p.mesh.scale.setScalar(mix(a[3], b[3], k === 2 ? sm(0.06, 0.46, f) : d));
       var m = mix(a[4], b[4], d);
       p.mat.uniforms.m.value = m;
       if (k === 7) { // nejdřív se kruh stáhne do Prahy, potom díly vyletí po dráze
@@ -299,31 +310,36 @@ SITES=[[41.8028,109.9736],[35.47861,-115.5325],[-28.86,122.54778],[3.97,103.38],
       p.mat.uniforms.op.value = born;
       p.mesh.rotation.y = k === 1 ? ry : mix(a[5], b[5], d);
       p.mesh.rotation.x = k === 1 ? rx : (k === 2 || k === 5 ? Math.sin(t * 0.8 + p.i) * 0.06 : 0);
-      p.mesh.rotation.z = k === 3 ? arc * (rnd(p.i) - 0.5) * 2 : 0;
       p.mesh.renderOrder = 4;
       p.mesh.visible = born > 0.01 && p.mesh.scale.x > 0.005;
     });
-    /* zeměkoule */
-    var gin = sm(2.25, 2.95, u), gout = sm(3.66, 3.9, u);
-    globeMat.uniforms.op.value = gin * (1 - gout);
+    /* zeměkoule: objeví se, až jsou čtverce malé, a rozvine se do mapy */
+    var gin = sm(2.3, 2.75, u), close = sm(3.64, 3.95, u);
+    globeMat.uniforms.op.value = gin;
     globeMat.uniforms.flat1.value = flat;
     globeMat.uniforms.lon0.value = lon0;
-    globe.visible = gin > 0 && gout < 1;
-    var gs = mix(0.55, 1, gin) * mix(1, 0.5, sm(3.5, 3.72, u));
+    globeMat.uniforms.fold.value = close;
+    globeMat.uniforms.sc.value = roll(flat);
+    globe.visible = gin > 0 && u < 3.96;
+    var gs = mix(0.86, 1, gin);
     globe.scale.setScalar(gs);
     dots.forEach(function (d, i) {
       var front = place(d.lat, d.lon, lon0, flat, tmp);
       d.m.position.copy(tmp).multiplyScalar(gs);
-      var on = sm(0, 0.04, sm(2.55, 3.05, u) - i / 46);
-      d.m.material.opacity = on * clamp(front * 3) * (1 - sm(3.55, 3.75, u));
+      var on = sm(0, 0.04, sm(2.6, 3.05, u) - i / 46);
+      d.m.material.opacity = on * clamp(front * 3) * (1 - sm(3.46, 3.6, u));
       d.m.visible = d.m.material.opacity > 0.01;
     });
-    /* kniha: stránka, na které byla mapa, se zavře do obálky */
-    var bin = sm(3.62, 3.82, u), bout = sm(4.12, 4.48, u); // odchod: neprůhledná se zmenší k řadě čtverců
+    /* kniha: mapa leží na dvoustraně, levá půlka se i s deskou zavře do obálky */
+    var bin = sm(3.5, 3.64, u), bout = sm(4.12, 4.48, u); // odchod: neprůhledná se zmenší k řadě čtverců
     book.visible = bin > 0 && bout < 1;
-    pageMat.opacity = inside.material.opacity = cover.material.opacity = bin;
-    hinge.rotation.y = -Math.PI * 0.98 * (1 - sm(3.75, 4.0, u));
-    book.rotation.y = Math.sin(t * 0.45) * 0.06 + bout * -0.5;
+    pageMat.opacity = inside.material.opacity = bin;
+    cover.visible = close > 0.4;
+    page.scale.y = hinge.scale.y = mix(0.72, 1, bin);
+    hinge.rotation.y = -Math.PI * (1 - close);
+    book.position.x = BW / 2 * (1 - close); // otevřená má uprostřed hřbet, zavřená obálku
+    globe.position.x = BW / 2 * (1 - close) + (gs - 1) * BW / 2;
+    book.rotation.y = Math.sin(t * 0.45) * 0.06 * sm(3.96, 4.1, u) + bout * -0.5;
     book.scale.setScalar(1 - bout); book.position.y = bout * (-BH / 2 - 0.15);
     /* raketa a výstup nad noční Evropu */
     trail.material.uniforms.head.value = sm(7.42, 7.78, u); trail.visible = u > 7.42;
