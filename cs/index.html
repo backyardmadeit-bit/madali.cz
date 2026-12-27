@@ -418,6 +418,11 @@ p.lead{font-size:20px;color:var(--paper);margin-bottom:6px}
 ul,ol{list-style:none}
 footer{position:relative;z-index:4;background:var(--bg);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 28px;font:400 13px/1.6 "DM Mono",ui-monospace,monospace;color:var(--mute);padding:22px var(--pad) 28px}
 @media (min-width:700px){:root{--pad:56px}header.top{font-size:16px;gap:28px}}
+header.top summary{list-style:none;cursor:pointer;padding:12px 0}header.top summary::-webkit-details-marker{display:none}header.top summary:hover,header.top details[open] summary{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+header.top details>div{position:fixed;left:0;right:0;top:56px;background:var(--bg);border-bottom:1px solid var(--line);padding:0 var(--pad);max-height:calc(100dvh - 56px);overflow-y:auto}
+header.top details a{display:block;padding:14px 0;border-top:1px solid var(--line);font-size:18px;font-weight:650;line-height:1.3}header.top details a:first-child{border-top:0}header.top details a:hover{text-decoration:none}header.top details a:hover b{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+header.top details a b{font-weight:650}header.top details a span{display:block;font-size:14px;font-weight:400;color:var(--mute)}
+@media (min-width:700px){header.top details>div{left:auto;right:var(--pad);width:340px;border:1px solid var(--line);border-top:0;padding:0 20px}}
 /* bez skriptu nebo WebGL: obyčejná stránka pod sebou */
 #c,#sonda{display:none}
 .sp{padding:40px var(--pad);max-width:760px}.sp:first-child{padding-top:0}
@@ -460,7 +465,11 @@ h1{font-size:84px;margin-bottom:20px}h2{font-size:52px;margin-bottom:14px}p{font
 </head>
 <body>
 <canvas id="c" aria-hidden="true"></canvas><div id="sonda" aria-hidden="true"></div>
-<header class="top"><a href="#uvod">David Madali</a><a href="#kontakt">Kontakt</a><a href="/" hreflang="en" lang="en" aria-label="English version">EN</a></header>
+<header class="top"><a href="#uvod">David Madali</a><details><summary>Projekty</summary><div><a href="https://bohemiadefense.com/cs/"><b>Bohemia Defense</b><span>Analýzy evropského obranného průmyslu</span></a><a href="https://bohemiadefense.com/atlas/?lang=cs"><b>OreOrbit</b><span>Živý atlas kritických surovin</span></a><a href="https://bohemiadefense.com/kniha/"><b>Na čem stojí evropská obrana</b><span>Moje kniha, zdarma ke čtení</span></a></div></details><a href="#kontakt">Kontakt</a><a href="/" hreflang="en" lang="en" aria-label="English version">EN</a></header>
+<script>(function(){var d=document.querySelector("header.top details");function z(){d.open=false}
+addEventListener("click",function(e){if(!d.contains(e.target)||e.target.closest("a"))z()});
+addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){z();d.querySelector("summary").focus()}});
+var y=0;d.querySelector("summary").addEventListener("click",function(){y=scrollY});addEventListener("scroll",function(){if(d.open&&Math.abs(scrollY-y)>40)z()},{passive:true})})();</script>
 <main>
 <section class="sp" id="uvod"><img id="foto" src="/david-madali-bw-2026-12.webp" alt="David Madali" width="1179" height="1579" fetchpriority="high"><div id="intro"><h1><span>David</span> <span>Madali</span></h1><p>Pražský analytik obranného průmyslu, kritických surovin a&nbsp;kosmické ekonomiky.</p></div></section>
 <section class="sp" id="jezdec"><div class="card" data-k="1"><h2><span class="r">O&nbsp;hře rozhoduje</span> <span class="r">jedno pole.</span> <span class="ty">Já&nbsp;vím, které.</span></h2></div></section>
