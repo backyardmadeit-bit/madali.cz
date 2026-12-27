@@ -22,10 +22,12 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
 | `CNAME` | `madali.cz` |
 | `404.html` | Own page for missing addresses, English and Czech on one page. Same design as the bohemiadefense.com 404. |
 | `_config.yml` | Pages builds this repo with Jekyll (legacy build). The `exclude` list keeps `CLAUDE.md` off the website; without it, the file would be served as `/CLAUDE.html`. Add any new repo-only note to it. |
-| `film/2612/{l,p,l-en,p-en}/NNNN.webp` | Frames of the scroll film: `l` landscape 1600×900, `p` portrait 720×1560, 580 each. `l-en`, `p-en` replace frames 136–254 on the English page (English book cover). Pre-rendered in Blender outside the repo. A new render goes into a new folder. |
+| `film/2612c/{l,p,l-en,p-en}/NNNN.webp` | Frames of the scroll film: `l` landscape 1600×900, `p` portrait 720×1560, 382 each. `l-en`, `p-en` replace frames 86–204 on the English page (English book cover). Pre-rendered in Blender outside the repo. `{l,p}-h` and `{l,p}-h-en` hold the sharp stills drawn when the film rests on a stop (2560×1440, 1170×2532). A new render goes into a new folder. |
+| `david-madali-bw-2026-12.jpg` | The photograph on the first screen (plain `<img class="foto">`, not part of the film) |
 | `fonts/` | Hanken Grotesk and DM Mono as self-hosted woff2, with their OFL licences |
 | `david-madali.jpg` (600×750), `david-madali-square.jpg` (800), `david-madali-press.jpg` (1280×1600) | Portraits. The press photo is the download in "Speaking and media". |
-| `og-david-madali-2026-12.jpg` | The share image (1200×630) |
+| `og-david-madali-portret-2026-12.jpg`, `og-david-madali-portret-cs-2026-12.jpg` | Share images, EN and CS (1200×630): the portrait with the name and the brand line |
+| `og-david-madali-2026-12.jpg`, `og-david-madali-cs-2026-12b.jpg` | Older share images, kept for caches |
 | `oreorbit-2026-12-14.jpg` | Atlas screenshot (1600×1000) in the Work section, taken at atlas build 116 (twelve-squares mark). A new look means a new filename. bohemiadefense.com hotlinks it. | The older files stay until both BD homes use the new one.
 | `og-david-madali.jpg`, `oreorbit.jpg`, `oreorbit-2026-11.jpg`, `oreorbit-2026-11-28.jpg` | Older versions. They stay for old links and caches; nothing on the page uses them. |
 
@@ -46,7 +48,7 @@ When the atlas changes its minerals or sites, update this page in the same round
 - **Counts in the copy:** the bios, the JSON-LD descriptions and `llms.txt`. "A cluster of 12 security-industry companies" is not a mineral count.
 - **`knowsAbout`:** the same list as `KNOWS` in `updater/oreorbit_pages.py` and the WordPress JSON-LD.
 - **FAQ links:** `llms.txt` links to OreOrbit FAQ anchors (`p/faq.html#…`, `p/faq-cs.html#…`). Never rename them.
-- **Images with text:** the share image (twelve dots in atlas order) and the atlas screenshot inside the film. A new picture gets a new filename; keep the old file. After a new share image David re-scrapes both URLs in LinkedIn Post Inspector and the Facebook Sharing Debugger.
+- **Images with text:** the atlas screenshot inside the film. A new picture gets a new filename; keep the old file. After a new share image David re-scrapes both URLs in LinkedIn Post Inspector and the Facebook Sharing Debugger.
 
 ## Copy rules
 - **Style:**
