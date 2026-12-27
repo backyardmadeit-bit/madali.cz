@@ -18,7 +18,7 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
 |---|---|
 | `index.html`, `cs/index.html` | The story in EN and CS. Each holds its own head, JSON-LD, CSS and content. |
 | `media/index.html`, `cs/media/index.html` | Topics, media, bios with copy buttons, press photos, latest analysis (loaded from the WordPress REST API), short reference, path in full, three mine photos |
-| `pribeh/2612a/` | The scene: `pribeh.js` (all motion), `three.min.js`, ore, book covers (EN and CS), Earth textures, Europe at night. Shared by both languages. A changed file means a new folder name, because browsers cache it. |
+| `pribeh/2612a/` | The scene: `pribeh.js` (all motion), `three.min.js`, ore, book covers (EN and CS), Earth textures, Europe at night. Shared by both languages. Browsers cache these files: after a change in `pribeh.js` raise its `?v=` in both pages, and give a changed image a new filename. |
 | `llms.txt` | Summary for AI search: expertise, profile links, background, projects, answers with links to the OreOrbit FAQ. English only. |
 | `robots.txt`, `sitemap.xml` | Allow all. The sitemap lists `/`, `/cs/`, `/media/` and `/cs/media/` with hreflang pairs and `lastmod`. |
 | `CNAME` | `madali.cz` |
@@ -40,8 +40,10 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
 5. **Scene:** the class `js` on `<html>` fixes the canvas and the texts, and the sections only give the page its height. `pribeh.js` turns scroll into `u` (0 to 8). The same twelve pieces run through the story: the ore breaks into the twelve squares, which become sites on the globe, the row under the book, the path, and the launch from Prague.
    - `size()` measures the texts and fits each chapter to the free space; `wide` puts the text left and the scene right.
    - The inline head script sets `js` and `wide` before the first paint, with the same condition as `size()`; keep the two in step, or the first screen jumps.
+   - `priprav()` draws every part of the scene once right after loading, so the first visit to a chapter does not stutter. Europe at night is drawn in WebGL too, not as a CSS background, for the same reason. Links have no `text-shadow`: its first painting caused a stutter.
+   - Turning the phone keeps the reader in the same chapter (`target()`). When a text does not fit the window (very high zoom), the page becomes a plain one without the scene (`plochy`).
    - `hlidej()` lowers the canvas resolution when frames are slow and puts it back when that does not help.
-   - Tab brings up the chapter that holds the focused link. `prefers-reduced-motion` jumps between chapters.
+   - Tab brings up the chapter that holds the focused link. `prefers-reduced-motion` keeps the scene tied to scrolling and turns off only what moves by itself, the zoom into the photograph and the ride through the story when a link jumps far. Do not make it static: David's iPhone showed only still pictures that way.
 6. **Footer:** credits for the Earth images (NASA) and the ore photograph (GeoDIL, CC0).
 7. **Inline script:** the `ooHit("madali:en" | "madali:cs")` counter (`madali:en-media`, `madali:cs-media` on the media pages).
 
