@@ -235,7 +235,7 @@ SITES=[[41.8028,109.9736],[35.47861,-115.5325],[-28.86,122.54778],[3.97,103.38],
 
   /* ---------- kniha: pohled se oddálí od čočky k celé obálce ---------- */
   var ZOOM = R / OA; // tolikrát je obálka na začátku zvětšená, aby čočka přesně seděla na zeměkouli
-  var bookMat = new T.ShaderMaterial({ transparent: true, depthWrite: false, side: T.DoubleSide,
+  var bookMat = new T.ShaderMaterial({ transparent: true, depthWrite: false, side: T.DoubleSide, extensions: { derivatives: true },
     uniforms: { map: { value: tex('kniha') }, z: { value: 1 }, e: { value: 1 }, cocka: { value: 0 } },
     vertexShader: 'varying vec2 p; void main(){ p=position.xy; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0); }',
     fragmentShader: 'uniform sampler2D map; uniform float z, e, cocka; varying vec2 p; void main(){' +
