@@ -584,7 +584,7 @@ function nacti(i){ if(i<0||i>=n||beha>=8||cache.has(i)) return; const u=url(i), 
 let predem='';
 async function prednacti(){ const K=k; if(predem===K||navigator.connection?.saveData) return; predem=K; const videl=new Set();
   const c=navigator.connection, sit=c?.type; if(sit==='cellular'||/2g|3g/.test(c?.effectiveType||'')) return;
-  for(const krok of (K==='p'&&sit!=='wifi'&&sit!=='ethernet')?[6]:[6,2,1]){ const rada=[]; for(let i=0;i<n;i+=krok) if(!videl.has(i)){ videl.add(i); rada.push(i); }
+  for(const krok of [6,2,1]){ const rada=[]; for(let i=0;i<n;i+=krok) if(!videl.has(i)){ videl.add(i); rada.push(i); }
     for(let a=0;a<rada.length;a+=4){ if(k!==K) return; await Promise.all(rada.slice(a,a+4).map(i=>fetch(url(i),{priority:'low'}).then(r=>r.blob()).catch(()=>{}))); } } }
 const ostre=new Map();
 function ostry(i){ const u=V+k+'-h'+(EN&&i===I[k].stopy[3]?'-en':'')+'/'+String(i).padStart(4,'0')+'.webp'; let m=ostre.get(u);
