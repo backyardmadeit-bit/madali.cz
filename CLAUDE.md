@@ -27,7 +27,7 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
 | `david-madali-bw-2026-12.webp` | The photograph on the first screen (plain `<img id="foto">`) |
 | `fonts/` | Hanken Grotesk and DM Mono as self-hosted woff2, with their OFL licences |
 | `david-madali.jpg` (600×750), `david-madali-square.jpg` (800), `david-madali-press.jpg` (1280×1600) | Portraits. The press photo is the download on the media pages. |
-| `og-david-madali-portret-2026-12.jpg`, `og-david-madali-portret-cs-2026-12.jpg` | Share images, EN and CS (1200×630): the portrait with the name and the brand line |
+| `og-david-madali-claim-2026-12.jpg`, `og-david-madali-claim-cs-2026-12.jpg` | Share images, EN and CS (1200×630): the portrait with the name and the personal claim |
 | `og-david-madali-2026-12.jpg`, `og-david-madali-cs-2026-12b.jpg` | Older share images, kept for caches |
 | `oreorbit-2026-12-14.jpg` | Atlas screenshot (1600×1000) in the Work section, taken at atlas build 116 (twelve-squares mark). A new look means a new filename. bohemiadefense.com hotlinks it. | The older files stay until both BD homes use the new one.
 | `og-david-madali.jpg`, `oreorbit.jpg`, `oreorbit-2026-11.jpg`, `oreorbit-2026-11-28.jpg` | Older versions. They stay for old links and caches; nothing on the page uses them. |
