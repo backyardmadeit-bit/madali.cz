@@ -72,9 +72,11 @@ button:hover,.tl:hover{border-color:var(--paper)}
 <body>
 <header class="top"><a href="/">David Madali</a><details><summary>Work</summary><div><a href="https://bohemiadefense.com/"><b>Bohemia Defense</b><span>Analysis of Europe’s defence industry</span></a><a href="https://bohemiadefense.com/atlas/"><b>OreOrbit</b><span>A live atlas of critical minerals</span></a><a href="https://bohemiadefense.com/book/"><b>The Quiet War</b><span>My book, free to read</span></a></div></details><a href="/#kontakt">Contact</a><a href="/cs/media/" hreflang="cs" lang="cs" aria-label="Česká verze">CS</a></header>
 <script>(function(){var d=document.querySelector("header.top details");function z(){d.open=false}
-addEventListener("click",function(e){if(!d.contains(e.target)||e.target.closest("a"))z()});
+addEventListener("pointerdown",function(e){if(!d.contains(e.target))z()});addEventListener("click",function(e){if(!d.contains(e.target)||e.target.closest("a"))z()});
 addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){z();d.querySelector("summary").focus()}});
-var y=0;d.querySelector("summary").addEventListener("click",function(){y=scrollY});addEventListener("scroll",function(){if(d.open&&Math.abs(scrollY-y)>40)z()},{passive:true})})();</script>
+var y=0;d.querySelector("summary").addEventListener("click",function(){y=scrollY});addEventListener("scroll",function(){if(d.open&&Math.abs(scrollY-y)>40)z()},{passive:true});
+var s=d.querySelector("summary"),t,m=function(e){return e.pointerType==="mouse"};d.addEventListener("pointerenter",function(e){if(m(e)){clearTimeout(t);if(!d.open){y=scrollY;d.open=true}}});d.addEventListener("pointerleave",function(e){if(m(e))t=setTimeout(z,300)});
+var k="";s.addEventListener("pointerdown",function(e){k=e.pointerType});s.addEventListener("click",function(e){if(k==="mouse"&&d.open)e.preventDefault();k=""})})();</script>
 <main>
 <h1>For the media.</h1><p class="uvod">For conferences, podcasts, panels and interviews on critical raw materials, Europe’s defence industry and the space economy.</p>
 <section><h2>Topics.</h2><ul><li>Europe’s defence runs on twelve minerals: where the dependency really sits</li><li>Export controls as a&nbsp;weapon: what China’s licensing means for European factories</li><li>Watching supply chains from orbit: satellites, ships and open data</li><li>Central Europe’s defence-industry boom and its raw-material bottlenecks</li></ul></section>
