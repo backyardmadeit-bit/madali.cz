@@ -17,7 +17,7 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
 | File | What |
 |---|---|
 | `index.html`, `cs/index.html` | The story in EN and CS. Each holds its own head, JSON-LD, CSS and content. |
-| `media/index.html`, `cs/media/index.html` | Topics, media, bios with copy buttons, press photos, latest analysis (loaded from the WordPress REST API), short reference, path in full, three mine photos |
+| `media/index.html`, `cs/media/index.html` | Topics, media, bios with copy buttons, press photos, latest analysis (loaded from the WordPress REST API), path in full (say it where a job was an internship), three mine photos |
 | `pribeh/2612a/` | The scene: `pribeh.js` (all motion), `three.min.js`, ore, book covers (EN and CS), Earth textures, Europe at night. Shared by both languages. Browsers cache these files: after a change in `pribeh.js` raise its `?v=` in both pages, and give a changed image a new filename. |
 | `llms.txt` | Summary for AI search: expertise, profile links, background, projects, answers with links to the OreOrbit FAQ. English only. |
 | `robots.txt`, `sitemap.xml` | Allow all. The sitemap lists `/`, `/cs/`, `/media/` and `/cs/media/` with hreflang pairs and `lastmod`. |

@@ -275,7 +275,8 @@ SITES=[[41.8028,109.9736],[35.47861,-115.5325],[-28.86,122.54778],[3.97,103.38],
     L.set(Math.sin(t * 0.3 + u * 2.0) * 0.8 - 0.2, 0.55, 0.7);
     pieces.forEach(function (p) {
       var a = state(p, k, u, t, lon0), b = state(p, Math.min(k + 1, 8), u, t, lon0);
-      var d = sm(0.08 + rnd(p.i) * 0.14, 0.82 + rnd(p.i + 5) * 0.14, f);
+      var d = k === 4 ? sm(0.4 + rnd(p.i) * 0.08, 0.84 + rnd(p.i + 5) * 0.12, f) // čtverce počkají, až kniha zmizí
+        : sm(0.08 + rnd(p.i) * 0.14, 0.82 + rnd(p.i + 5) * 0.14, f);
       var arc = (k > 1) ? Math.sin(Math.PI * d) : 0;
       p.mesh.position.set(mix(a[0], b[0], d), mix(a[1], b[1], d),
         mix(a[2], b[2], d) + arc * (rnd(p.i + 9) * 1.4));
@@ -318,12 +319,12 @@ SITES=[[41.8028,109.9736],[35.47861,-115.5325],[-28.86,122.54778],[3.97,103.38],
       d.m.visible = d.m.material.opacity > 0.01;
     });
     /* kniha: stránka, na které byla mapa, se zavře do obálky */
-    var bin = sm(3.62, 3.82, u), bout = sm(4.45, 4.8, u);
+    var bin = sm(3.62, 3.82, u), bout = sm(4.12, 4.48, u); // odchod: neprůhledná se zmenší k řadě čtverců
     book.visible = bin > 0 && bout < 1;
-    pageMat.opacity = bin * (1 - bout); inside.material.opacity = bin * (1 - bout); cover.material.opacity = bin * (1 - bout);
-    hinge.rotation.y = -Math.PI * 0.98 * (1 - sm(3.75, 4.0, u)) - sm(4.3, 4.7, u) * 0.9;
-    book.rotation.y = Math.sin(t * 0.45) * 0.06 + (1 - sm(3.8, 4.1, u)) * 0.0 + sm(4.0, 4.6, u) * -0.35;
-    book.position.x = bout * -2.5;
+    pageMat.opacity = inside.material.opacity = cover.material.opacity = bin;
+    hinge.rotation.y = -Math.PI * 0.98 * (1 - sm(3.75, 4.0, u));
+    book.rotation.y = Math.sin(t * 0.45) * 0.06 + bout * -0.5;
+    book.scale.setScalar(1 - bout); book.position.y = bout * (-BH / 2 - 0.15);
     /* raketa a výstup nad noční Evropu */
     trail.material.uniforms.head.value = sm(7.42, 7.78, u); trail.visible = u > 7.42;
     var es = sm(7.14, 7.5, u);
