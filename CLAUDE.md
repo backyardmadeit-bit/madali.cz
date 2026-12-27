@@ -23,7 +23,7 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
 | `404.html` | Own page for missing addresses, English and Czech on one page. Same design as the bohemiadefense.com 404. |
 | `_config.yml` | Pages builds this repo with Jekyll (legacy build). The `exclude` list keeps `CLAUDE.md` off the website; without it, the file would be served as `/CLAUDE.html`. Add any new repo-only note to it. |
 | `film/2612c/{l,p,l-en,p-en}/NNNN.webp` | Frames of the scroll film: `l` landscape 1600×900, `p` portrait 720×1560, 382 each. `l-en`, `p-en` replace frames 86–204 on the English page (English book cover). Pre-rendered in Blender outside the repo. `{l,p}-h` and `{l,p}-h-en` hold the sharp stills drawn when the film rests on a stop (2560×1440, 1170×2532). A new render goes into a new folder. |
-| `david-madali-bw-2026-12.jpg` | The photograph on the first screen (plain `<img class="foto">`, not part of the film) |
+| `david-madali-bw-2026-12.webp` | The photograph on the first screen (plain `<img class="foto">`, not part of the film) |
 | `fonts/` | Hanken Grotesk and DM Mono as self-hosted woff2, with their OFL licences |
 | `david-madali.jpg` (600×750), `david-madali-square.jpg` (800), `david-madali-press.jpg` (1280×1600) | Portraits. The press photo is the download in "Speaking and media". |
 | `og-david-madali-portret-2026-12.jpg`, `og-david-madali-portret-cs-2026-12.jpg` | Share images, EN and CS (1200×630): the portrait with the name and the brand line |
