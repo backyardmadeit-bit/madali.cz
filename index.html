@@ -467,9 +467,11 @@ h1{font-size:84px;margin-bottom:20px}h2{font-size:52px;margin-bottom:14px}p{font
 <canvas id="c" aria-hidden="true"></canvas><div id="sonda" aria-hidden="true"></div>
 <header class="top"><a href="#uvod">David Madali</a><details><summary>Work</summary><div><a href="https://bohemiadefense.com/"><b>Bohemia Defense</b><span>Analysis of Europe’s defence industry</span></a><a href="https://bohemiadefense.com/atlas/"><b>OreOrbit</b><span>A live atlas of critical minerals</span></a><a href="https://bohemiadefense.com/book/"><b>The Quiet War</b><span>My book, free to read</span></a></div></details><a href="#kontakt">Contact</a><a href="/cs/" hreflang="cs" lang="cs" aria-label="Česká verze">CS</a></header>
 <script>(function(){var d=document.querySelector("header.top details");function z(){d.open=false}
-addEventListener("click",function(e){if(!d.contains(e.target)||e.target.closest("a"))z()});
+addEventListener("pointerdown",function(e){if(!d.contains(e.target))z()});addEventListener("click",function(e){if(!d.contains(e.target)||e.target.closest("a"))z()});
 addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){z();d.querySelector("summary").focus()}});
-var y=0;d.querySelector("summary").addEventListener("click",function(){y=scrollY});addEventListener("scroll",function(){if(d.open&&Math.abs(scrollY-y)>40)z()},{passive:true})})();</script>
+var y=0;d.querySelector("summary").addEventListener("click",function(){y=scrollY});addEventListener("scroll",function(){if(d.open&&Math.abs(scrollY-y)>40)z()},{passive:true});
+var s=d.querySelector("summary"),t,m=function(e){return e.pointerType==="mouse"};d.addEventListener("pointerenter",function(e){if(m(e)){clearTimeout(t);if(!d.open){y=scrollY;d.open=true}}});d.addEventListener("pointerleave",function(e){if(m(e))t=setTimeout(z,300)});
+var k="";s.addEventListener("pointerdown",function(e){k=e.pointerType});s.addEventListener("click",function(e){if(k==="mouse"&&d.open)e.preventDefault();k=""})})();</script>
 <main>
 <section class="sp" id="uvod"><img id="foto" src="/david-madali-bw-2026-12.webp" alt="David Madali" width="1179" height="1579" fetchpriority="high"><div id="intro"><h1><span>David</span> <span>Madali</span></h1><p>Prague-based analyst of the defence industry, critical raw materials and the space economy.</p></div></section>
 <section class="sp" id="jezdec"><div class="card" data-k="1"><h2><span class="r">One square</span> <span class="r">decides the game.</span> <span class="ty">I&nbsp;know which one.</span></h2></div></section>

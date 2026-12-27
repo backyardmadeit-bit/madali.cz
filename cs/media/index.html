@@ -72,9 +72,11 @@ button:hover,.tl:hover{border-color:var(--paper)}
 <body>
 <header class="top"><a href="/cs/">David Madali</a><details><summary>Projekty</summary><div><a href="https://bohemiadefense.com/cs/"><b>Bohemia Defense</b><span>Analýzy evropského obranného průmyslu</span></a><a href="https://bohemiadefense.com/atlas/?lang=cs"><b>OreOrbit</b><span>Živý atlas kritických surovin</span></a><a href="https://bohemiadefense.com/kniha/"><b>Na čem stojí evropská obrana</b><span>Moje kniha, zdarma ke čtení</span></a></div></details><a href="/cs/#kontakt">Kontakt</a><a href="/media/" hreflang="en" lang="en" aria-label="English version">EN</a></header>
 <script>(function(){var d=document.querySelector("header.top details");function z(){d.open=false}
-addEventListener("click",function(e){if(!d.contains(e.target)||e.target.closest("a"))z()});
+addEventListener("pointerdown",function(e){if(!d.contains(e.target))z()});addEventListener("click",function(e){if(!d.contains(e.target)||e.target.closest("a"))z()});
 addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){z();d.querySelector("summary").focus()}});
-var y=0;d.querySelector("summary").addEventListener("click",function(){y=scrollY});addEventListener("scroll",function(){if(d.open&&Math.abs(scrollY-y)>40)z()},{passive:true})})();</script>
+var y=0;d.querySelector("summary").addEventListener("click",function(){y=scrollY});addEventListener("scroll",function(){if(d.open&&Math.abs(scrollY-y)>40)z()},{passive:true});
+var s=d.querySelector("summary"),t,m=function(e){return e.pointerType==="mouse"};d.addEventListener("pointerenter",function(e){if(m(e)){clearTimeout(t);if(!d.open){y=scrollY;d.open=true}}});d.addEventListener("pointerleave",function(e){if(m(e))t=setTimeout(z,300)});
+var k="";s.addEventListener("pointerdown",function(e){k=e.pointerType});s.addEventListener("click",function(e){if(k==="mouse"&&d.open)e.preventDefault();k=""})})();</script>
 <main>
 <h1>Pro média.</h1><p class="uvod">Pro konference, podcasty, panely a rozhovory o kritických surovinách, evropském obranném průmyslu a kosmické ekonomice.</p>
 <section><h2>Témata.</h2><ul><li>Obrana Evropy stojí na dvanácti surovinách: kde závislost skutečně je</li><li>Vývozní kontroly jako zbraň: co čínské licence znamenají pro evropské továrny</li><li>Dodavatelské řetězce z oběžné dráhy: satelity, lodě a otevřená data</li><li>Boom obranného průmyslu ve střední Evropě a jeho surovinová úzká místa</li></ul></section>
