@@ -403,6 +403,8 @@ html{background:var(--bg);-webkit-text-size-adjust:100%}
 body{color:var(--paper);font:400 17px/1.45 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
 :focus-visible{outline:2px solid var(--paper);outline-offset:4px}
+#intro .claim{font-size:clamp(21px,2vw,29px);line-height:1.25;font-weight:600;color:var(--paper,#eceee9);margin-bottom:10px}
+@media (max-height:500px){.wide #intro .claim{font-size:19px;margin-bottom:6px}}
 .mono{font-family:"DM Mono",ui-monospace,monospace;font-size:13px;color:var(--mute);margin-bottom:8px;line-height:1.4}
 header.top{position:fixed;left:0;right:0;top:0;height:56px;display:flex;align-items:center;gap:20px;padding:0 var(--pad);background:var(--bg);border-bottom:1px solid var(--line);font-size:15px;z-index:5}
 header.top>:first-child{margin-right:auto;font-weight:650;white-space:nowrap}
@@ -456,7 +458,7 @@ h1{font-size:84px;margin-bottom:20px}h2{font-size:52px;margin-bottom:14px}p{font
 <canvas id="c" aria-hidden="true"></canvas><div id="sonda" aria-hidden="true"></div>
 <header class="top"><b>David Madali</b><a href="#kontakt">Kontakt</a><a href="/" hreflang="en" lang="en" aria-label="English version">EN</a></header>
 <main>
-<section class="sp" id="uvod"><img id="foto" src="/david-madali-bw-2026-12.webp" alt="David Madali" width="1179" height="1579" fetchpriority="high"><div id="intro"><h1><span>David</span> <span>Madali</span></h1><p>Pražský analytik obranného průmyslu, kritických surovin a&nbsp;kosmické ekonomiky.</p></div></section>
+<section class="sp" id="uvod"><img id="foto" src="/david-madali-bw-2026-12.webp" alt="David Madali" width="1179" height="1579" fetchpriority="high"><div id="intro"><h1><span>David</span> <span>Madali</span></h1><p class="claim">O&nbsp;titulek napřed.</p><p>Pražský analytik obranného průmyslu, kritických surovin a&nbsp;kosmické ekonomiky.</p></div></section>
 <section class="sp" id="ruda"><div class="card" data-k="1"><p class="mono">Ruda titanu</p><h2>Každá raketa začíná v&nbsp;dole.</h2></div></section>
 <section class="sp" id="bohemia"><div class="card" data-k="2"><p class="mono">Zakladatel, od roku 2024</p><h2>Bohemia Defense.</h2><p>Nezávislé analýzy evropského obranného průmyslu.</p><div class="odkazy"><a href="https://bohemiadefense.com/cs/">Číst Bohemia Defense</a></div></div></section>
 <section class="sp" id="oreorbit"><div class="card" data-k="3"><p class="mono">Autor, 2026</p><h2>OreOrbit.</h2><p>Živý atlas surovin, na&nbsp;kterých stojí evropská obrana.</p><div class="odkazy"><a href="https://bohemiadefense.com/atlas/?lang=cs">Otevřít OreOrbit</a></div></div></section>
@@ -464,7 +466,7 @@ h1{font-size:84px;margin-bottom:20px}h2{font-size:52px;margin-bottom:14px}p{font
 <section class="sp" id="cesta"><div class="card" data-k="5"><h2>Cesta.</h2><ol class="path"><li><time>2024</time><span>Založení Bohemia Defense.</span></li><li><time>2025–26</time><span>Ekonomická diplomacie na&nbsp;MZV.</span></li><li><time>2026</time><span>Exportní poradenství v&nbsp;CzechTrade.</span></li><li><time>2026</time><span>Vytvoření atlasu OreOrbit.</span></li></ol></div></section>
 <section class="sp" id="media"><div class="card" data-k="6"><p class="mono">Čínská služba, 2025</p><h2>BBC News.</h2><p>Citace v&nbsp;článku o&nbsp;sledování tchajwanské viceprezidentky v&nbsp;Praze.</p><div class="odkazy"><a href="https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad">Číst článek</a><a href="/cs/media/">Pro média</a></div></div></section>
 <section class="sp" id="reference"><div class="card" data-k="7"><p class="mono">Reference</p><h2>„Rychle, věcně a&nbsp;s&nbsp;dobrou znalostí oboru.“</h2><p class="mono">Prof. Dalibor Štys, Spectral Spaces, 2026</p></div></section>
-<section class="sp" id="kontakt"><div class="card" data-k="8"><p class="mono">Kontakt</p><h2>O&nbsp;titulek napřed.</h2><p><a class="addr" href="mailto:david@madali.cz">david@madali.cz</a></p><div class="odkazy"><a href="https://calendly.com/david-madali/30min" rel=noopener>Domluvit hovor</a><a href="https://www.linkedin.com/in/davidmadali/" rel=me>LinkedIn</a></div></div></section>
+<section class="sp" id="kontakt"><div class="card" data-k="8"><h2>Kontakt.</h2><p><a class="addr" href="mailto:david@madali.cz">david@madali.cz</a></p><div class="odkazy"><a href="https://calendly.com/david-madali/30min" rel=noopener>Domluvit hovor</a><a href="https://www.linkedin.com/in/davidmadali/" rel=me>LinkedIn</a></div></div></section>
 </main>
 <footer><span>David Madali, Praha</span><span>Země: NASA Blue Marble a&nbsp;Black Marble. Ruda titanu: ilmenit, GeoDIL č. 1401.</span></footer>
 <script src="/pribeh/2612a/three.min.js" defer onerror="document.documentElement.classList.remove('js','wide')"></script>
