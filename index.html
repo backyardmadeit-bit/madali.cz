@@ -14,6 +14,7 @@
 <link rel="alternate" hreflang="x-default" href="https://madali.cz/">
 <link rel="me" href="https://www.linkedin.com/in/davidmadali/">
 <link rel="preload" href="/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/david-madali-bw-2026-12.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23050607'/%3E%3Cpath fill='%23eceee9' fill-rule='evenodd' d='M0.5 2.5h3v3h-3z'/%3E%3Cpath fill='%23eceee9' fill-rule='evenodd' d='M4.5 2.5h3v3h-3z'/%3E%3Cpath fill='%23eceee9' fill-rule='evenodd' d='M8.5 2.5h3v3h-3z'/%3E%3Cpath fill='%23eceee9' fill-rule='evenodd' d='M12.5 2.5h3v3h-3z'/%3E%3Cpath fill='%23eceee9' fill-rule='evenodd' d='M0.5 6.5h3v3h-3z'/%3E%3Cpath fill='%23eceee9' fill-rule='evenodd' d='M4.5 6.5h3v3h-3z'/%3E%3Cpath fill='%23eceee9' fill-rule='evenodd' d='M8.5 6.5h3v3h-3z'/%3E%3Cpath fill='%23eceee9' fill-rule='evenodd' d='M12.5 6.5h3v3h-3z'/%3E%3Cpath fill='%23eceee9' fill-rule='evenodd' d='M0.5 10.5h3v3h-3z'/%3E%3Cpath fill='%23eceee9' fill-rule='evenodd' d='M4.5 10.5h3v3h-3z'/%3E%3Cpath fill='%23eceee9' fill-rule='evenodd' d='M8.5 10.5h3v3h-3zM9.5 11.5v1h1v-1z'/%3E%3Cpath fill='%23eceee9' fill-rule='evenodd' d='M12.5 10.5h3v3h-3zM13.5 11.5v1h1v-1z'/%3E%3C/svg%3E">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="David Madali">
@@ -396,242 +397,80 @@
 @font-face{font-family:"Hanken Grotesk";src:url(/fonts/hanken-grotesk-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-024F}
 @font-face{font-family:"DM Mono";src:url(/fonts/dm-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
 @font-face{font-family:"DM Mono";src:url(/fonts/dm-mono-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0100-024F}
-*{margin:0;padding:0;box-sizing:border-box}
-html{background:#050607}
-body{color:#eceee9;font:400 18px/1.55 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
-a:hover{color:#fff}
-.mono{font-family:"DM Mono",ui-monospace,monospace}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-#film{position:fixed;left:0;top:0;width:100vw;height:100vh;height:100lvh;z-index:-2;display:block}
-.stin{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(5,6,7,.78),rgba(5,6,7,.42) 38%,rgba(5,6,7,0) 54%)}
-header.top{position:fixed;left:0;right:0;top:0;z-index:5;display:flex;gap:28px;align-items:center;padding:16px 4vw;background:#050607;border-bottom:1px solid rgba(236,238,233,.2);font-size:15px}
-header.top b{margin-right:auto;font-weight:700}
-header.top a{text-decoration:none;padding:4px 0}
-.scena{min-height:142vh;padding:0 4vw;scroll-margin-top:0}
-.obsah{position:sticky;top:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center;width:min(40vw,560px);padding:90px 0 40px}
-h1{font-size:clamp(64px,9vw,148px);line-height:.94;letter-spacing:-.025em;font-weight:600}
-h1 span{display:block}
-h2{font-size:clamp(34px,4.2vw,66px);line-height:1.04;letter-spacing:-.018em;font-weight:600;margin-bottom:22px}
-h3{font-size:21px;font-weight:600;margin-bottom:8px}
-.role,.meta,figcaption{font:400 14px/1.5 "DM Mono",ui-monospace,monospace;color:#a9aca6}
-.role{margin-bottom:16px}
-p{max-width:44ch;margin-bottom:14px;color:#d6d8d2}
-.claim{font-size:clamp(22px,2vw,30px);color:#eceee9;margin:26px 0 18px}
-.odkazy{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:14px;font-weight:600}
+:root{--bg:#050607;--paper:#eceee9;--mute:#a0a59f;--line:#23272a;--pad:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{color:var(--paper);font:400 17px/1.45 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--paper);outline-offset:4px}
+.mono{font-family:"DM Mono",ui-monospace,monospace;font-size:13px;color:var(--mute);margin-bottom:8px;line-height:1.4}
+header.top{position:fixed;left:0;right:0;top:0;height:56px;display:flex;align-items:center;gap:20px;padding:0 var(--pad);background:var(--bg);border-bottom:1px solid var(--line);font-size:15px;z-index:5}
+header.top>:first-child{margin-right:auto;font-weight:650;white-space:nowrap}
+header.top a{text-decoration:none;padding:12px 0}header.top a:hover{text-decoration:underline}
+h1{font-size:50px;line-height:.98;letter-spacing:-.02em;font-weight:650;margin-bottom:16px}h1 span{display:block}
+h2{font-size:34px;line-height:1.06;letter-spacing:-.015em;font-weight:650;margin-bottom:10px;text-wrap:balance}
+p{color:#cfd3ce;text-wrap:pretty}
+p.lead{font-size:20px;color:var(--paper);margin-bottom:6px}
 ul,ol{list-style:none}
-.zed{min-height:0;padding:40vh max(4vw,100% - 1120px - 4vw) 50vh 4vw;background:linear-gradient(180deg,rgba(5,6,7,0),rgba(5,6,7,.74) 36vh,rgba(5,6,7,.74) calc(100% - 46vh),rgba(5,6,7,0))}
-.zed .orbit-c{max-width:none;font-size:13px}
-#h-path{scroll-margin-top:96px}
-.kit a{white-space:nowrap}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:7vh 5vw}
-.block{margin-bottom:12vh}
-.q{font-size:clamp(22px,2.2vw,32px);line-height:1.35;color:#eceee9}
-.press a{font-weight:600}
-.orbit{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:8px}
-.orbit img{display:block;width:100%;height:auto}
-.orbit figcaption{margin-top:8px}
-.orbit-c{font:400 14px/1.5 "DM Mono",ui-monospace,monospace;color:#a9aca6;margin-bottom:12vh}
-.path li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:14px 0;border-top:1px solid rgba(236,238,233,.18)}
-.path time{color:#a9aca6;font-size:14px}
-.latest li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:14px 0;border-top:1px solid rgba(236,238,233,.18)}
-.latest li.pic{grid-template-columns:200px 120px minmax(0,1fr);align-items:center}
-.latest a.th img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:left}
-.latest time{color:#a9aca6;font-size:14px}
-.latest a{text-decoration:none}.latest a:hover{text-decoration:underline}
-.kit-lede{max-width:60ch}
-.kit-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px}
-.kit h3{color:#a9aca6;font-size:15px;font-weight:500}
-.kit-list li{padding:10px 0;border-top:1px solid rgba(236,238,233,.18)}
-.kit-list a{font-weight:600;margin-left:6px}
-.kit-bios{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:30px;margin-top:40px}
-.kit-bios p{font-size:16px}
-.kit-photos{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:30px}
-.kit-book{margin-top:22px}
-.pill{font:600 15px "Hanken Grotesk",system-ui,sans-serif;color:inherit;background:none;border:1px solid rgba(236,238,233,.4);padding:9px 16px;cursor:pointer;text-decoration:none;display:inline-block}
-.pill:hover{border-color:#eceee9}
-#kontakt{margin-top:110vh;min-height:120vh}
-#kontakt .obsah{justify-content:flex-start;padding-top:110px;width:min(62vw,900px)}
-.mail{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-bottom:14px}
-.addr{font-size:clamp(22px,2.2vw,32px);font-weight:600}
-.links{display:flex;flex-wrap:wrap;gap:8px 26px;font-weight:600}
-#kontakt .obsah::before{content:"";position:absolute;top:0;bottom:0;left:-4vw;width:100%;z-index:-1;background:linear-gradient(90deg,rgba(5,6,7,.9) 55%,rgba(5,6,7,0));-webkit-mask-image:linear-gradient(180deg,transparent,#000 110px,#000 68%,transparent 92%);mask-image:linear-gradient(180deg,transparent,#000 110px,#000 68%,transparent 92%)}
-footer{background:#050607;display:flex;flex-wrap:wrap;gap:6px 28px;font:400 13px/1.6 "DM Mono",ui-monospace,monospace;color:#8a8d87;padding:24px 4vw 30px}
-@media (max-width:820px),(orientation:portrait){
- body{font-size:17px}
- header.top{gap:16px;font-size:14px}
- header.top a.skryt{display:none}
- .stin{background:linear-gradient(0deg,rgba(5,6,7,.94),rgba(5,6,7,.82) 30%,rgba(5,6,7,0) 58%)}
- .scena{min-height:128vh}
- .obsah{width:100%;justify-content:flex-end;padding-bottom:34px}
- h1{font-size:clamp(58px,17vw,110px)}
- h2{margin-bottom:12px}
- .zed{min-height:0;padding:24vh 4vw 30vh}
- .zed .orbit-c{font-size:13px;margin-bottom:34px}
- .zed h2{font-size:30px;margin-bottom:10px}
- .zed p,.zed li{font-size:16px;line-height:1.45;margin-bottom:8px}
- .duo{grid-template-columns:1fr;gap:34px}
- .block,.orbit-c{margin-bottom:34px}
- .orbit{gap:8px}
- .latest li,.latest li.pic{grid-template-columns:minmax(0,1fr);gap:6px}
- .latest li.pic a.th{max-width:240px}
- .kit-grid,.kit-bios{grid-template-columns:minmax(0,1fr);gap:18px}
- .orbit figcaption{display:none}
- .path li{display:block;padding:8px 0;margin:0}
- .path time{margin-right:10px}
- .q{font-size:20px}
- #kontakt{margin-top:105vh;min-height:118vh}
- #kontakt .obsah{width:100vw;margin-left:-4vw;padding:80px 4vw 56px;min-height:0;background:linear-gradient(180deg,rgba(5,6,7,0),rgba(5,6,7,.94) 70px,rgba(5,6,7,.94) 76%,rgba(5,6,7,0))}
- #kontakt h2{font-size:34px;margin-bottom:10px}
+footer{position:relative;z-index:4;background:var(--bg);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 28px;font:400 13px/1.6 "DM Mono",ui-monospace,monospace;color:var(--mute);padding:22px var(--pad) 28px}
+@media (min-width:700px){:root{--pad:56px}header.top{font-size:16px;gap:28px}}
+/* bez skriptu nebo WebGL: obyčejná stránka pod sebou */
+#c,#europa,#sonda{display:none}
+.sp{padding:40px var(--pad);max-width:760px}.sp:first-child{padding-top:0}
+#foto{display:block;width:calc(100% + 2*var(--pad));max-width:none;margin:56px calc(-1*var(--pad)) 24px;height:auto}
+.odkazy{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:10px}
+.odkazy a{font:600 17px/1.4 "Hanken Grotesk",system-ui,sans-serif;color:inherit;background:none;border:0;padding:5px 0;cursor:pointer;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.path li{display:grid;grid-template-columns:68px 1fr;gap:6px;padding:7px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.35}
+.path time{font:400 13px/1.6 "DM Mono",ui-monospace,monospace;color:var(--mute)}
+.addr{font-size:20px}
+/* příběh: plátno a texty stojí, stránka řídí děj */
+.js #c{display:block;position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:1;pointer-events:none}
+.js #sonda{display:block;position:fixed;left:0;top:0;width:0;height:100vh;height:100svh;visibility:hidden}
+.js #europa{display:block;position:fixed;left:0;right:0;top:0;height:74vh;background:url(/pribeh/2612a/europa.webp) center top/cover;visibility:hidden;pointer-events:none;will-change:transform,opacity;-webkit-mask-image:linear-gradient(#000 0 62%,transparent);mask-image:linear-gradient(#000 0 62%,transparent)}
+.js .sp{height:100vh;padding:0;max-width:none}
+.js #foto{position:fixed;left:0;top:56px;width:100%;height:64vh;margin:0;object-fit:cover;object-position:50% 12%;transform-origin:38% 64%;will-change:transform,opacity;pointer-events:none;-webkit-mask-image:linear-gradient(#000 0 72%,transparent);mask-image:linear-gradient(#000 0 72%,transparent)}
+.js #intro,.js .card{position:fixed;left:var(--pad);right:var(--pad);bottom:30px;z-index:3}
+.js .card{opacity:0;pointer-events:none;text-shadow:0 1px 12px var(--bg),0 0 4px var(--bg)}
+@media (min-width:700px){
+h1{font-size:84px;margin-bottom:20px}h2{font-size:52px;margin-bottom:14px}p{font-size:21px}p.lead,.addr{font-size:24px}
+.mono{font-size:15px;margin-bottom:12px}
+.odkazy{margin-top:14px;gap:6px 28px}.odkazy a{font-size:19px}
+.path li{font-size:18px;grid-template-columns:96px 1fr;padding:11px 0}.path time{font-size:15px}
+.js #intro,.js .card{right:auto;width:600px;bottom:56px}
 }
-@media (max-height:520px) and (orientation:landscape){
- .obsah{padding:66px 0 14px;width:min(46vw,480px)}
- h1{font-size:56px}h2{font-size:30px;margin-bottom:10px}
- p{font-size:15px;margin-bottom:8px}.claim{font-size:19px;margin:12px 0 8px}
- #kontakt .obsah{padding-top:70px}
-}
-.scena .obsah{text-shadow:0 0 4px rgba(5,6,7,.95),0 0 14px rgba(5,6,7,.9),0 0 30px rgba(5,6,7,.8)}
-.scena .pill{text-shadow:none}
-@media (min-width:821px) and (orientation:landscape){#uvod p{max-width:min(34ch,25vw)}#uvod .claim{max-width:none}#uvod h1{font-size:min(9vw,148px,21vh)}}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-/* první obrazovka: fotka bez rámu, stejná kompozice jako náhled při sdílení */
-#uvod{background:#050607;box-shadow:0 30px 60px 30px #050607}
-#uvod .obsah{text-shadow:0 0 12px rgba(5,6,7,.9)}
-.foto{position:absolute;right:-4vw;top:54px;height:calc(100% - 54px);width:auto;max-width:none;z-index:-1;-webkit-mask-image:linear-gradient(90deg,transparent,rgba(0,0,0,.35) 18%,#000 48%),linear-gradient(180deg,#000 74%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,rgba(0,0,0,.35) 18%,#000 48%),linear-gradient(180deg,#000 74%,transparent);mask-composite:intersect}
-#uvod .obsah{width:auto;margin-right:0;justify-content:center}
-#uvod h1,#uvod p{max-width:min(40vw,560px)}
-@media (max-width:820px),(orientation:portrait){
- .foto{left:0;right:auto;width:100vw;margin-left:-4vw;height:64%;object-fit:cover;object-position:50% 12%;-webkit-mask-image:linear-gradient(180deg,#000 56%,transparent);mask-image:linear-gradient(180deg,#000 56%,transparent)}
- #uvod .obsah{justify-content:flex-end}
- #uvod h1,#uvod p{max-width:none}
-}
-h2,#uvod p{text-wrap:balance}
-.meta+a{display:inline-block;padding:3px 0}
-@media (orientation:portrait) and (min-width:600px){.stin{background:linear-gradient(0deg,rgba(5,6,7,.94),rgba(5,6,7,.8) 22%,rgba(5,6,7,0) 44%)}}
-@media (orientation:portrait) and (max-height:620px){.foto{height:54%}#uvod h1{font-size:42px;margin-bottom:8px}#uvod p{font-size:15px;margin-bottom:8px}}
-#kontakt{margin-top:45vh}
-@media (max-width:820px),(orientation:portrait){#kontakt{margin-top:35vh}}
+@media (max-height:600px) and (max-width:699px){h1{font-size:42px;margin-bottom:10px}h2{font-size:29px}.js #foto{height:58vh}}
+.wide{--pad:max(40px,6vw)}
+.wide #intro,.wide .card{width:min(36vw,620px)}
+.wide #intro{top:56px;bottom:auto;height:calc(100vh - 56px);height:calc(100svh - 56px);display:flex;flex-direction:column;justify-content:center}
+.wide #foto{left:42%;width:58%;height:calc(100vh - 56px);object-position:50% 18%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 34%);mask-image:linear-gradient(90deg,transparent,#000 34%)}
+.wide #europa{height:100vh;-webkit-mask-image:none;mask-image:none}
+.wide #europa::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 8%,rgba(5,6,7,.72) 34%,transparent 58%)}
+.wide h1{font-size:clamp(52px,7.4vw,120px)}.wide h2{font-size:clamp(32px,4.1vw,66px)}
+@media (max-width:1100px){.wide p{font-size:18px}.wide p.lead,.wide .addr{font-size:20px}.wide .path li{font-size:16px;grid-template-columns:84px 1fr;padding:9px 0}.wide .odkazy a{font-size:17px}}
+@media (max-height:500px){.wide h1{font-size:46px;margin-bottom:10px}.wide h2{font-size:28px;margin-bottom:8px}.wide p{font-size:15px}.wide p.lead,.wide .addr{font-size:16px}.wide .path li{font-size:14px;padding:4px 0;grid-template-columns:68px 1fr}.wide .path time,.wide .mono{font-size:13px;margin-bottom:4px}.wide .odkazy{margin-top:6px;gap:2px 20px}.wide .odkazy a{font-size:15px}}
+@media (prefers-reduced-motion:no-preference){html.hladce{scroll-behavior:smooth}}
 </style>
+<script>document.documentElement.classList.add('js');if(innerWidth>=700&&innerWidth>innerHeight*1.15)document.documentElement.classList.add('wide')</script>
 </head>
 <body>
-<canvas id="film" aria-hidden="true"></canvas><div class="stin"></div>
-<header class="top"><b>David Madali</b><a class="skryt" href="#oreorbit">OreOrbit</a><a class="skryt" href="#kniha">Book</a><a href="#h-path">Path</a><a href="#kontakt">Contact</a><a href="/cs/" hreflang="cs" lang="cs">Česky</a></header>
+<div id="europa"></div>
+<canvas id="c" aria-hidden="true"></canvas><div id="sonda" aria-hidden="true"></div>
+<header class="top"><b>David Madali</b><a href="#kontakt">Contact</a><a href="/cs/" hreflang="cs" lang="cs" aria-label="Česká verze">CS</a></header>
 <main>
-<section class="scena" id="uvod" data-s="0"><div class="obsah"><img class="foto" src="/david-madali-bw-2026-12.webp" alt="David Madali" width="1179" height="1579" fetchpriority="high"><h1><span>David</span> <span>Madali</span></h1><p class="claim" lang="en">Every rocket was once a&nbsp;rock.</p><p>Prague-based analyst of the defence industry, critical raw materials and the space economy.</p></div></section>
-<section class="scena" id="praha" data-s="0"><div class="obsah"><h2>From Prague, I&nbsp;look across Europe.</h2><p>I&nbsp;founded Bohemia Defense and built OreOrbit, an open atlas of the minerals behind Europe’s defence.</p></div></section>
-<section class="scena" id="oreorbit" data-s="2"><div class="obsah"><p class="role mono">Creator, 2026</p><h2>OreOrbit.</h2><p>A&nbsp;live atlas of the minerals behind Europe’s defence.</p><p class="odkazy"><a class="go" href="https://bohemiadefense.com/atlas/">Open OreOrbit</a></p></div></section>
-<section class="scena" id="kniha" data-s="3"><div class="obsah"><p class="role mono">Author, 2026</p><h2>The Quiet War.</h2><p>A&nbsp;book on who controls Europe’s critical raw materials. Free to read.</p><p class="odkazy"><a class="go" href="https://bohemiadefense.com/book/">Read the book</a><a class="go" href="https://books.apple.com/book/id6843177190">Apple Books</a></p></div></section>
-<section class="scena" id="bohemia" data-s="4"><div class="obsah"><p class="role mono">Founder, since 2024</p><h2>Bohemia Defense.</h2><p>Independent analysis of Europe’s defence industry.</p><p class="odkazy"><a class="go" href="https://bohemiadefense.com/">Read Bohemia Defense</a></p></div></section>
-<div class="zed" id="cesta" data-s="5">
-<div class="duo">
-  <section class="block" aria-labelledby="h-press">
-    <h2 id="h-press">In the press.</h2>
-    <div class="press">
-      <p>BBC News Chinese quoted me as an analyst on the security of the Taiwanese vice-president’s visit to Prague.</p>
-      <div class="meta mono">BBC 中文, July 2025</div>
-      <a href="https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad" rel="noopener">Read the article</a>
-    </div>
-  </section>
-  <section class="block" aria-labelledby="h-ref">
-    <h2 id="h-ref">References.</h2>
-    <div class="press">
-      <p class="q">&ldquo;He worked fast, to the point and with a&nbsp;good knowledge of the field.&rdquo;</p>
-      <p class="full">&ldquo;David Madali prepared an overview of ten Czech defence and space companies where our technology could be used, including how to approach them.&rdquo;</p>
-      <div class="meta mono">Prof. Dalibor Štys, Spectral Spaces, 2026</div>
-    </div>
-  </section>
-  </div>
-<div class="orbit"><figure><img src="/orbit-bayan-obo-2026-12.jpg" alt="Bayan Obo, China. Rare earths." width="700" height="700" loading="lazy" decoding="async"><figcaption>Bayan Obo, China. Rare earths.</figcaption></figure><figure><img src="/orbit-mittersill-2026-12.jpg" alt="Mittersill, Austria. Tungsten." width="700" height="700" loading="lazy" decoding="async"><figcaption>Mittersill, Austria. Tungsten.</figcaption></figure><figure><img src="/orbit-mountain-pass-2026-12.jpg" alt="Mountain Pass, United States. Rare earths." width="700" height="700" loading="lazy" decoding="async"><figcaption>Mountain Pass, United States. Rare earths.</figcaption></figure></div><p class="orbit-c">Contains modified Copernicus Sentinel data 2026</p>
-<section class="block" aria-labelledby="h-path">
-    <h2 id="h-path">Path.</h2>
-    <ol class="path"><li><time class="mono">2024</time><span>Founded Bohemia Defense.</span></li><li><time class="mono">2025</time><span>Quoted by BBC News Chinese as an analyst.</span></li><li><time class="mono">2025–26</time><span>Economic diplomacy at the Czech Ministry of Foreign Affairs, office of the chief economist.</span></li><li><time class="mono">2026</time><span>Export consulting at CzechTrade; set up Chytrá bezpečnost, a&nbsp;cluster of 12 security-industry companies.</span></li><li><time class="mono">2026</time><span>EUSPA training in space technologies and building a&nbsp;space business. Built OreOrbit.</span></li></ol>
-  </section>
-<section class="block" aria-labelledby="h-latest" id="latest" hidden>
-    <h2 id="h-latest">Latest analysis.</h2><ul class="latest"></ul>
-  </section>
-<section class="block kit" aria-labelledby="h-speak" id="speaking">
-    <h2 id="h-speak">Speaking and media.</h2>
-    <div>
-      <p class="kit-lede">For conferences, podcasts, panels and interviews on critical raw materials, Europe’s defence industry and the space economy.</p>
-      <details class="kit-more"><summary>Topics and bios</summary><div class="kit-grid">
-        <div><h3>Topics</h3><ul class="kit-list"><li>Europe’s defence runs on twelve minerals: where the dependency really sits</li><li>Export controls as a&nbsp;weapon: what China’s licensing means for European factories</li><li>Watching supply chains from orbit: satellites, ships and open data</li><li>Central Europe’s defence-industry boom and its raw-material bottlenecks</li></ul></div>
-        <div><h3>Media</h3><ul class="kit-list"><li>BBC News Chinese, July 2025: quoted as an analyst on the security of the Taiwanese vice-president’s visit to Prague<a href="https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad" rel="noopener">Read</a></li><li>OreOrbit Dependency Index: a&nbsp;monthly figure, free to quote with credit<a href="https://bohemiadefense.com/atlas/p/dependency-index.html" rel="noopener">Open</a></li></ul></div>
-      </div>
-      <div class="kit-bios">
-        <div><h3>Short bio</h3><p id="bio-s">David Madali is a&nbsp;Prague-based analyst of the defence industry, critical raw materials and the space economy. He founded Bohemia Defense and built OreOrbit, an open atlas of the minerals behind Europe’s defence. BBC News has quoted him as an analyst.</p><button class="pill kit-copy" type="button" data-t="bio-s" data-c="Copied"><span>Copy</span></button></div>
-        <div><h3>Long bio</h3><p id="bio-l">David Madali is a&nbsp;Prague-based analyst of the defence industry, critical raw materials and the space economy. In 2024 he founded Bohemia Defense, an independent analysis project on Europe’s defence industry, security and foreign policy. In 2026 he built OreOrbit, a&nbsp;free, live atlas of the mines, refineries and sea routes behind the twelve minerals Europe’s defence depends on, and its monthly Dependency Index. BBC News Chinese has quoted him as an analyst. His background is in economics, economic diplomacy at the Czech Ministry of Foreign Affairs and export consulting at CzechTrade, where he set up a&nbsp;cluster of 12 security-industry companies.</p><button class="pill kit-copy" type="button" data-t="bio-l" data-c="Copied"><span>Copy</span></button></div>
-      </div>
-      </details>
-      <div class="kit-photos"><a class="pill kit-dl" href="/david-madali-press.jpg" download>Press photo, 1280 × 1600</a><a class="pill kit-dl" href="/david-madali-square.jpg" download>Square, 800 × 800</a></div>
-      <p class="kit-book">To invite David, write to <a href="mailto:david@madali.cz?subject=Invitation">david@madali.cz</a> or <a href="https://calendly.com/david-madali/30min" target="_blank" rel="noopener">pick a&nbsp;date</a></p>
-    </div>
-  </section>
-</div>
-<section class="scena contact" id="kontakt" data-s="7" aria-labelledby="h-contact"><div class="obsah"><h2 id="h-contact">Contact.</h2><div class="mail"><a class="addr" href="mailto:david@madali.cz">david@madali.cz</a>
-        <button class="pill" id="copy" type="button" data-addr="david@madali.cz" data-label="Copy email" data-done="Email copied"><span>Copy email</span></button></div><p class="book-call"><a href="https://calendly.com/david-madali/30min" target="_blank" rel="noopener">Book a&nbsp;30-minute call</a></p><p>Analysis, OreOrbit reviews, or Central European defence and space markets.</p><div class="links"><a href="https://www.linkedin.com/in/davidmadali/" rel="me">LinkedIn</a><a href="https://bohemiadefense.com/">Bohemia Defense</a><a href="https://bohemiadefense.com/atlas/">OreOrbit</a></div></div></section>
+<section class="sp" id="uvod"><img id="foto" src="/david-madali-bw-2026-12.webp" alt="David Madali" width="1179" height="1579" fetchpriority="high"><div id="intro"><h1><span>David</span> <span>Madali</span></h1><p>Prague-based analyst of the defence industry, critical raw materials and the space economy.</p></div></section>
+<section class="sp" id="ruda"><div class="card" data-k="1"><p class="mono">Titanium ore</p><h2>Every rocket was once a&nbsp;rock.</h2></div></section>
+<section class="sp" id="bohemia"><div class="card" data-k="2"><p class="mono">Founder, since 2024</p><h2>Bohemia Defense.</h2><p>Independent analysis of Europe’s defence industry.</p><div class="odkazy"><a href="https://bohemiadefense.com/">Read Bohemia Defense</a></div></div></section>
+<section class="sp" id="oreorbit"><div class="card" data-k="3"><p class="mono">Creator, 2026</p><h2>OreOrbit.</h2><p>A&nbsp;live atlas of the minerals behind Europe’s defence.</p><div class="odkazy"><a href="https://bohemiadefense.com/atlas/">Open OreOrbit</a></div></div></section>
+<section class="sp" id="kniha"><div class="card" data-k="4"><p class="mono">Author, 2026</p><h2>The Quiet War.</h2><p>One stamp in Beijing may decide how strong Europe will be. The book is free.</p><div class="odkazy"><a href="https://bohemiadefense.com/book/">Read the book</a><a href="https://books.apple.com/book/id6843177190">Apple Books</a></div></div></section>
+<section class="sp" id="cesta"><div class="card" data-k="5"><h2>Path.</h2><ol class="path"><li><time>2024</time><span>Founded Bohemia Defense.</span></li><li><time>2025</time><span>Quoted by BBC News as an analyst.</span></li><li><time>2025–26</time><span>Economic diplomacy, Czech Foreign Ministry.</span></li><li><time>2026</time><span>CzechTrade and a&nbsp;cluster of 12 companies.</span></li><li><time>2026</time><span>Built OreOrbit.</span></li></ol></div></section>
+<section class="sp" id="media"><div class="card" data-k="6"><p class="mono">BBC News Chinese, 2025</p><h2>The BBC quoted me.</h2><p>The story covered the surveillance of Taiwan’s <span style="white-space:nowrap">vice-president</span> in Prague.</p><div class="odkazy"><a href="https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad">Read the article</a><a href="/media/">For the media</a></div></div></section>
+<section class="sp" id="reference"><div class="card" data-k="7"><h2>References.</h2><p class="lead">“David Madali prepared an overview of ten Czech defence and space companies where our technology could be used, including how to approach them.”</p><p class="mono">Prof. Dalibor Štys, Spectral Spaces, 2026</p></div></section>
+<section class="sp" id="kontakt"><div class="card" data-k="8"><p class="mono">Contact</p><h2>From Prague, I&nbsp;look across Europe.</h2><p><a class="addr" href="mailto:david@madali.cz">david@madali.cz</a></p><div class="odkazy"><a href="https://calendly.com/david-madali/30min" rel=noopener>Book a&nbsp;call</a><a href="https://www.linkedin.com/in/davidmadali/" rel=me>LinkedIn</a></div></div></section>
 </main>
-<footer><span>David Madali, Prague</span><span class="mono">50.08° N, 14.44° E</span><span>Prague photograph: <a href="https://commons.wikimedia.org/wiki/File:Old_Town_Square_Prague_at_Sunset_(34801174120).jpg">Nan Palmero</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, edited. Earth at night: NASA Black Marble 2016.</span></footer>
-
-<script>(()=>{
-const I={"l": {"n": 382, "stopy": [15, 15, 85, 145, 205, 265, 265, 381]}, "p": {"n": 382, "stopy": [15, 15, 85, 145, 205, 265, 265, 381]}}, V='/film/2612c/', EN=true, cv=document.getElementById('film'), cx=cv.getContext('2d');
-const klid=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let k, n, cache=new Map(), vadne=new Set(), beha=0, body=[], cil=0, ted=0, posl=-1, svit=klid?15:0;
-const sekce=[...document.querySelectorAll('[data-s]')];
-function url(i){ return V+k+(EN&&i>=86&&i<=204?'-en':'')+'/'+String(i).padStart(4,'0')+'.webp'; }
-function nacti(i){ if(i<0||i>=n||beha>=8||cache.has(i)) return; const u=url(i), M=cache; if(vadne.has(u)) return; M.set(i,null); beha++;
-  fetch(u).then(r=>r.ok?r.blob():Promise.reject()).then(b=>createImageBitmap(b)).then(m=>{ if(M!==cache||!M.has(i)){ m.close(); return; } M.set(i,m); posl=-1; })
-  .catch(()=>{ vadne.add(u); M.delete(i); }).finally(()=>{ beha--; }); }
-let predem='';
-async function prednacti(){ const K=k; if(predem===K||navigator.connection?.saveData) return; predem=K; const videl=new Set();
-  const c=navigator.connection, sit=c?.type; if(sit==='cellular'||/2g|3g/.test(c?.effectiveType||'')) return;
-  for(const krok of [6,2,1]){ const rada=[]; for(let i=0;i<n;i+=krok) if(!videl.has(i)){ videl.add(i); rada.push(i); }
-    for(let a=0;a<rada.length;a+=4){ if(k!==K) return; await Promise.all(rada.slice(a,a+4).map(i=>fetch(url(i),{priority:'low'}).then(r=>r.blob()).catch(()=>{}))); } } }
-const ostre=new Map();
-function ostry(i){ const u=V+k+'-h'+(EN&&i===I[k].stopy[3]?'-en':'')+'/'+String(i).padStart(4,'0')+'.webp'; let m=ostre.get(u);
-  if(!m){ m=new Image(); m.src=u; if(m.decode) m.decode().catch(()=>{}); ostre.set(u,m); if(ostre.size>4) ostre.delete(ostre.keys().next().value); } return m; }
-function uklid(i){ for(const [j,m] of cache) if((j<i-14||j>i+30)&&!I[k].stopy.includes(j)){ if(m) m.close(); cache.delete(j); } }
-function rozmer(){ const nk=innerHeight>innerWidth?'p':'l'; if(nk!==k){k=nk;n=I[k].n;for(const m of cache.values()) if(m) m.close();cache=new Map();posl=-1;setTimeout(prednacti,1500)}
-  const d=Math.min(devicePixelRatio||1,2), sw=Math.round(cv.clientWidth*d), sh=Math.round(cv.clientHeight*d); if(cv.width!==sw||cv.height!==sh){cv.width=sw;cv.height=sh;posl=-1;cv.dataset.h=''}
-  body=[]; const vh=innerHeight; I[k].stopy.forEach(nacti);
-  // film stojí na zastávce, dokud je její text uprostřed obrazovky; u dlouhé sekce po celé její délce
-  const konec=document.documentElement.scrollHeight-vh; let drive=0;
-  sekce.forEach(s=>{ const f=I[k].stopy[+s.dataset.s], r=s.getBoundingClientRect(), t=r.top+scrollY, h=r.height, o=s.querySelector('.obsah');
-    let od, ko;
-    if(!o||h>vh*2){ od=t-vh*.12; ko=t+h-vh*1.3; }
-    else{ od=t-vh*.2; ko=t+h-Math.max(o.offsetHeight,vh)+vh*.12; }
-    od=Math.min(konec,Math.max(drive,od,0)); ko=Math.min(konec,Math.max(od,ko)); drive=ko; body.push([od,f],[ko,f]); }); posun(); }
-function posun(){ const y=scrollY; let f=body[0][1];
-  for(let i=0;i<body.length;i++){ const [p,q]=body[i]; if(y>=p){f=q; const d=body[i+1]; if(d&&y<d[0]&&d[0]>p) f=q+(d[1]-q)*(y-p)/(d[0]-p);} }
-  if(klid) f=I[k].stopy.reduce((a,b)=>Math.abs(b-f)<Math.abs(a-f)?b:a);
-  cil=f; }
-let cas=0;
-function kresli(now){
-  const dt=cas?Math.min(250,now-cas):16.7; cas=now;
-  ted+= klid||Math.abs(cil-ted)>170 ? cil-ted : (cil-ted)*(1-Math.pow(.87,dt/16.7));
-  let i=Math.round(ted); if(scrollY<8&&svit<15){ svit+=.35; i=Math.min(15,Math.round(svit)); ted=i; }
-  nacti(i); for(let j=1;j<=30;j++){ nacti(i+j); if(j<=14) nacti(i-j); }
-  let j=-1; for(let d=0;d<90;d++){ if(cache.get(i-d)){ j=i-d; break; } if(cache.get(i+d)){ j=i+d; break; } }
-  if(j>=0&&j!==posl&&(posl<0||Math.abs(j-i)<=Math.abs(posl-i))){ vykresli(cache.get(j)); posl=j; cv.dataset.h=''; cv.dataset.f=j; uklid(i); }
-  const s=I[k].stopy.indexOf(i);
-  if(s>=0&&Math.abs(cil-ted)<.6){ const h=ostry(i); if(h.complete&&h.naturalWidth&&cv.dataset.h!==h.src+cv.width){ vykresli(h,true); cv.dataset.h=h.src+cv.width; posl=i; } }
-  else cv.dataset.h='';
-  requestAnimationFrame(kresli); }
-function vykresli(m,ostre_){ const mw=m.naturalWidth||m.width, mh=m.naturalHeight||m.height, s=Math.max(cv.width/mw,cv.height/mh), w=mw*s, h=mh*s;
-  cx.imageSmoothingQuality=ostre_?'high':'low'; cx.drawImage(m,(cv.width-w)/2,(cv.height-h)*(k==='p'?.08:cv.width/cv.height>1.95?0:.2),w,h); }
-addEventListener('scroll',posun,{passive:true}); addEventListener('resize',rozmer);
-addEventListener('load',rozmer); document.fonts.ready.then(rozmer); new ResizeObserver(rozmer).observe(document.body);
-rozmer(); requestAnimationFrame(kresli);
-const cb=document.getElementById('copy');
-cb.addEventListener('click',async()=>{ const a=cb.dataset.addr;
-  try{ await navigator.clipboard.writeText(a); }catch(e){ const t=document.createElement('textarea'); t.value=a; document.body.appendChild(t); t.select(); try{document.execCommand('copy')}catch(x){} t.remove(); }
-  cb.querySelector('span').textContent=cb.dataset.done; setTimeout(()=>{cb.querySelector('span').textContent=cb.dataset.label},2200); });
-})();</script>
-<script>(function(){function ooHit(e){try{if(navigator.doNotTrack==="1"||navigator.globalPrivacyControl)return;var u="https://bohemiadefense.com/atlas/count.php?e="+encodeURIComponent(e);if(navigator.sendBeacon)navigator.sendBeacon(u);else fetch(u,{method:"POST",mode:"no-cors",keepalive:true});}catch(x){}}document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a,button");if(!a)return;var h=a.getAttribute("href")||"";if(/^mailto:/.test(h))ooHit("act:mail");else if(/sample-assessment/.test(h))ooHit("act:sample");else if(/services(-cs)?\.html/.test(h))ooHit("act:services");else if(/linkedin\.com/.test(h))ooHit("act:linkedin");else if(a.id==="nav-tour")ooHit("act:tour");},true);
-ooHit("madali:en");
-document.querySelectorAll(".kit-copy").forEach(function(b){b.addEventListener("click",function(){var t=document.getElementById(b.getAttribute("data-t")).textContent,sp=b.querySelector("span"),o=sp.textContent;var d=function(){sp.textContent=b.getAttribute("data-c");setTimeout(function(){sp.textContent=o;},2000);};ooHit("act:bio-copy");if(navigator.clipboard)navigator.clipboard.writeText(t).then(d,function(){});else d();});});
-document.querySelectorAll(".kit-dl").forEach(function(a){a.addEventListener("click",function(){ooHit("act:press-photo");});});
-var box=document.getElementById("latest"),ul=box&&box.querySelector(".latest");
-if(ul)fetch("https://bohemiadefense.com/wp-json/wp/v2/posts?per_page=30&_embed=wp:featuredmedia&_fields=link,title,date,excerpt,_links,_embedded").then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(ps){function isCz(p){var d=document.createElement("div");d.innerHTML=((p.title&&p.title.rendered)||"")+" "+((p.excerpt&&p.excerpt.rendered)||"");return (d.textContent.match(/[áčďěéíňřšťůúýž]/gi)||[]).length>=5;}ps=(ps||[]).filter(function(p){return isCz(p)===false;}).slice(0,3);if(!ps.length)return;var tmp=document.createElement("div");ps.forEach(function(p){var li=document.createElement("li"),t=document.createElement("time"),a=document.createElement("a");t.className="mono";t.textContent=new Date(p.date).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});tmp.innerHTML=(p.title&&p.title.rendered)||"";a.textContent=tmp.textContent;a.href=p.link;var m=((p._embedded||{})["wp:featuredmedia"]||[])[0],z=((m||{}).media_details||{}).sizes||{},src=(z.medium_large||z.medium||{}).source_url||(m||{}).source_url;if(src){var th=document.createElement("a"),im=document.createElement("img");th.href=p.link;th.tabIndex=-1;th.className="th";th.setAttribute("aria-hidden","true");im.src=src;im.alt="";im.loading="lazy";th.appendChild(im);li.appendChild(th);li.className="pic";}li.appendChild(t);li.appendChild(a);ul.appendChild(li);});box.hidden=false;}).catch(function(){});
-})();</script>
+<footer><span>David Madali, Prague</span><span>Earth: NASA Blue Marble and Black Marble. Titanium ore: ilmenite, GeoDIL no. 1401.</span></footer>
+<script src="/pribeh/2612a/three.min.js" defer onerror="document.documentElement.classList.remove('js','wide')"></script>
+<script src="/pribeh/2612a/pribeh.js" defer onerror="document.documentElement.classList.remove('js','wide')"></script>
+<script>(function(){function ooHit(e){try{if(navigator.doNotTrack==="1"||navigator.globalPrivacyControl)return;var u="https://bohemiadefense.com/atlas/count.php?e="+encodeURIComponent(e);if(navigator.sendBeacon)navigator.sendBeacon(u);else fetch(u,{method:"POST",mode:"no-cors",keepalive:true});}catch(x){}}document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a,button");if(!a)return;var h=a.getAttribute("href")||"";if(/^mailto:/.test(h))ooHit("act:mail");else if(/linkedin\.com/.test(h))ooHit("act:linkedin");},true);
+ooHit("madali:en");})();</script>
 </body>
 </html>

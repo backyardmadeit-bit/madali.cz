@@ -1,7 +1,7 @@
 # CLAUDE.md — madali.cz
 
-David Madali's personal page. It is one page in two languages: English in `index.html` and Czech in `cs/index.html`.
-- Static HTML with everything inline and no build step.
+David Madali's personal page. The home page is one story in two languages: English in `index.html` and Czech in `cs/index.html`. A plain page for the media sits next to it (`media/`, `cs/media/`).
+- Static HTML with inline CSS and no build step; the 3D scene is in `pribeh/`.
 - GitHub Pages serves `main` from the repo root. The custom domain is in `CNAME`, and HTTPS is enforced.
 - The OreOrbit atlas and the Bohemia Defense site live elsewhere: the `oreorbit-updater` repo and WordPress. This page links to them and mirrors some of their data (see "Data that mirrors OreOrbit").
 
@@ -10,22 +10,23 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
 ## Working rules
 - **Every change goes through a PR branch.** David merges. A merge is the release, because Pages deploys `main` within a few minutes. Never push to `main`.
 - **The repo is public.** Commit no secrets and no private notes. Commit no contact data beyond what the page already shows.
-- **Change both languages in the same PR.** The two files are full copies of each other.
+- **Change both languages in the same PR.** The EN and CS files are full copies of each other.
 - **Verify before saying "done"** (see "Checks"). After the merge, check the live page.
 
 ## Files
 | File | What |
 |---|---|
-| `index.html`, `cs/index.html` | The page in EN and CS. Each holds its own head, JSON-LD, CSS, content and scripts. |
+| `index.html`, `cs/index.html` | The story in EN and CS. Each holds its own head, JSON-LD, CSS and content. |
+| `media/index.html`, `cs/media/index.html` | Topics, media, bios with copy buttons, press photos, latest analysis (loaded from the WordPress REST API), short reference, path in full, three mine photos |
+| `pribeh/2612a/` | The scene: `pribeh.js` (all motion), `three.min.js`, ore, book covers (EN and CS), Earth textures, Europe at night. Shared by both languages. A changed file means a new folder name, because browsers cache it. |
 | `llms.txt` | Summary for AI search: expertise, profile links, background, projects, answers with links to the OreOrbit FAQ. English only. |
-| `robots.txt`, `sitemap.xml` | Allow all. The sitemap lists `/` and `/cs/` with hreflang pairs and `lastmod`. |
+| `robots.txt`, `sitemap.xml` | Allow all. The sitemap lists `/`, `/cs/`, `/media/` and `/cs/media/` with hreflang pairs and `lastmod`. |
 | `CNAME` | `madali.cz` |
 | `404.html` | Own page for missing addresses, English and Czech on one page. Same design as the bohemiadefense.com 404. |
 | `_config.yml` | Pages builds this repo with Jekyll (legacy build). The `exclude` list keeps `CLAUDE.md` off the website; without it, the file would be served as `/CLAUDE.html`. Add any new repo-only note to it. |
-| `film/2612c/{l,p,l-en,p-en}/NNNN.webp` | Frames of the scroll film: `l` landscape 1600×900, `p` portrait 720×1560, 382 each. `l-en`, `p-en` replace frames 86–204 on the English page (English book cover). Pre-rendered in Blender outside the repo. `{l,p}-h` and `{l,p}-h-en` hold the sharp stills drawn when the film rests on a stop (2560×1440, 1170×2532). A new render goes into a new folder. |
-| `david-madali-bw-2026-12.webp` | The photograph on the first screen (plain `<img class="foto">`, not part of the film) |
+| `david-madali-bw-2026-12.webp` | The photograph on the first screen (plain `<img id="foto">`) |
 | `fonts/` | Hanken Grotesk and DM Mono as self-hosted woff2, with their OFL licences |
-| `david-madali.jpg` (600×750), `david-madali-square.jpg` (800), `david-madali-press.jpg` (1280×1600) | Portraits. The press photo is the download in "Speaking and media". |
+| `david-madali.jpg` (600×750), `david-madali-square.jpg` (800), `david-madali-press.jpg` (1280×1600) | Portraits. The press photo is the download on the media pages. |
 | `og-david-madali-portret-2026-12.jpg`, `og-david-madali-portret-cs-2026-12.jpg` | Share images, EN and CS (1200×630): the portrait with the name and the brand line |
 | `og-david-madali-2026-12.jpg`, `og-david-madali-cs-2026-12b.jpg` | Older share images, kept for caches |
 | `oreorbit-2026-12-14.jpg` | Atlas screenshot (1600×1000) in the Work section, taken at atlas build 116 (twelve-squares mark). A new look means a new filename. bohemiadefense.com hotlinks it. | The older files stay until both BD homes use the new one.
@@ -35,20 +36,24 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
 1. **`<head>`:** title, description, canonical, hreflang `en`, `cs`, `x-default`, Open Graph and Twitter tags, the `seznam-wmt` tag (keep it), font preload.
 2. **JSON-LD `@graph`:** `ProfilePage` with `dateModified`, `Person` (`#person`), `Organization`, `WebApplication` (`offers` price 0 EUR, the atlas is free). Organization and WebApplication use the same `@id`s as bohemiadefense.com; keep the facts aligned with `docs/wordpress/jsonld-sitewide.html` in `oreorbit-updater`.
 3. **Inline `<style>`.**
-4. **Content:** `<canvas id="film">` behind everything, a fixed header, then:
-   - `.scena` sections with a sticky text column: `#uvod`, `#praha`, `#oreorbit`, `#kniha`, `#bohemia`, `#kontakt`
-   - `.zed` (`#cesta`): press, references, three mine photos, path, latest analysis (`#latest`, loaded from the WordPress REST API), speaking and media
-   - footer, with the credit for the Prague photograph (CC BY 2.0, required) and NASA Black Marble
-5. **Scripts:** the film script (`data-s` on a section is the index of its stop in `I.l.stopy` / `I.p.stopy`; scrolling moves between stops; `prefers-reduced-motion` jumps between them), copy buttons, and the script with the latest-analysis loader and the `ooHit("madali:en" | "madali:cs")` counter.
+4. **Content:** nine `<section class="sp">`, one per chapter: `#uvod` (photograph), `#ruda`, `#bohemia`, `#oreorbit`, `#kniha`, `#cesta`, `#media`, `#reference`, `#kontakt`. In each, `.card[data-k]` holds the text. Without JavaScript or WebGL this is an ordinary readable page.
+5. **Scene:** the class `js` on `<html>` fixes the canvas and the texts, and the sections only give the page its height. `pribeh.js` turns scroll into `u` (0 to 8). The same twelve pieces run through the story: the ore breaks into the twelve squares, which become sites on the globe, the row under the book, the path, and the launch from Prague.
+   - `size()` measures the texts and fits each chapter to the free space; `wide` puts the text left and the scene right.
+   - The inline head script sets `js` and `wide` before the first paint, with the same condition as `size()`; keep the two in step, or the first screen jumps.
+   - `hlidej()` lowers the canvas resolution when frames are slow and puts it back when that does not help.
+   - Tab brings up the chapter that holds the focused link. `prefers-reduced-motion` jumps between chapters.
+6. **Footer:** credits for the Earth images (NASA) and the ore photograph (GeoDIL, CC0).
+7. **Inline script:** the `ooHit("madali:en" | "madali:cs")` counter (`madali:en-media`, `madali:cs-media` on the media pages).
 
-The HTML is the source; edit both files directly. The book cover, the portrait and the atlas screenshot are baked into the film frames, so changing one of them needs a new render.
+The HTML is the source; edit the files directly. After a change of text, check that it does not touch the scene on a small phone (320×520).
 
 ## Data that mirrors OreOrbit
 When the atlas changes its minerals or sites, update this page in the same round.
 - **Counts in the copy:** the bios, the JSON-LD descriptions and `llms.txt`. "A cluster of 12 security-industry companies" is not a mineral count.
 - **`knowsAbout`:** the same list as `KNOWS` in `updater/oreorbit_pages.py` and the WordPress JSON-LD.
 - **FAQ links:** `llms.txt` links to OreOrbit FAQ anchors (`p/faq.html#…`, `p/faq-cs.html#…`). Never rename them.
-- **Images with text:** the atlas screenshot inside the film. A new picture gets a new filename; keep the old file. After a new share image David re-scrapes both URLs in LinkedIn Post Inspector and the Facebook Sharing Debugger.
+- **Sites:** `SITES` in `pribeh.js` holds the coordinates of the 43 sites on the globe.
+- **Images with text:** a new picture gets a new filename; keep the old file. After a new share image David re-scrapes both URLs in LinkedIn Post Inspector and the Facebook Sharing Debugger.
 
 ## Copy rules
 - **Style:**
@@ -67,20 +72,20 @@ When the atlas changes its minerals or sites, update this page in the same round
   - write "s.r.o." or any company form next to Bohemia Defense, which is a project, not a company
 - **Prices:** never type a price. The only price on the page is the free atlas's `offers` in the JSON-LD. Paid plans are described on the atlas, which reads them from its `config.js`.
 - **Facts about David** (press, path, bios) come from David. Add no claims of your own.
-- **When content changes,** bump `lastmod` for both URLs in `sitemap.xml` and `ProfilePage.dateModified` in both pages.
+- **When content changes,** bump `lastmod` for the changed URLs in `sitemap.xml` and `ProfilePage.dateModified` in both pages.
 
 ## Checks
-Before the PR, both pages must hold valid JSON-LD:
+Before the PR, all four pages must hold valid JSON-LD:
 
 ```bash
-python3 -c "import json,re;[json.loads(re.search(r'ld\+json\">(.*?)</script>',open(f,encoding='utf-8').read(),re.S).group(1)) for f in ('index.html','cs/index.html')];print('ok')"
+python3 -c "import json,re;[json.loads(re.search(r'ld\+json\">(.*?)</script>',open(f,encoding='utf-8').read(),re.S).group(1)) for f in ('index.html','cs/index.html','media/index.html','cs/media/index.html')];print('ok')"
 ```
 
 Then:
-1. **Local render:** serve the repo (`python3 -m http.server`) and open `/` and `/cs/` at desktop width and at 390 px. Check for:
+1. **Local render:** serve the repo (`python3 -m http.server`) and open all four pages at desktop width and at 390 px. Check for:
    - no console errors
    - no horizontal overflow
-   - the film follows scrolling from the portrait to Europe at night; text stays readable over it
+   - the scene follows scrolling from the portrait to the launch from Prague; no text touches it
    - in the CS page, Czech everywhere the change touched
 2. **JSON-LD changes:** after the merge, run Google's Rich Results Test on both URLs. The OreOrbit item must stay valid.
 3. **After the merge:**
