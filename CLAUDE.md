@@ -41,7 +41,7 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
    - `size()` measures the texts and fits each chapter to the free space; `wide` puts the text left and the scene right.
    - Tab brings up the chapter that holds the focused link. `prefers-reduced-motion` jumps between chapters.
 6. **Footer:** credits for the Earth images (NASA) and the ore photograph (GeoDIL, CC0).
-7. **Inline script:** copy button and the `ooHit("madali:en" | "madali:cs")` counter (`madali:en-media`, `madali:cs-media` on the media pages).
+7. **Inline script:** the `ooHit("madali:en" | "madali:cs")` counter (`madali:en-media`, `madali:cs-media` on the media pages).
 
 The HTML is the source; edit the files directly. After a change of text, check that it does not touch the scene on a small phone (320×520).
 
