@@ -22,9 +22,9 @@
 ## Background
 - 2024: founded Bohemia Defense, an independent analysis project on Europe's defence industry, security and foreign policy
 - 2025: quoted by BBC News Chinese as an analyst
-- 2025–26: economic diplomacy at the Czech Ministry of Foreign Affairs, office of the chief economist
-- 2026: export consulting at CzechTrade; set up Chytrá bezpečnost, a cluster of security-industry companies
-- 2026: EUSPA training in space technologies and building a space business; built OreOrbit
+- 2025–26: internship at the Czech Ministry of Foreign Affairs, economic diplomacy department
+- 2026: internship in export consulting at CzechTrade; helped set up Chytrá bezpečnost, a cluster of security-industry companies
+- 2026: built OreOrbit
 
 ## Questions and answers
 - [Critical raw materials and Europe's defence: questions and answers](https://bohemiadefense.com/atlas/p/faq.html): twelve answers with current data, written by David Madali and rebuilt daily (Czech: https://bohemiadefense.com/atlas/p/faq-cs.html)
