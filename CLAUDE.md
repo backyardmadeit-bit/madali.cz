@@ -27,7 +27,7 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
 | `david-madali-bw-2026-12.webp` | The photograph on the first screen (plain `<img id="foto">`) |
 | `fonts/` | Hanken Grotesk and DM Mono as self-hosted woff2, with their OFL licences |
 | `david-madali.jpg` (600×750), `david-madali-square.jpg` (800), `david-madali-press.jpg` (1280×1600) | Portraits. The press photo is the download on the media pages. |
-| `og-david-madali-claim-2026-12.jpg`, `og-david-madali-claim-cs-2026-12.jpg` | Share images, EN and CS (1200×630): the portrait with the name and the personal claim |
+| `og-david-madali-pole-2026-12.jpg`, `og-david-madali-pole-cs-2026-12.jpg` | Share images, EN and CS (1200×630): the portrait with the name and the personal claim |
 | `og-david-madali-2026-12.jpg`, `og-david-madali-cs-2026-12b.jpg` | Older share images, kept for caches |
 | `oreorbit-2026-12-14.jpg` | Atlas screenshot (1600×1000) in the Work section, taken at atlas build 116 (twelve-squares mark). A new look means a new filename. bohemiadefense.com hotlinks it. | The older files stay until both BD homes use the new one.
 | `og-david-madali.jpg`, `oreorbit.jpg`, `oreorbit-2026-11.jpg`, `oreorbit-2026-11-28.jpg` | Older versions. They stay for old links and caches; nothing on the page uses them. |
@@ -36,15 +36,17 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
 1. **`<head>`:** title, description, canonical, hreflang `en`, `cs`, `x-default`, Open Graph and Twitter tags, the `seznam-wmt` tag (keep it), font preload.
 2. **JSON-LD `@graph`:** `ProfilePage` with `dateModified`, `Person` (`#person`), `Organization`, `WebApplication` (`offers` price 0 EUR, the atlas is free). Organization and WebApplication use the same `@id`s as bohemiadefense.com; keep the facts aligned with `docs/wordpress/jsonld-sitewide.html` in `oreorbit-updater`.
 3. **Inline `<style>`.**
-4. **Content:** nine `<section class="sp">`, one per chapter: `#uvod` (photograph), `#ruda`, `#bohemia`, `#oreorbit`, `#kniha`, `#cesta`, `#media`, `#reference`, `#kontakt`. In each, `.card[data-k]` holds the text. Without JavaScript or WebGL this is an ordinary readable page.
-5. **Scene:** the class `js` on `<html>` fixes the canvas and the texts, and the sections only give the page its height. `pribeh.js` turns scroll into `u` (0 to 8). The same twelve pieces run through the story: the ore breaks into the twelve squares, which become sites on the globe, the row under the book, the path, and the launch from Prague.
+4. **Content:** nine `<section class="sp">`, one per chapter: `#uvod` (photograph), `#jezdec` (marble chess knight, carries the personal claim), `#bohemia`, `#oreorbit`, `#kniha`, `#cesta`, `#media`, `#reference`, `#kontakt`. In each, `.card[data-k]` holds the text. Without JavaScript or WebGL this is an ordinary readable page.
+5. **Scene:** the class `js` on `<html>` fixes the canvas and the texts, and the sections only give the page its height. `pribeh.js` turns scroll into `u` (0 to 8). The same twelve pieces run through the story: the marble knight breaks into the twelve squares, which become sites on the globe, the row under the book, the path, and the launch from Prague.
+   - Chapter 2 is one chess move (`tahni()` in `pribeh.js`): the knight takes a pawn, the pawn shatters, the knight leaps off and the twelve tiles of the 4×3 board turn over one by one into the Bohemia Defense mark. `sachy.bin` holds the knight and 14 pawn shards (table `SACHY`: vertices, indices, centroid). Light tiles use `mramor.webp`, dark tiles and the pawn `mramor-tmavy.webp`; the figures are lit by two matcaps (`svetlo-a.webp` diffuse, `svetlo-b.webp` highlights), the tiles by a small light with analytic shadows.
+   - Chapters are not equally long: `#jezdec` is 120vh (150vh in the wide layout; one swipe on a phone should reach the next chapter), so scroll position maps to chapters through each section's `offsetTop` (`mista()`, `kam()`), never through a fixed step. Scrolling follows a critically damped spring; after about 13 s without movement drawing stops.
    - `size()` measures the texts and fits each chapter to the free space; `wide` puts the text left and the scene right.
    - The inline head script sets `js` and `wide` before the first paint, with the same condition as `size()`; keep the two in step, or the first screen jumps.
    - `priprav()` draws every part of the scene once right after loading, so the first visit to a chapter does not stutter. Europe at night is drawn in WebGL too, not as a CSS background, for the same reason. Links have no `text-shadow`: its first painting caused a stutter.
    - Turning the phone keeps the reader in the same chapter (`target()`). When a text does not fit the window (very high zoom), the page becomes a plain one without the scene (`plochy`).
    - `hlidej()` lowers the canvas resolution when frames are slow and puts it back when that does not help.
    - Tab brings up the chapter that holds the focused link. `prefers-reduced-motion` keeps the scene tied to scrolling and turns off only what moves by itself, the zoom into the photograph and the ride through the story when a link jumps far. Do not make it static: David's iPhone showed only still pictures that way.
-6. **Footer:** credits for the Earth images (NASA) and the ore photograph (GeoDIL, CC0).
+6. **Footer:** credits for the Earth images (NASA). The knight (Poly Haven `horse_head`) and the marble (ambientCG `Marble012`, `Marble006`) are CC0 and need no credit.
 7. **Inline script:** the `ooHit("madali:en" | "madali:cs")` counter (`madali:en-media`, `madali:cs-media` on the media pages).
 
 The HTML is the source; edit the files directly. After a change of text, check that it does not touch the scene on a small phone (320×520).

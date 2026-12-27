@@ -20,11 +20,11 @@
 <meta property="og:title" content="David Madali">
 <meta property="og:description" content="David Madali je pražský analytik obranného průmyslu, kritických surovin a kosmické ekonomiky, zakladatel Bohemia Defense a autor OreOrbit.">
 <meta property="og:url" content="https://madali.cz/cs/">
-<meta property="og:image" content="https://madali.cz/og-david-madali-claim-cs-2026-12.jpg">
+<meta property="og:image" content="https://madali.cz/og-david-madali-pole-cs-2026-12.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="David Madali. O titulek napřed.">
-<meta name="twitter:image" content="https://madali.cz/og-david-madali-claim-cs-2026-12.jpg">
+<meta property="og:image:alt" content="David Madali. O hře rozhoduje jedno pole.">
+<meta name="twitter:image" content="https://madali.cz/og-david-madali-pole-cs-2026-12.jpg">
 <meta property="profile:first_name" content="David">
 <meta property="profile:last_name" content="Madali">
 <meta name="twitter:card" content="summary_large_image">
@@ -403,15 +403,16 @@ html{background:var(--bg);-webkit-text-size-adjust:100%}
 body{color:var(--paper);font:400 17px/1.45 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
 :focus-visible{outline:2px solid var(--paper);outline-offset:4px}
-#intro .claim{font-size:clamp(21px,2vw,29px);line-height:1.25;font-weight:600;color:var(--paper,#eceee9);margin-bottom:10px}
-@media (max-height:500px){.wide #intro .claim{font-size:19px;margin-bottom:6px}}
 .mono{font-family:"DM Mono",ui-monospace,monospace;font-size:13px;color:var(--mute);margin-bottom:8px;line-height:1.4}
 header.top{position:fixed;left:0;right:0;top:0;height:56px;display:flex;align-items:center;gap:20px;padding:0 var(--pad);background:var(--bg);border-bottom:1px solid var(--line);font-size:15px;z-index:5}
 header.top>:first-child{margin-right:auto;font-weight:650;white-space:nowrap}
 header.top a{text-decoration:none;padding:12px 0}header.top a:hover{text-decoration:underline}
 h1{font-size:50px;line-height:.98;letter-spacing:-.02em;font-weight:650;margin-bottom:16px}h1 span{display:block}
 h2{font-size:34px;line-height:1.06;letter-spacing:-.015em;font-weight:650;margin-bottom:10px;text-wrap:balance}
-p{color:#cfd3ce;text-wrap:pretty}
+p{color:#cfd3ce;text-wrap:pretty}#intro p,.card p{text-wrap:balance}
+/* velká písmena mají vlevo vlastní prázdno: posun, ať lícují s textem pod nimi */
+h1{margin-left:-.055em}h2{margin-left:-.05em}.ty{display:block;margin:.6em 0 0 .03em;font-size:.62em;font-weight:400;letter-spacing:0;line-height:1.3;color:#cfd3ce}
+.card[data-k="1"] h2{margin:0 0 0 -.035em}.card[data-k="1"] .r{display:block}.card[data-k="7"] h2{font-size:29px;line-height:1.14;text-indent:-.4em;margin-bottom:14px}
 p.lead{font-size:20px;color:var(--paper);margin-bottom:6px}
 ul,ol{list-style:none}
 footer{position:relative;z-index:4;background:var(--bg);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 28px;font:400 13px/1.6 "DM Mono",ui-monospace,monospace;color:var(--mute);padding:22px var(--pad) 28px}
@@ -420,7 +421,7 @@ footer{position:relative;z-index:4;background:var(--bg);border-top:1px solid var
 #c,#sonda{display:none}
 .sp{padding:40px var(--pad);max-width:760px}.sp:first-child{padding-top:0}
 #foto{display:block;width:calc(100% + 2*var(--pad));max-width:none;margin:56px calc(-1*var(--pad)) 24px;height:auto}
-.odkazy{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:10px}
+.odkazy{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px}
 .odkazy a{font:600 17px/1.4 "Hanken Grotesk",system-ui,sans-serif;color:inherit;background:none;border:0;padding:5px 0;cursor:pointer;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
 .path li{display:grid;grid-template-columns:68px 1fr;gap:6px;padding:7px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.35}
 .path time{font:400 13px/1.6 "DM Mono",ui-monospace,monospace;color:var(--mute)}
@@ -430,6 +431,7 @@ html:not(.js) .card,html:not(.js) #intro,html:not(.js) #foto{opacity:1!important
 .js #c{display:block;position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:1;pointer-events:none}
 .js #sonda{display:block;position:fixed;left:0;top:0;width:0;height:100vh;height:100svh;visibility:hidden}
 .js .sp{height:100vh;padding:0;max-width:none}
+.js #jezdec{height:120vh}
 .js #foto{position:fixed;left:0;top:56px;width:100%;height:64vh;margin:0;object-fit:cover;object-position:50% 12%;transform-origin:38% 64%;will-change:transform,opacity;pointer-events:none;-webkit-mask-image:linear-gradient(#000 0 72%,transparent);mask-image:linear-gradient(#000 0 72%,transparent)}
 .js #intro,.js .card{position:fixed;left:var(--pad);right:var(--pad);bottom:30px;z-index:3}
 .js .card{opacity:0;pointer-events:none;text-shadow:0 1px 12px var(--bg),0 0 4px var(--bg)}
@@ -437,19 +439,20 @@ html:not(.js) .card,html:not(.js) #intro,html:not(.js) #foto{opacity:1!important
 @media (min-width:700px){
 h1{font-size:84px;margin-bottom:20px}h2{font-size:52px;margin-bottom:14px}p{font-size:21px}p.lead,.addr{font-size:24px}
 .mono{font-size:15px;margin-bottom:12px}
-.odkazy{margin-top:14px;gap:6px 28px}.odkazy a{font-size:19px}
+.odkazy{margin-top:20px;gap:6px 28px}.card[data-k="7"] h2{font-size:44px;margin-bottom:20px}.odkazy a{font-size:19px}
 .path li{font-size:18px;grid-template-columns:96px 1fr;padding:11px 0}.path time{font-size:15px}
 .js #intro,.js .card{right:auto;width:600px;bottom:56px}
 }
-@media (max-height:600px) and (max-width:699px){h1{font-size:42px;margin-bottom:10px}h2{font-size:29px}.js #foto{height:58vh}}
-.wide{--pad:max(40px,6vw)}
+@media (max-height:600px) and (max-width:699px){h1{font-size:42px;margin-bottom:10px}h2{font-size:29px}.card[data-k="7"] h2{font-size:25px}.js #foto{height:58vh}}
+.wide{--pad:max(40px,6vw)}.wide #jezdec{height:150vh}
 .wide #intro,.wide .card{width:min(36vw,620px)}
+.r{display:inline-block}.wide .card[data-k="1"],.wide .card[data-k="7"]{width:min(43vw,680px)}
 .wide #intro{top:56px;bottom:auto;height:calc(100vh - 56px);height:calc(100svh - 56px);display:flex;flex-direction:column;justify-content:center}
 .wide #foto{left:42%;width:58%;height:calc(100vh - 56px);object-position:50% 18%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 34%);mask-image:linear-gradient(90deg,transparent,#000 34%)}
-.wide h1{font-size:clamp(52px,7.4vw,120px)}.wide h2{font-size:clamp(32px,4.1vw,66px)}
+.wide h1{font-size:clamp(52px,7.4vw,120px)}.wide h2{font-size:clamp(32px,4.1vw,66px)}.wide .card[data-k="7"] h2{font-size:clamp(28px,3.3vw,54px)}
 @media (max-width:1100px){.wide p{font-size:18px}.wide p.lead,.wide .addr{font-size:20px}.wide .path li{font-size:16px;grid-template-columns:84px 1fr;padding:9px 0}.wide .odkazy a{font-size:17px}}
-@media (max-height:500px){.wide h1{font-size:46px;margin-bottom:10px}.wide h2{font-size:28px;margin-bottom:8px}.wide p{font-size:15px}.wide p.lead,.wide .addr{font-size:16px}.wide .path li{font-size:14px;padding:4px 0;grid-template-columns:68px 1fr}.wide .path time,.wide .mono{font-size:13px;margin-bottom:4px}.wide .odkazy{margin-top:6px;gap:2px 20px}.wide .odkazy a{font-size:15px}}
-@media (max-height:340px){.wide .card{width:43vw}.wide h2{font-size:25px}.wide p.lead{font-size:14px;line-height:1.35}.wide .path li{padding:1px 0;font-size:13px;line-height:1.3;grid-template-columns:58px 1fr}.wide .path time{line-height:1.3;margin:0}.wide .card .mono{margin-bottom:2px}}
+@media (max-height:500px){.wide h1{font-size:46px;margin-bottom:10px}.wide h2{font-size:28px;margin-bottom:8px}.wide .card[data-k="7"] h2{font-size:25px;margin-bottom:10px}.wide p{font-size:15px}.wide p.lead,.wide .addr{font-size:16px}.wide .path li{font-size:14px;padding:4px 0;grid-template-columns:68px 1fr}.wide .path time,.wide .mono{font-size:13px;margin-bottom:4px}.wide .odkazy{margin-top:6px;gap:2px 20px}.wide .odkazy a{font-size:15px}}
+@media (max-height:340px){.wide .card{width:43vw}.wide h2{font-size:25px}.wide .card[data-k="7"] h2{font-size:22px}.wide p.lead{font-size:14px;line-height:1.35}.wide .path li{padding:1px 0;font-size:13px;line-height:1.3;grid-template-columns:58px 1fr}.wide .path time{line-height:1.3;margin:0}.wide .card .mono{margin-bottom:2px}}
 @media (prefers-reduced-motion:no-preference){html.hladce{scroll-behavior:smooth}}
 </style>
 <script>document.documentElement.classList.add('js');if(innerWidth>=700&&innerWidth>innerHeight*1.15||innerWidth>=560&&innerWidth>innerHeight*1.6)document.documentElement.classList.add('wide')</script>
@@ -458,19 +461,19 @@ h1{font-size:84px;margin-bottom:20px}h2{font-size:52px;margin-bottom:14px}p{font
 <canvas id="c" aria-hidden="true"></canvas><div id="sonda" aria-hidden="true"></div>
 <header class="top"><b>David Madali</b><a href="#kontakt">Kontakt</a><a href="/" hreflang="en" lang="en" aria-label="English version">EN</a></header>
 <main>
-<section class="sp" id="uvod"><img id="foto" src="/david-madali-bw-2026-12.webp" alt="David Madali" width="1179" height="1579" fetchpriority="high"><div id="intro"><h1><span>David</span> <span>Madali</span></h1><p class="claim">O&nbsp;titulek napřed.</p><p>Pražský analytik obranného průmyslu, kritických surovin a&nbsp;kosmické ekonomiky.</p></div></section>
-<section class="sp" id="ruda"><div class="card" data-k="1"><p class="mono">Ruda titanu</p><h2>Každá raketa začíná v&nbsp;dole.</h2></div></section>
+<section class="sp" id="uvod"><img id="foto" src="/david-madali-bw-2026-12.webp" alt="David Madali" width="1179" height="1579" fetchpriority="high"><div id="intro"><h1><span>David</span> <span>Madali</span></h1><p>Pražský analytik obranného průmyslu, kritických surovin a&nbsp;kosmické ekonomiky.</p></div></section>
+<section class="sp" id="jezdec"><div class="card" data-k="1"><h2><span class="r">O&nbsp;hře rozhoduje</span> <span class="r">jedno pole.</span> <span class="ty">Já&nbsp;vím, které.</span></h2></div></section>
 <section class="sp" id="bohemia"><div class="card" data-k="2"><p class="mono">Zakladatel, od roku 2024</p><h2>Bohemia Defense.</h2><p>Nezávislé analýzy evropského obranného průmyslu.</p><div class="odkazy"><a href="https://bohemiadefense.com/cs/">Číst Bohemia Defense</a></div></div></section>
 <section class="sp" id="oreorbit"><div class="card" data-k="3"><p class="mono">Autor, 2026</p><h2>OreOrbit.</h2><p>Živý atlas surovin, na&nbsp;kterých stojí evropská obrana.</p><div class="odkazy"><a href="https://bohemiadefense.com/atlas/?lang=cs">Otevřít OreOrbit</a></div></div></section>
 <section class="sp" id="kniha"><div class="card" data-k="4"><p class="mono">Autor, 2026</p><h2>Na&nbsp;čem stojí evropská obrana.</h2><p>O&nbsp;síle Evropy může rozhodnout jedno razítko v&nbsp;Pekingu. Kniha je zdarma.</p><div class="odkazy"><a href="https://bohemiadefense.com/kniha/">Číst knihu</a><a href="https://books.apple.com/book/id6843178101">Apple Books</a></div></div></section>
 <section class="sp" id="cesta"><div class="card" data-k="5"><h2>Cesta.</h2><ol class="path"><li><time>2024</time><span>Založení Bohemia Defense.</span></li><li><time>2025–26</time><span>Ekonomická diplomacie na&nbsp;MZV.</span></li><li><time>2026</time><span>Exportní poradenství v&nbsp;CzechTrade.</span></li><li><time>2026</time><span>Vytvoření atlasu OreOrbit.</span></li></ol></div></section>
-<section class="sp" id="media"><div class="card" data-k="6"><p class="mono">Čínská služba, 2025</p><h2>BBC News.</h2><p>Citace v&nbsp;článku o&nbsp;sledování tchajwanské viceprezidentky v&nbsp;Praze.</p><div class="odkazy"><a href="https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad">Číst článek</a><a href="/cs/media/">Pro média</a></div></div></section>
+<section class="sp" id="media"><div class="card" data-k="6"><p class="mono">V&nbsp;médiích, 2025</p><h2>BBC News.</h2><p>Citace v&nbsp;článku o&nbsp;sledování tchajwanské viceprezidentky v&nbsp;Praze.</p><div class="odkazy"><a href="https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad">Číst článek</a><a href="/cs/media/">Pro média</a></div></div></section>
 <section class="sp" id="reference"><div class="card" data-k="7"><p class="mono">Reference</p><h2>„Rychle, věcně a&nbsp;s&nbsp;dobrou znalostí oboru.“</h2><p class="mono">Prof. Dalibor Štys, Spectral Spaces, 2026</p></div></section>
 <section class="sp" id="kontakt"><div class="card" data-k="8"><h2>Kontakt.</h2><p><a class="addr" href="mailto:david@madali.cz">david@madali.cz</a></p><div class="odkazy"><a href="https://calendly.com/david-madali/30min" rel=noopener>Domluvit hovor</a><a href="https://www.linkedin.com/in/davidmadali/" rel=me>LinkedIn</a></div></div></section>
 </main>
-<footer><span>David Madali, Praha</span><span>Země: NASA Blue Marble a&nbsp;Black Marble. Ruda titanu: ilmenit, GeoDIL č. 1401.</span></footer>
+<footer><span>David Madali, Praha</span><span>Země: NASA Blue Marble a&nbsp;Black Marble.</span></footer>
 <script src="/pribeh/2612a/three.min.js" defer onerror="document.documentElement.classList.remove('js','wide')"></script>
-<script src="/pribeh/2612a/pribeh.js?v=4" defer onerror="document.documentElement.classList.remove('js','wide')"></script>
+<script src="/pribeh/2612a/pribeh.js?v=6" defer onerror="document.documentElement.classList.remove('js','wide')"></script>
 <script>(function(){function ooHit(e){try{if(navigator.doNotTrack==="1"||navigator.globalPrivacyControl)return;var u="https://bohemiadefense.com/atlas/count.php?e="+encodeURIComponent(e);if(navigator.sendBeacon)navigator.sendBeacon(u);else fetch(u,{method:"POST",mode:"no-cors",keepalive:true});}catch(x){}}document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a,button");if(!a)return;var h=a.getAttribute("href")||"";if(/^mailto:/.test(h))ooHit("act:mail");else if(/linkedin\.com/.test(h))ooHit("act:linkedin");},true);
 ooHit("madali:cs");})();</script>
 </body>
