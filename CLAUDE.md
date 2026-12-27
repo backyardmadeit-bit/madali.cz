@@ -46,7 +46,7 @@ Reply to David in Czech unless he writes in English. Be technical and brief.
    - Turning the phone keeps the reader in the same chapter (`target()`). When a text does not fit the window (very high zoom), the page becomes a plain one without the scene (`plochy`).
    - `hlidej()` lowers the canvas resolution when frames are slow and puts it back when that does not help.
    - Tab brings up the chapter that holds the focused link. `prefers-reduced-motion` keeps the scene tied to scrolling and turns off only what moves by itself, the zoom into the photograph and the ride through the story when a link jumps far. Do not make it static: David's iPhone showed only still pictures that way.
-6. **Footer:** credits for the Earth images (NASA). The knight (Poly Haven `horse_head`) and the marble (ambientCG `Marble012`, `Marble006`) are CC0 and need no credit.
+6. **Credits:** the home pages have no footer (David 27 Dec: the story ends on Contact); NASA Earth images are public domain. The knight (Poly Haven `horse_head`) and the marble (ambientCG `Marble012`, `Marble006`) are CC0 and need no credit.
 7. **Inline script:** the `ooHit("madali:en" | "madali:cs")` counter (`madali:en-media`, `madali:cs-media` on the media pages).
 
 The HTML is the source; edit the files directly. After a change of text, check that it does not touch the scene on a small phone (320×520).
