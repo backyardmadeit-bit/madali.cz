@@ -423,10 +423,9 @@ header.top details>div{position:fixed;left:0;right:0;top:56px;background:var(--b
 header.top details a{display:block;padding:14px 0;border-top:1px solid var(--line);font-size:18px;font-weight:650;line-height:1.3}header.top details a:first-child{border-top:0}header.top details a:hover{text-decoration:none}header.top details a:hover b{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
 header.top details a b{font-weight:650}header.top details a span{display:block;font-size:14px;font-weight:400;color:var(--mute)}
 @media (min-width:700px){header.top details>div{left:auto;right:var(--pad);width:340px;border:1px solid var(--line);border-top:0;padding:0 20px}}
-#intro .tisk{margin-top:12px;font-size:15px;line-height:1.4}.tisk a{display:inline-block;padding:6px 0}
-.odkazy a,.tisk a{transition:text-underline-offset .2s,text-decoration-thickness .2s}
-.odkazy a:hover,.odkazy a:focus-visible,.tisk a:hover,.tisk a:focus-visible{text-underline-offset:8px;text-decoration-thickness:2px}
-@media (prefers-reduced-motion:reduce){.odkazy a,.tisk a{transition:none}}
+.odkazy a{transition:text-underline-offset .2s,text-decoration-thickness .2s}
+.odkazy a:hover,.odkazy a:focus-visible{text-underline-offset:8px;text-decoration-thickness:2px}
+@media (prefers-reduced-motion:reduce){.odkazy a{transition:none}}
 /* bez skriptu nebo WebGL: obyčejná stránka pod sebou */
 #c,#sonda{display:none}
 .sp{padding:40px var(--pad);max-width:760px}.sp:first-child{padding-top:0}
@@ -477,7 +476,7 @@ var y=0;d.querySelector("summary").addEventListener("click",function(){y=scrollY
 var s=d.querySelector("summary"),t,m=function(e){return e.pointerType==="mouse"};d.addEventListener("pointerenter",function(e){if(m(e)){clearTimeout(t);if(!d.open){y=scrollY;d.open=true}}});d.addEventListener("pointerleave",function(e){if(m(e))t=setTimeout(z,300)});
 var k="";s.addEventListener("pointerdown",function(e){k=e.pointerType});s.addEventListener("click",function(e){if(k==="mouse"&&d.open)e.preventDefault();k=""})})();</script>
 <main>
-<section class="sp" id="uvod"><img id="foto" src="/david-madali-bw-2026-12.webp" alt="David Madali" width="1179" height="1579" fetchpriority="high"><div id="intro"><h1><span>David</span> <span>Madali</span></h1><p>Pražský analytik obranného průmyslu, kritických surovin a&nbsp;kosmické ekonomiky.</p><p class="tisk"><a href="https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad">Citován v&nbsp;BBC&nbsp;News.</a></p></div></section>
+<section class="sp" id="uvod"><img id="foto" src="/david-madali-bw-2026-12.webp" alt="David Madali" width="1179" height="1579" fetchpriority="high"><div id="intro"><h1><span>David</span> <span>Madali</span></h1><p>Pražský analytik obranného průmyslu, kritických surovin a&nbsp;kosmické ekonomiky.</p></div></section>
 <section class="sp" id="jezdec"><div class="card" data-k="1"><h2><span class="r">O&nbsp;hře rozhoduje</span> <span class="r">jedno pole.</span> <span class="ty">Já&nbsp;vím, které.</span></h2></div></section>
 <section class="sp" id="bohemia"><div class="card" data-k="2"><p class="mono">Zakladatel, od roku 2024</p><h2>Bohemia Defense.</h2><p>Tím polem bývá jeden kov, jedna továrna nebo jedno povolení k&nbsp;vývozu.</p><p>Nezávislé analýzy evropského obranného průmyslu.</p><div class="odkazy"><a href="https://bohemiadefense.com/cs/">Číst Bohemia Defense</a></div></div></section>
 <section class="sp" id="oreorbit"><div class="card" data-k="3"><p class="mono">Autor, 2026</p><h2>OreOrbit.</h2><p>Živý atlas surovin, na&nbsp;kterých stojí evropská obrana.</p><div class="odkazy"><a href="https://bohemiadefense.com/atlas/?lang=cs">Otevřít OreOrbit</a></div></div></section>
