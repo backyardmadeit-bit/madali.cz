@@ -318,6 +318,40 @@ David Madali is an AI humanist from Prague. He brings artificial intelligence in
 
 
 ---
+URL: https://madali.cz/what-to-feed-claude
+Language: en
+
+# What does Claude need to know to write like you?
+Tell it five things and add one of your own emails.
+Tell it five things: who you are, who you write to, how you write, what it must not do without you and what to do when it does not know something. Add one of your own emails to show your style. Save it in your personal preferences in the settings or in the project instructions, and you will not have to repeat it.
+
+## The test
+I made up a three-person accounting office in Brno and asked for an email telling clients that I need their December documents by Friday. The first time, the instruction was "write in a professional and engaging way". I got a polished email that anyone could have sent.
+The second time I gave it the five sentences and a sample. Claude took over the tone. In Czech it wrote, roughly: "have a look, please, at what you have for December… a phone photo is enough." I tried it in January 2027, once with each instruction, so take it as an example, not a measurement.
+
+## The five sentences
+
+- I run an accounting office in Brno. There are three of us.
+
+- I write to people who do not understand accounting and have no time for it.
+
+- Write like I do in this email: (paste your own).
+
+- Do not send or delete anything until I say yes.
+
+- If you do not know something, say so and ask me.
+
+## What to watch out for
+Do not put passwords or client data into the instructions. Even with good instructions, read the text before you send it. You answer for it.
+
+## Sources
+
+- [Anthropic: Use Claude’s personalization features](https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features)
+
+David Madali is an AI humanist from Prague. He brings artificial intelligence into companies, and he writes and speaks about how to stay human with it. Book a meeting
+
+
+---
 URL: https://madali.cz/o-mne
 Language: cs
 
@@ -627,5 +661,39 @@ Vyberte si úkol, který běžně dáváte AI, a jednou ho udělejte sami. Oba v
 - [Vaccaro, Almaatouq a Malone, Nature Human Behaviour, 2024](https://www.nature.com/articles/s41562-024-02024-1)
 
 - [Human computers, Wikimedia Commons (NASA)](https://commons.wikimedia.org/wiki/File:Human_computers_-_Dryden.jpg)
+
+David Madali je AI humanista z Prahy. Zavádí umělou inteligenci do firem, píše a přednáší o tom, jak s ní neztratit lidskost. Domluvit schůzku
+
+
+---
+URL: https://madali.cz/cim-krmit-claude
+Language: cs
+
+# Co má Claude vědět, aby psal jako já?
+Řekněte mu pět věcí a přidejte jeden vlastní e-mail.
+Řekněte mu pět věcí: kdo jste, komu píšete, jak píšete, co nesmí udělat bez vás a co má udělat, když něco neví. K popisu stylu přidejte jeden vlastní e-mail. Uložte to do vlastních pokynů v nastavení nebo do pokynů projektu a nemusíte to opakovat.
+
+## Zkouška
+Vymyslel jsem účetní kancelář v Brně o třech lidech a chtěl e-mail klientům, že do pátku potřebuju doklady za prosinec. Poprvé se zadáním „piš profesionálně a poutavě“. Přišel uhlazený e-mail, jaký by mohl poslat kdokoli.
+Podruhé jsem zadal pět vět a ukázku. E-mail od Claude ten tón převzal: „mrkněte prosím, co máte za prosinec… Stačí vyfotit mobilem.“ Zkoušel jsem to v lednu 2027, po jednom pokusu na každé zadání, takže to berte jako ukázku, ne jako měření.
+
+## Pět vět
+
+- Vedu účetní kancelář v Brně. Jsme tři.
+
+- Píšu lidem, kteří účetnictví nerozumějí a nemají na něj čas.
+
+- Piš jako já v tomhle e-mailu : (vložte vlastní).
+
+- Nic neposílej a nic nemaž, dokud neřeknu ano.
+
+- Když něco nevíš, řekni to a zeptej se mě.
+
+## Na co dát pozor
+Do pokynů nepatří hesla ani údaje klientů. I s dobrými pokyny si text před odesláním přečtěte. Odpovídáte za něj vy.
+
+## Zdroje
+
+- [Anthropic: Use Claude’s personalization features](https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features)
 
 David Madali je AI humanista z Prahy. Zavádí umělou inteligenci do firem, píše a přednáší o tom, jak s ní neztratit lidskost. Domluvit schůzku
