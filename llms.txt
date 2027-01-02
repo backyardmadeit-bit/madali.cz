@@ -144,6 +144,7 @@ Podle tónu to nepoznáte, zní pořád stejně jistě. Chtějte zdroj a otevře
 - [How should a company start with AI?](https://madali.cz/how-to-start-with-ai): Start with one task that somebody repeats every week. A plan for four weeks for a small or medium company.
 - [Who can switch off your AI?](https://madali.cz/who-can-switch-off-your-ai): In June 2026 two AI models disappeared for customers all over the world. What happened and what to ask your supplier.
 - [What does an AI humanist do?](https://madali.cz/what-is-an-ai-humanist): What an AI humanist does for a company, an entrepreneur or an individual, and why he has this name.
+- [What is the most interesting thing about AI?](https://madali.cz/most-interesting-thing-about-ai): For me it is the person who uses it. A photo from 1949, two studies and one task for tomorrow.
 - [Writing](https://madali.cz/writing)
 - [Legal information](https://madali.cz/legal)
 
@@ -157,6 +158,7 @@ Podle tónu to nepoznáte, zní pořád stejně jistě. Chtějte zdroj a otevře
 - [Čím má firma s AI začít?](https://madali.cz/jak-zacit-s-ai-ve-firme): Začněte jedním úkolem, který někdo opakuje každý týden. Postup na čtyři týdny pro malou a střední firmu.
 - [Kdo může vypnout vaši AI?](https://madali.cz/kdo-muze-vypnout-ai): V červnu 2026 zmizely zákazníkům na celém světě dva modely AI. Co se stalo a na co se zeptat dodavatele.
 - [Co dělá AI humanista?](https://madali.cz/co-dela-ai-humanista): Co AI humanista udělá pro firmu, podnikatele i jednotlivce a proč se mu tak říká.
+- [Co je na umělé inteligenci nejzajímavější?](https://madali.cz/co-je-na-ai-nejzajimavejsi): Pro mě člověk, který ji používá. Fotka z roku 1949, dvě studie a jeden úkol na zítřek.
 - [Texty](https://madali.cz/texty)
 - [Právní informace](https://madali.cz/pravni)
 

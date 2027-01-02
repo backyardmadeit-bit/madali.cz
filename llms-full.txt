@@ -288,6 +288,36 @@ David Madali is an AI humanist from Prague. He brings artificial intelligence in
 
 
 ---
+URL: https://madali.cz/most-interesting-thing-about-ai
+Language: en
+
+# What is the most interesting thing about AI?
+The most interesting part of AI is the human.
+NACA, California, 1949. Photo: NASA, public domain. The blue pencil is mine. For me it is the person who uses it. The same tool makes one task faster and leads that person to a mistake on another. The result depends on what they ask the tool to do, what they check and what they would rather do themselves.
+
+## When computer was a job
+In 1949, "computer" was a job. At a NACA station in California, the agency that became NASA, people, mostly women, copied data from test flights and worked it out with slide rules and calculators. Today a machine does that work. The question of what is left for us keeps coming back.
+In 2023, researchers studied [758 consultants at BCG](https://www.hbs.edu/faculty/publications/64700). On 18 tasks that GPT-4 could handle, people with AI finished 12% more tasks, worked about 25% faster and did better work. Then they got a complex management task that was beyond the model. With AI, they were 19% less likely to get it right.
+In 2024, Nature Human Behaviour published a [review of 106 experiments](https://www.nature.com/articles/s41562-024-02024-1). On average, a person with AI did better than a person alone, but worse than whichever was better on its own, the person or the machine. Where people were better than AI, working together helped. Where AI was better, the result got worse. The experiments go up to mid-2023, so today's models are not in them.
+
+## Who sits in front of it
+So I care less about the next model than about who sits in front of it. Do they know what they are good at? Do they open the source when the machine sounds sure? With anything, I want to know who is behind it and why. With AI, twice as much.
+
+## What to do tomorrow
+Tomorrow, pick one task you usually give to AI. Do it once yourself and compare the two results. Write down where you were better and where it was.
+
+## Sources
+
+- [Dell’Acqua et al., Harvard Business School, Working Paper 24-013, 2023](https://www.hbs.edu/faculty/publications/64700)
+
+- [Vaccaro, Almaatouq and Malone, Nature Human Behaviour, 2024](https://www.nature.com/articles/s41562-024-02024-1)
+
+- [Human computers, Wikimedia Commons (NASA)](https://commons.wikimedia.org/wiki/File:Human_computers_-_Dryden.jpg)
+
+David Madali is an AI humanist from Prague. He brings artificial intelligence into companies, and he writes and speaks about how to stay human with it. Book a meeting
+
+
+---
 URL: https://madali.cz/o-mne
 Language: cs
 
@@ -567,5 +597,35 @@ AI odpovídá. Člověk za to zodpovídá.
 - [Humanists and Humanism, Encyclopedia.com](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/humanists-and-humanism)
 
 - [J. A. Comenius in the field of the improvement of human affairs](https://czasopisma.uph.edu.pl/szk/article/download/2196/1854/3940)
+
+David Madali je AI humanista z Prahy. Zavádí umělou inteligenci do firem, píše a přednáší o tom, jak s ní neztratit lidskost. Domluvit schůzku
+
+
+---
+URL: https://madali.cz/co-je-na-ai-nejzajimavejsi
+Language: cs
+
+# Co je na umělé inteligenci nejzajímavější?
+Nejzajímavější na AI je člověk.
+NACA, Kalifornie, 1949. Foto: NASA, volné dílo. Modrá tužka je moje. Pro mě člověk, který ji používá. Stejný nástroj mu jeden úkol urychlí a u druhého ho dovede k chybě. Jak to dopadne, záleží na tom, co nástroji zadá, co po něm zkontroluje a co udělá radši sám.
+
+## Když byl computer povolání
+V roce 1949 bylo „computer“ povolání. V kalifornském středisku NACA, předchůdce NASA, přepisovali lidé, většinou ženy, údaje ze zkušebních letů a počítali je na logaritmických pravítkách a kalkulačkách. Dnes tu práci dělá stroj. Otázka, co zůstane na nás, se ale vrací.
+V roce 2023 vědci sledovali [758 konzultantů firmy BCG](https://www.hbs.edu/faculty/publications/64700). U 18 úkolů, které GPT-4 zvládal, udělali lidé s AI o 12 % úkolů víc, byli o čtvrtinu rychlejší a odvedli lepší práci. Pak dostali složitý manažerský úkol, na který model nestačil. S AI ho vyřešili správně o 19 % méně často.
+V roce 2024 vyšel v časopise Nature Human Behaviour [souhrn 106 experimentů](https://www.nature.com/articles/s41562-024-02024-1). Člověk s AI si v průměru vedl lépe než člověk sám. Hůř ale než ten z nich dvou, který byl lepší, když pracoval sám. Pokud byl silnější člověk, spolupráce pomohla. Pokud AI, výsledek se zhoršil. Zahrnuté pokusy končí v polovině roku 2023, dnešní modely v nich nejsou.
+
+## Kdo u toho sedí
+Proto mě víc než nový model zajímá, kdo u něj sedí. Ví, v čem je sám dobrý? Otevře si zdroj, když mu stroj odpoví sebejistě? U každé věci chci vědět, kdo za ní stojí a proč. U AI dvojnásob.
+
+## Co udělat zítra
+Zítra si vyberte jeden úkol, který běžně dáváte AI. Udělejte ho jednou sami a oba výsledky porovnejte. Napište si, v čem jste byli lepší vy a v čem ona.
+
+## Zdroje
+
+- [Dell’Acqua a kol., Harvard Business School, Working Paper 24-013, 2023](https://www.hbs.edu/faculty/publications/64700)
+
+- [Vaccaro, Almaatouq a Malone, Nature Human Behaviour, 2024](https://www.nature.com/articles/s41562-024-02024-1)
+
+- [Human computers, Wikimedia Commons (NASA)](https://commons.wikimedia.org/wiki/File:Human_computers_-_Dryden.jpg)
 
 David Madali je AI humanista z Prahy. Zavádí umělou inteligenci do firem, píše a přednáší o tom, jak s ní neztratit lidskost. Domluvit schůzku
