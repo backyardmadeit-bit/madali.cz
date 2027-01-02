@@ -12,7 +12,7 @@ Personal website of David Madali, AI humanist. Czech at `/`, English at `/en`.
 - Keep the `seznam-wmt` tag in `index.html` and `en.html`.
 - Keep `cs/`, `media/` and `cs/media/`. They send old links to the new pages.
 - Keep the old pictures in the root. Other websites load some of them from here, for example `oreorbit*.jpg` and `monday-*.jpg`.
-- Show no home address.
+- The registered office is only on `pravni.html` and `legal.html`. Both are `noindex`. Do not put it anywhere else.
 - No cookies, no localStorage, no tracking, no files from other servers. `pravni.html` and `legal.html` promise this. Change them first if it changes.
 - The header stays at the top on every page and has a solid background.
 - `llms.txt` and `llms-full.txt` repeat the texts of the pages. Update them together. Only true facts there.
