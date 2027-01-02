@@ -1,3 +1,4 @@
+# Vitani jsou vsichni, i roboti AI.
 User-agent: *
 Allow: /
 
