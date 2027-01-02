@@ -145,6 +145,7 @@ Podle tónu to nepoznáte, zní pořád stejně jistě. Chtějte zdroj a otevře
 - [Who can switch off your AI?](https://madali.cz/who-can-switch-off-your-ai): In June 2026 two AI models disappeared for customers all over the world. What happened and what to ask your supplier.
 - [What does an AI humanist do?](https://madali.cz/what-is-an-ai-humanist): What an AI humanist does for a company, an entrepreneur or an individual, and why he has this name.
 - [What is the most interesting thing about AI?](https://madali.cz/most-interesting-thing-about-ai): For me it is the person who uses it. A photo from 1949, two studies and one task for tomorrow.
+- [What does Claude need to know to write like you?](https://madali.cz/what-to-feed-claude): Five sentences: who you are, who you write to, how you write, what it must not do without you and what to do when it does not know.
 - [Writing](https://madali.cz/writing)
 - [Legal information](https://madali.cz/legal)
 
@@ -159,6 +160,7 @@ Podle tónu to nepoznáte, zní pořád stejně jistě. Chtějte zdroj a otevře
 - [Kdo může vypnout vaši AI?](https://madali.cz/kdo-muze-vypnout-ai): V červnu 2026 zmizely zákazníkům na celém světě dva modely AI. Co se stalo a na co se zeptat dodavatele.
 - [Co dělá AI humanista?](https://madali.cz/co-dela-ai-humanista): Co AI humanista udělá pro firmu, podnikatele i jednotlivce a proč se mu tak říká.
 - [Co je na umělé inteligenci nejzajímavější?](https://madali.cz/co-je-na-ai-nejzajimavejsi): Za mě lidé, kteří ji používají. Fotka z roku 1949, dvě studie a jeden úkol na vyzkoušení.
+- [Co má Claude vědět, aby psal jako já?](https://madali.cz/cim-krmit-claude): Pět vět: kdo jste, komu píšete, jak píšete, co nesmí udělat bez vás a co má udělat, když něco neví.
 - [Texty](https://madali.cz/texty)
 - [Právní informace](https://madali.cz/pravni)
 
