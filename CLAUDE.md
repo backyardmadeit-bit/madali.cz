@@ -13,7 +13,9 @@ Personal website of David Madali, AI humanist. Czech at `/`, English at `/en`.
 - Keep `cs/`, `media/` and `cs/media/`. They send old links to the new pages.
 - Keep the old pictures in the root. Other websites load some of them from here, for example `oreorbit*.jpg` and `monday-*.jpg`.
 - Show no home address.
-- No cookies, no tracking, no files from other servers.
+- No cookies, no localStorage, no tracking, no files from other servers. `pravni.html` and `legal.html` promise this. Change them first if it changes.
+- The header stays at the top on every page and has a solid background.
+- `llms.txt` and `llms-full.txt` repeat the texts of the pages. Update them together. Only true facts there.
 
 ## Before a merge
 - Open the home page and two other pages at 390 px and on a computer.

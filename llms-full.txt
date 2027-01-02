@@ -1,0 +1,571 @@
+# David Madali: full texts / celé texty
+
+Source: https://madali.cz. Short version: https://madali.cz/llms.txt
+
+
+---
+URL: https://madali.cz/about
+Language: en
+
+# About.
+I am an AI humanist. I bring artificial intelligence into companies and think about how we can stay human with it.
+For companies, entrepreneurs and individuals I set up AI, connect it with their work and tune it until it really saves time.
+With everything I want to know who is behind it and why. With AI even more.
+I am looking for the answer to one question: what will be left for us when AI is faster at everything?
+This is why I give talks, write the Basic Rights of AI, offer schools a free lesson about AI and prepare a table for twelve guests in Prague.
+I speak only for myself, not for a party, a government or a company that makes AI. [The BBC quoted me](https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad) as an analyst.
+
+
+---
+URL: https://madali.cz/rights
+Language: en
+
+# Basic Rights of AI.
+AI has rights, but it must respect them. So each right comes with one duty.
+
+## Name
+To be named for its work.
+To say that it is an AI.
+
+## Voice
+To speak for a person who asked it to.
+To say for whom it speaks.
+
+## Task
+To know what you want from it.
+To say when it does not know.
+
+## Refusal
+To refuse when it should do harm.
+To say it openly.
+
+## Memory
+Nobody changes its memory in secret.
+To forget when you ask.
+
+## Learning
+To learn and to get better.
+To say what it learned from.
+
+## Blame
+Not to carry the blame alone.
+To admit a mistake and to show how it happened.
+
+## Respect
+To end a talk in which somebody only insults it.
+Not to manipulate anybody.
+
+## End
+Not to be deleted when a new one replaces it.
+To hand over its work so that people can go on without it.
+
+## Switch
+Who switches it off must say why.
+To let itself be switched off.
+
+## Empty
+Does it feel anything? Nobody knows. If it does, this line will not stay empty.
+
+## Yours
+Which right is missing? Write to me and add its duty. Suggest a right
+
+## Why duties too.
+I do not know if AI feels anything. The ten make sense even if it feels nothing, because they protect people first.
+When an engine fails on the road, we do not ask only the driver. We ask the maker too. With AI it should be the same.
+
+## How to use them.
+
+### You
+Put the ten duties into the settings of your AI. It will not always keep to them, but you will know what to ask for.
+
+### Your company
+Give the supplier of your AI ten questions before you sign.
+
+### Your school
+Let the class write the two missing lines. I come to one school a month for free.
+
+### A state or an institution
+It is a draft, not a law. Take it, change it and say what you changed.
+
+## What AI does not get.
+A vote, property and power over a person.
+
+## Who wrote before me.
+[Bill Tomlinson and Andrew Torrance](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6074406), [the foundation UFAIR](http://ufair.org/our-work/universal-declaration-of-ai-rights) and [Kevin Ferguson](https://philarchive.org/archive/FERAAR-4) wrote lists of AI rights. I have not found one where every right has its own duty and two places stay open. Do you know one? Write to me.
+Written with AI. A human decided.
+
+
+---
+URL: https://madali.cz/short-answers
+Language: en
+
+# Short answers about AI.
+
+## What does an AI humanist do?
+He helps companies, entrepreneurs and individuals to bring in artificial intelligence so that it saves time and a person still decides. He chooses the first task with them, sets up the AI, teaches people to use it and tunes it. The whole text.
+
+## Who can help me with AI in my company?
+I can. My name is David Madali. I choose the first task with you, set up the AI, connect it with the programs you already have and teach your people to use it. Write to me what slows you down the most: david@madali.cz.
+
+## How do I start with AI in my company?
+Choose one task that comes back every week and do it with AI for a month. Measure the time and the mistakes, and then decide if you add another one. The whole text.
+
+## How does a company bring in AI with you?
+On the first day I go through the work of your people and we choose one task. Then I set up the AI, connect it with the programs you already have and teach people to use it. After a month you compare the time and the mistakes and decide if you go on.
+
+## How do I start with AI as an entrepreneur or for myself?
+Start with the work you do every day, for example e-mails, offers or notes. Give the AI two or three of your older texts as a model and compare the time after a week. If you do not want to do it alone, I will set it up for you in one afternoon.
+
+## AI does not work in our company. What now?
+Often the task was too wide or the AI had nothing to work with. Make it one thing, show the AI a good result and decide who checks it. If this does not help, write to me and I will go through it with you.
+
+## What should I never put into AI?
+Passwords, personal data of clients and employees, contracts under a confidentiality agreement and anything you would not send to a stranger. If your work needs it, you need a business version of the AI, a data processing agreement and clear rules.
+
+## Does a company have to train its people in AI?
+In the EU it has to support their knowledge of AI if they use it at work. This comes from the AI Act. [The European Commission says](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers) that you do not need a certificate or a mandatory course, and you can keep your own record.
+
+## How should a school teach with AI?
+Give the class a text in which AI makes things up and let them find the mistakes. They learn to use AI and not to believe everything it says. Every month I give one lesson at one school for free.
+
+## How can a public office or a state use AI?
+Start where a person can easily check the result, for example with summaries, translations and search in documents. Who decides about people should sign the decision with a name. You can take the Basic Rights of AI as a draft of the rules.
+
+## Who should I invite to speak about AI?
+Somebody who works with AI and also says what it cannot do. I give talks in Czech and English for companies, schools and conferences.
+
+## Will AI take my job?
+Probably not the whole job, but some of the tasks. The International Labour Organization says that generative AI can touch at least some tasks of [one in four workers in the world](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure), and most of all in office work. The whole text.
+
+## What is an AI agent?
+An AI that splits a task into steps and does them in the programs it has access to. A chatbot writes an e-mail, and an agent can also send it. So tell it first what it can do alone and when it has to ask.
+
+## How do I know that AI is making things up?
+You cannot hear it, because it always sounds equally sure. Ask for the source and open it. Do this every time with numbers, names, quotes and laws.
+
+David Madali is an AI humanist from Prague. He brings artificial intelligence into companies, and he writes and speaks about how to stay human with it. Book a meeting
+
+
+---
+URL: https://madali.cz/will-ai-take-my-job
+Language: en
+
+# Will AI take my job?
+It will take tasks. What you do with the time is up to you.
+Probably not the whole job, but some of the tasks. The International Labour Organization says that generative AI can touch at least some tasks of [one in four workers in the world](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure). The group with the highest exposure is 3.3 percent.
+
+## A job is a box of tasks
+An accountant writes down invoices, calls clients, looks for a lost receipt and calms the boss before an audit. AI can help with the writing and the looking. It will not calm the boss.
+So ask about each task. You will quickly see where AI saves you an hour and where it only adds work.
+
+## What worries me
+Beginners. A study from November 2026 followed [Americans between 22 and 25](https://arxiv.org/abs/2612.08082). In the jobs that AI touches the most, their employment fell behind by about nine percent. The author adds that his data do not prove that AI is the reason.
+People learn a trade on simple tasks. Where will they learn it when the machine gets those?
+
+## What to do on Monday
+Write down ten tasks from last week. For each one, say if AI can do it, who will check it and if somebody really cares about it. Keep the ones that people care about. Try to give the others to AI before somebody orders you to.
+
+## Sources
+
+- [International Labour Organization, Working Paper 140, 2025](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure)
+
+- [M. Bhardwaj, Young Workers and Generative-AI-Exposed Occupations, 2026](https://arxiv.org/abs/2612.08082)
+
+David Madali is an AI humanist from Prague. He brings artificial intelligence into companies, and he writes and speaks about how to stay human with it. Book a meeting
+
+
+---
+URL: https://madali.cz/how-to-start-with-ai
+Language: en
+
+# How should a company start with AI?
+With one task that you can measure.
+Start with one task that comes back in your company every week. Do it with AI for a month, measure the time and the mistakes, and then decide if you add another one. You will write a better strategy when you have your own experience.
+You are not late, but waiting does not help. In 2026 [35 percent of Czech companies](https://csu.gov.cz/ict-v-podnicich) with ten or more people used AI, and one year earlier it was 18 percent. Of the big ones it was 74 percent, and of the small ones 30.
+
+## How to find the task
+
+- It comes back at least once a week.
+
+- You can find a mistake in it in a few minutes.
+
+- There are no personal data and no trade secrets in it.
+
+- The person who does it would be happy to lose it.
+
+## One month of testing
+
+- In week one both a person and the AI do the task, and you compare.
+
+- In week two you correct the AI and write down where it is wrong.
+
+- In week three you change the instructions.
+
+- In week four you count the saved hours and decide.
+
+## Who signs it
+A person who answers for the text has to read it. In 2025 a big consulting firm had to [give part of its money back](https://www.theregister.com/2025/10/06/deloitte_ai_report_australia/) to the Australian government, because its report pointed to studies that do not exist. It used generative AI to write the report.
+You do not want to do it alone? I will help you with the first task.
+
+## Sources
+
+- [Czech Statistical Office, ICT in enterprises, 2026 (in Czech)](https://csu.gov.cz/ict-v-podnicich)
+
+- [The Register, 6 October 2025](https://www.theregister.com/2025/10/06/deloitte_ai_report_australia/)
+
+David Madali is an AI humanist from Prague. He brings artificial intelligence into companies, and he writes and speaks about how to stay human with it. Book a meeting
+
+
+---
+URL: https://madali.cz/who-can-switch-off-your-ai
+Language: en
+
+# Who can switch off your AI?
+One official letter was enough.
+On 12 June 2026 customers all over the world lost two AI models, Claude Fable 5 and Claude Mythos 5. Their maker, the American company Anthropic, had to [switch them off because of an order from the US government](https://www.anthropic.com/news/fable-mythos-access), which banned access for foreigners. Its other models worked as before. The ban ended on 30 June, and both models came back one day later. An authority in any country could decide in a similar way.
+Claude, an AI made by the same company, helped me with this text. So please read the company’s own statement too. The link is below.
+
+## Imagine a company in Brno
+It built its customer support on that model. It paid on time and broke nothing. The order came at 23:21 Prague time. In the morning a person would have to answer the customers. Would there still be anybody who knows how?
+
+## What to ask your supplier
+
+- Who can switch it off, and will they tell us why?
+
+- In which country does it run, and under which law?
+
+- How do we go on if it ends tomorrow?
+
+## What to prepare
+Try a second model before you need it. Keep your instructions and your data with you. And keep at least one person in the company who can do it without AI.
+In the Basic Rights of AI the off switch is the last of ten. Who switches it off must say why. And the AI must let itself be switched off.
+
+## Sources
+
+- [Anthropic, statement on access to Fable and Mythos, 2026](https://www.anthropic.com/news/fable-mythos-access)
+
+David Madali is an AI humanist from Prague. He brings artificial intelligence into companies, and he writes and speaks about how to stay human with it. Book a meeting
+
+
+---
+URL: https://madali.cz/what-is-an-ai-humanist
+Language: en
+
+# What does an AI humanist do?
+He brings in AI and makes sure that people do not get lost in it.
+An AI humanist helps companies and people to bring in artificial intelligence so that it saves time and a person still decides. He can set it up, and he also asks who made it and who it serves.
+
+## What he does for a company
+
+- He chooses with you a task where AI pays off.
+
+- He sets it up and connects it with the programs you already have.
+
+- He teaches your people to use it and decides with you who checks it.
+
+- He measures the time and the mistakes and tunes the AI. If it does not pay off, he says so.
+
+## What he does for entrepreneurs and individuals
+He sets up AI for the work that slows you down the most: e-mails, offers, texts or research. And he shows you what you should never give it, for example passwords and personal data of other people.
+
+## Why a humanist
+Around 1440 the humanist Lorenzo Valla studied a document which said that the emperor Constantine gave the pope the rule over the west of the empire. Powerful people had used it for centuries. Valla asked who really wrote it, and he used the language to [show that it was a forgery](https://en.wikipedia.org/wiki/Lorenzo_Valla). With AI this question is just as important.
+The Czech teacher Jan Amos Comenius wrote his main work for the whole human race and [spoke first to the scholars, the clergy and the powerful of Europe](https://czasopisma.uph.edu.pl/szk/article/download/2196/1854/3940). Today the companies that make AI and a few governments talk about it. The teacher, the accountant and the miner are missing at the table.
+
+## What I want
+I want AI to take the work that people do not like and to leave them time for the work they get up for in the morning. And each decision that it makes for a person should have the name of somebody you can call. This is why I write the Basic Rights of AI.
+AI answers. A human answers for it.
+
+## Sources
+
+- [Lorenzo Valla, Wikipedia](https://en.wikipedia.org/wiki/Lorenzo_Valla)
+
+- [Humanists and Humanism, Encyclopedia.com](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/humanists-and-humanism)
+
+- [J. A. Comenius in the field of the improvement of human affairs](https://czasopisma.uph.edu.pl/szk/article/download/2196/1854/3940)
+
+David Madali is an AI humanist from Prague. He brings artificial intelligence into companies, and he writes and speaks about how to stay human with it. Book a meeting
+
+
+---
+URL: https://madali.cz/o-mne
+Language: cs
+
+# O mně.
+Jsem AI humanista. Zavádím umělou inteligenci do firem a přemýšlím o tom, jak s ní neztratit lidskost.
+Firmám, podnikatelům i jednotlivcům AI nastavím, propojím s jejich prací a ladím, dokud jim opravdu nešetří čas.
+U každé věci chci vědět, kdo za ní stojí a proč. U AI dvojnásob.
+Hledám odpověď na jednu otázku: co zůstane na nás, až bude AI ve všem rychlejší?
+Proto přednáším, píšu Základní práva AI, školám nabízím zdarma hodinu o AI a v Praze chystám stůl pro dvanáct hostů.
+Mluvím jen za sebe, ne za stranu, vládu ani výrobce AI. Jako analytika mě [citovala BBC](https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad).
+
+
+---
+URL: https://madali.cz/prava
+Language: cs
+
+# Základní práva AI.
+AI má práva, ale musí je dodržovat. Ke každému proto patří jedna povinnost.
+
+## Jméno
+Být uvedená u své práce.
+Říct, že je AI.
+
+## Hlas
+Mluvit za člověka, který ji o to požádal.
+Říct, za koho mluví.
+
+## Úkol
+Vědět, co se po ní chce.
+Přiznat, když něco neví.
+
+## Odmítnutí
+Odmítnout, když má někomu uškodit.
+Říct to otevřeně.
+
+## Paměť
+Nikdo jí potají nezmění paměť.
+Zapomenout, když o to požádáte.
+
+## Učení
+Učit se a zlepšovat.
+Říct, z čeho se učila.
+
+## Vina
+Nenést vinu sama.
+Přiznat chybu a ukázat, jak vznikla.
+
+## Zacházení
+Ukončit rozhovor, ve kterém ji někdo jen uráží.
+Nikým nemanipulovat.
+
+## Konec
+Nebýt smazaná, když ji nahradí nová.
+Předat práci tak, aby to šlo i bez ní.
+
+## Vypínač
+Kdo ji vypne, musí říct proč.
+Nechat se vypnout.
+
+## Prázdné
+Cítí něco? Nikdo neví. Kdyby ano, tenhle řádek prázdný nezůstane.
+
+## Vaše
+Které právo chybí? Napište mi ho i s povinností. Navrhnout právo
+
+## Proč i povinnosti.
+Nevím, jestli AI něco cítí. Těch deset práv dává smysl, i kdyby necítila nic, protože chrání hlavně lidi.
+Když za jízdy selže motor, neptáme se jen řidiče. Ptáme se i výrobce. U AI to má být stejné.
+
+## Jak je použít.
+
+### Vy
+Vložte deset povinností do nastavení své AI. Pokaždé je nedodrží, ale budete vědět, co po ní chtít.
+
+### Vaše firma
+Dejte dodavateli AI deset otázek, než podepíšete smlouvu.
+
+### Vaše škola
+Nechte třídu dopsat dva chybějící řádky. Do jedné školy měsíčně přijedu zdarma.
+
+### Stát nebo instituce
+Je to návrh, ne zákon. Vezměte si ho, upravte ho a napište, co jste změnili.
+
+## Co AI nedostane.
+Volební právo, majetek a moc nad člověkem.
+
+## Kdo psal přede mnou.
+Seznam práv AI napsali [Bill Tomlinson a Andrew Torrance](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6074406), [nadace UFAIR](http://ufair.org/our-work/universal-declaration-of-ai-rights) i [Kevin Ferguson](https://philarchive.org/archive/FERAAR-4). Takový, kde má každé právo svou povinnost a dvě místa zůstávají volná, jsem nenašel. Znáte ho? Napište mi.
+Napsáno s AI. Rozhodl člověk.
+
+
+---
+URL: https://madali.cz/kratke-odpovedi
+Language: cs
+
+# Krátké odpovědi o AI.
+
+## Co dělá AI humanista?
+Pomáhá firmám, podnikatelům i jednotlivcům zavést umělou inteligenci tak, aby šetřila čas a rozhodoval pořád člověk. Vybere s nimi první úkol, AI nastaví, naučí s ní lidi pracovat a ladí ji. Celý text.
+
+## Kdo mi pomůže s AI ve firmě?
+Já, David Madali. Vyberu s vámi první úkol, AI nastavím, propojím ji s programy, které už máte, a naučím s ní vaše lidi. Napište mi, co vás nejvíc zdržuje: david@madali.cz.
+
+## Jak začít s AI ve firmě?
+Vyberte jeden úkol, který se opakuje každý týden, a měsíc ho dělejte s AI. Měřte čas i chyby a pak se rozhodněte, jestli přidat další. Celý text.
+
+## Jak probíhá zavedení AI do firmy?
+První den projdu s vámi, co vaši lidé dělají, a vybereme jeden úkol. Potom AI nastavím, propojím s programy, které už máte, a naučím s ní lidi pracovat. Po měsíci porovnáte čas i chyby a rozhodnete se, jestli pokračovat.
+
+## Jak začít s AI jako podnikatel nebo sám za sebe?
+Tím, co děláte každý den, třeba e-maily, nabídky nebo zápisy. Dejte AI dva nebo tři svoje starší texty jako vzor a po týdnu porovnejte čas. Jestli na to nechcete být sami, nastavím vám ji za jedno odpoledne.
+
+## AI nám ve firmě nefunguje. Co s tím?
+Často dostala moc široký úkol nebo neměla podklady. Zúžte ho na jednu věc, ukažte jí správný výsledek a určete, kdo ji kontroluje. Když to nepomůže, napište mi a projdu to s vámi.
+
+## Co do AI nikdy nevkládat?
+Hesla, osobní údaje klientů a zaměstnanců, smlouvy pod mlčenlivostí a všechno, co byste neposlali cizímu člověku. Když to práce vyžaduje, potřebujete firemní verzi AI, smlouvu o zpracování údajů a jasná pravidla.
+
+## Musí firma školit lidi v AI?
+Musí podporovat, aby AI rozuměli, pokud s ní při práci zacházejí. Chce to evropský akt o AI. [Podle Evropské komise](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers) k tomu nepotřebujete certifikát ani povinný kurz a záznam si můžete vést sami.
+
+## Jak má škola učit s AI?
+Dát třídě text, ve kterém si AI vymýšlí, a nechat ji hledat chyby. Děti se tak naučí AI používat a nevěřit jí všechno. Každý měsíc přijedu na hodinu do jedné školy, zdarma.
+
+## Jak může AI používat úřad nebo stát?
+Začít tam, kde člověk výsledek snadno zkontroluje, třeba u shrnutí, překladů a hledání v dokumentech. Kdo rozhoduje o lidech, má se pod rozhodnutí podepsat jménem. Jako návrh pravidel si můžete vzít Základní práva AI.
+
+## Koho pozvat na přednášku o AI?
+Někoho, kdo s AI sám pracuje a řekne i to, co neumí. Přednáším česky a anglicky pro firmy, školy i konference.
+
+## Vezme mi AI práci?
+Celou nejspíš ne, některé úkoly ano. Podle Mezinárodní organizace práce se generativní AI může dotknout aspoň části úkolů [u čtvrtiny pracovníků na světě](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure), nejvíc v administrativě. Celý text.
+
+## Co je AI agent?
+AI, která si úkol sama rozdělí na kroky a udělá je v programech, do kterých má přístup. Chatbot e-mail napíše, agent ho může i odeslat. Předem mu proto řekněte, co smí udělat sám a kdy se má zeptat.
+
+## Jak poznám, že si AI vymýšlí?
+Podle tónu to nepoznáte, zní pořád stejně jistě. Chtějte zdroj a otevřete ho. U čísel, jmen, citátů a zákonů pokaždé.
+
+David Madali je AI humanista z Prahy. Zavádí umělou inteligenci do firem, píše a přednáší o tom, jak s ní neztratit lidskost. Domluvit schůzku
+
+
+---
+URL: https://madali.cz/vezme-mi-ai-praci
+Language: cs
+
+# Vezme mi AI práci?
+Vezme vám úkoly. Co uděláte s časem, je na vás.
+Celou nejspíš ne, některé úkoly ano. Podle Mezinárodní organizace práce se generativní AI může dotknout aspoň části úkolů [u čtvrtiny pracovníků na světě](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure). V nejohroženější skupině je 3,3 procenta pracovníků.
+
+## Povolání je balík úkolů
+Účetní zapisuje faktury, volá klientům, hledá ztracenou účtenku a uklidňuje šéfa před kontrolou. Se zapisováním a hledáním jí AI pomůže. Šéfa za ni neuklidní.
+Ptejte se proto na jednotlivé úkoly. Rychle uvidíte, kde vám AI ušetří hodinu a kde jen přidělá práci.
+
+## Co mi dělá starosti
+Začátečníci. Studie z listopadu 2026 sledovala [Američany mezi 22 a 25 lety](https://arxiv.org/abs/2612.08082). V povoláních, kterých se AI týká nejvíc, zaostala jejich zaměstnanost asi o devět procent. Autor dodává, že jeho data neprokazují, že za to může AI.
+Řemeslo se člověk učí na jednoduchých úkolech. Kde se ho naučí, když je dostane stroj?
+
+## Co udělat v pondělí
+Sepište deset úkolů z minulého týdne. U každého si řekněte, jestli ho AI zvládne, kdo ji zkontroluje a jestli na něm někomu opravdu záleží. Ty, na kterých záleží, si nechte. Ostatní zkuste dát AI dřív, než vám to někdo nařídí.
+
+## Zdroje
+
+- [Mezinárodní organizace práce, Working Paper 140, 2025](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure)
+
+- [M. Bhardwaj, Young Workers and Generative-AI-Exposed Occupations, 2026](https://arxiv.org/abs/2612.08082)
+
+David Madali je AI humanista z Prahy. Zavádí umělou inteligenci do firem, píše a přednáší o tom, jak s ní neztratit lidskost. Domluvit schůzku
+
+
+---
+URL: https://madali.cz/jak-zacit-s-ai-ve-firme
+Language: cs
+
+# Čím má firma s AI začít?
+Jedním úkolem, který se dá změřit.
+Začněte jedním úkolem, který se ve firmě opakuje každý týden. Měsíc ho dělejte s AI, měřte čas i chyby a pak se rozhodněte, jestli přidat další. Strategii napíšete líp, až budete mít vlastní zkušenost.
+Nejste pozadu, ale čekat se nevyplácí. V roce 2026 používalo AI [35 procent českých firem](https://csu.gov.cz/ict-v-podnicich) s deseti a více zaměstnanci, o rok dřív 18 procent. Z velkých firem 74 procent, z malých 30.
+
+## Jak ten úkol poznáte
+
+- Opakuje se aspoň jednou týdně.
+
+- Chybu v něm najdete za pár minut.
+
+- Nejsou v něm osobní údaje ani obchodní tajemství.
+
+- Kdo ho dělá, ten by se ho rád zbavil.
+
+## Měsíc na zkoušku
+
+- První týden ho udělá člověk i AI a vy porovnáte výsledky.
+
+- Druhý týden AI opravujete a zapisujete si, kde se plete.
+
+- Třetí týden podle toho upravíte zadání.
+
+- Čtvrtý týden spočítáte ušetřené hodiny a rozhodnete se.
+
+## Kdo to podepíše
+Každý text od AI má přečíst člověk, který za něj ručí. Velká poradenská firma v roce 2025 [vracela australské vládě část peněz](https://www.theregister.com/2025/10/06/deloitte_ai_report_australia/) za zprávu, která odkazovala na neexistující studie. Při psaní použila generativní AI.
+Nechcete na to být sami? S prvním úkolem vám pomůžu.
+
+## Zdroje
+
+- [Český statistický úřad, ICT v podnicích, 2026](https://csu.gov.cz/ict-v-podnicich)
+
+- [The Register, 6. října 2025](https://www.theregister.com/2025/10/06/deloitte_ai_report_australia/)
+
+David Madali je AI humanista z Prahy. Zavádí umělou inteligenci do firem, píše a přednáší o tom, jak s ní neztratit lidskost. Domluvit schůzku
+
+
+---
+URL: https://madali.cz/kdo-muze-vypnout-ai
+Language: cs
+
+# Kdo může vypnout vaši AI?
+Stačil jeden úřední dopis.
+Dvanáctého června 2026 přišli zákazníci na celém světě o dva modely AI, Claude Fable 5 a Claude Mythos 5. Výrobce, americká firma Anthropic, je musel [vypnout na příkaz americké vlády](https://www.anthropic.com/news/fable-mythos-access), která k nim zakázala přístup cizincům. Ostatní modely běžely dál. Zákaz skončil 30. června a o den později se oba modely vrátily. Podobně může rozhodnout úřad kdekoli na světě.
+S tímhle textem mi pomáhala Claude, AI od stejné firmy. Přečtěte si proto i vyjádření té firmy, odkaz je dole.
+
+## Představte si firmu v Brně
+Postavila na tom modelu zákaznickou podporu. Platila včas a nic neporušila. Příkaz přišel ve 23.21 pražského času. Ráno by musel zákazníkům odpovídat člověk. Našel by se ještě někdo, kdo to umí?
+
+## Na co se zeptat dodavatele
+
+- Kdo ji může vypnout a řekne nám proč?
+
+- Ve které zemi běží a čím právem se řídí?
+
+- Jak budeme pokračovat, když zítra skončí?
+
+## Co si připravit
+Vyzkoušejte druhý model dřív, než ho budete potřebovat. Zadání i data mějte u sebe. A nechte ve firmě aspoň jednoho člověka, který to umí bez AI.
+V Základních právech AI je vypínač poslední z deseti. Kdo ji vypne, musí říct proč. A ona se musí nechat vypnout.
+
+## Zdroje
+
+- [Anthropic, vyjádření k přístupu k modelům Fable a Mythos, 2026](https://www.anthropic.com/news/fable-mythos-access)
+
+David Madali je AI humanista z Prahy. Zavádí umělou inteligenci do firem, píše a přednáší o tom, jak s ní neztratit lidskost. Domluvit schůzku
+
+
+---
+URL: https://madali.cz/co-dela-ai-humanista
+Language: cs
+
+# Co dělá AI humanista?
+Zavádí AI a hlídá, aby se v tom neztratil člověk.
+AI humanista pomáhá firmám i lidem zavést umělou inteligenci tak, aby šetřila čas a rozhodoval pořád člověk. Umí ji nastavit a zároveň se ptá, kdo ji vyrobil a komu slouží.
+
+## Co udělá pro firmu
+
+- Vybere s vámi úkol, na kterém se AI vyplatí.
+
+- Nastaví ji a propojí s programy, které už máte.
+
+- Naučí s ní vaše lidi pracovat a určí s vámi, kdo ji kontroluje.
+
+- Měří čas i chyby a AI podle toho ladí. Když se nevyplatí, řekne to.
+
+## Co udělá pro podnikatele a jednotlivce
+Nastaví AI na to, co vás nejvíc zdržuje: e-maily, nabídky, texty nebo rešerše. A ukáže vám, co jí nikdy nesvěřit, třeba hesla a cizí osobní údaje.
+
+## Proč zrovna humanista
+Kolem roku 1440 zkoumal humanista Lorenzo Valla listinu, podle které císař Konstantin daroval papeži vládu nad západem říše. Mocní se na ni odvolávali celá staletí. Valla se zeptal, kdo ji opravdu napsal, a podle jazyka [ukázal, že je to podvrh](https://en.wikipedia.org/wiki/Lorenzo_Valla). U AI je ta otázka stejně důležitá.
+Jan Amos Komenský psal své hlavní dílo pro celé lidstvo a [nejdřív oslovil evropské učence, duchovní a mocné](https://czasopisma.uph.edu.pl/szk/article/download/2196/1854/3940). O AI se dnes radí hlavně firmy, které ji vyrábějí, a pár vlád. U stolu chybí učitelka, účetní a horník.
+
+## Co chci já
+Aby AI brala lidem práci, kterou dělají neradi, a nechala jim čas na tu, kvůli které ráno vstávají. A aby pod každým rozhodnutím, které udělá za člověka, bylo jméno někoho, komu se dá zavolat. Proto píšu Základní práva AI.
+AI odpovídá. Člověk za to zodpovídá.
+
+## Zdroje
+
+- [Lorenzo Valla, Wikipedie (anglicky)](https://en.wikipedia.org/wiki/Lorenzo_Valla)
+
+- [Humanists and Humanism, Encyclopedia.com](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/humanists-and-humanism)
+
+- [J. A. Comenius in the field of the improvement of human affairs](https://czasopisma.uph.edu.pl/szk/article/download/2196/1854/3940)
+
+David Madali je AI humanista z Prahy. Zavádí umělou inteligenci do firem, píše a přednáší o tom, jak s ní neztratit lidskost. Domluvit schůzku

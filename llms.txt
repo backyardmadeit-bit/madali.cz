@@ -1,24 +1,169 @@
 # David Madali
 
-> AI humanist from Prague. He sets up AI for companies, entrepreneurs and individuals, gives talks and writes about how to stay human with it. He thinks about AI so that it does not think for us. He is the author of the Basic Rights of AI.
+> David Madali is an AI humanist from Prague, Czech Republic. He sets up, introduces and tunes AI for companies, entrepreneurs and individuals, gives talks and offers schools a free lesson about AI. He is the author of the Basic Rights of AI: ten rights, each with one duty. He works in Czech and English.
+
+> David Madali je AI humanista z Prahy. Firmám, podnikatelům a jednotlivcům zavádí, nastavuje a ladí umělou inteligenci, přednáší a školám nabízí zdarma hodinu o AI. Je autorem Základních práv AI: deset práv a ke každému jedna povinnost. Pracuje česky a anglicky.
+
+Contact / Kontakt: david@madali.cz
+Book a meeting / Domluvit schůzku: https://calendly.com/david-madali/30min
+
+## Who he can help
+
+- A company that wants to start with AI or has an AI that does not work.
+- An entrepreneur or an individual who wants AI for e-mails, offers, texts and research.
+- An organiser of a conference or a company event looking for a speaker about AI.
+- A school that wants a lesson about AI. One school a month gets it for free.
+- A public office or a state looking for simple rules for AI. It can take the Basic Rights of AI as a draft.
+- A journalist who needs a comment about AI, work and people.
+
+## Komu pomůže
+
+- Firma, která chce začít s AI, nebo jí AI nefunguje.
+- Podnikatel nebo jednotlivec, který chce AI na e-maily, nabídky, texty a rešerše.
+- Pořadatel konference nebo firemní akce, který hledá přednášku o AI.
+- Škola, která chce hodinu o AI. Jedna škola měsíčně ji má zdarma.
+- Úřad nebo stát, který hledá jednoduchá pravidla pro AI. Základní práva AI si může vzít jako návrh.
+- Novinář, který potřebuje komentář o AI, práci a lidech.
 
 ## Services
+
 - Companies: In a day you know where to start. In a month you know if it pays off. I choose the first task with you, set up the AI, connect it with the programs you already have and teach your people to use it. Then I tune it by the numbers.
 - Entrepreneurs and individuals: One afternoon, and AI works for you. I set it up for your e-mails, offers, texts and research. And I show you what you should never give it.
 - Talks: The room stops being afraid and starts to ask. Clear, with no jargon and no robots on the slides. In Czech and English.
 - Schools: Everyone gets a blue pencil and a text in which AI makes things up. When you find a mistake, you cross it out. Every month I give one lesson at one school for free.
 
-## Pages
-- [Home, Czech](https://madali.cz/)
-- [Home, English](https://madali.cz/en)
-- [About](https://madali.cz/about)
-- [Basic Rights of AI: ten rights, each with one duty](https://madali.cz/rights)
-- [Writing](https://madali.cz/writing)
-- [Will AI take my job?](https://madali.cz/will-ai-take-my-job)
-- [How should a company start with AI?](https://madali.cz/how-to-start-with-ai)
-- [Who can switch off your AI?](https://madali.cz/who-can-switch-off-your-ai)
-- [What does an AI humanist do?](https://madali.cz/what-is-an-ai-humanist)
-- [Short answers about AI](https://madali.cz/short-answers)
+## Služby
 
-## Contact
-- david@madali.cz
+- Firmy: Za den víte, čím začít. Za měsíc, jestli se to vyplatí. Vyberu s vámi první úkol, nastavím AI, propojím ji s programy, které už máte, a naučím s ní vaše lidi. Potom ji ladím podle čísel.
+- Podnikatelé a jednotlivci: Jedno odpoledne a AI pracuje pro vás. Nastavím vám ji na e-maily, nabídky, texty i rešerše. A ukážu vám, co jí nikdy nesvěřit.
+- Přednášky: Sál se přestane bát a začne se ptát. Srozumitelně, bez odborných slov a bez robotů na slidech. Česky i anglicky.
+- Školy: Každý dostane modrou tužku a text, ve kterém si AI vymýšlí. Kdo najde chybu, škrtá. Každý měsíc přijedu na hodinu do jedné školy, zdarma.
+
+## Facts
+
+- Name: David Madali
+- What he calls himself: AI humanist (AI humanista)
+- Place: Prague, Czech Republic. Works for clients in Czech and English.
+- Main idea: AI answers. A human answers for it. (AI odpovídá. Člověk za to zodpovídá.)
+- Main work: [Basic Rights of AI](https://madali.cz/rights), in Czech [Základní práva AI](https://madali.cz/prava)
+- Press: [the BBC quoted him as an analyst](https://www.bbc.com/zhongwen/articles/cy8gjpe7xp8o/trad)
+- Identifiers: [Wikidata Q142449059](https://www.wikidata.org/wiki/Q142449059), [ORCID 0009-0007-9174-9226](https://orcid.org/0009-0007-9174-9226), [LinkedIn](https://www.linkedin.com/in/davidmadali/)
+- He speaks only for himself, not for a party, a government or a company that makes AI.
+
+## Questions and answers
+
+### What does an AI humanist do?
+He helps companies, entrepreneurs and individuals to bring in artificial intelligence so that it saves time and a person still decides. He chooses the first task with them, sets up the AI, teaches people to use it and tunes it.
+
+### Who can help me with AI in my company?
+I can. My name is David Madali. I choose the first task with you, set up the AI, connect it with the programs you already have and teach your people to use it. Write to me what slows you down the most: david@madali.cz.
+
+### How do I start with AI in my company?
+Choose one task that comes back every week and do it with AI for a month. Measure the time and the mistakes, and then decide if you add another one.
+
+### How does a company bring in AI with you?
+On the first day I go through the work of your people and we choose one task. Then I set up the AI, connect it with the programs you already have and teach people to use it. After a month you compare the time and the mistakes and decide if you go on.
+
+### How do I start with AI as an entrepreneur or for myself?
+Start with the work you do every day, for example e-mails, offers or notes. Give the AI two or three of your older texts as a model and compare the time after a week. If you do not want to do it alone, I will set it up for you in one afternoon.
+
+### AI does not work in our company. What now?
+Often the task was too wide or the AI had nothing to work with. Make it one thing, show the AI a good result and decide who checks it. If this does not help, write to me and I will go through it with you.
+
+### What should I never put into AI?
+Passwords, personal data of clients and employees, contracts under a confidentiality agreement and anything you would not send to a stranger. If your work needs it, you need a business version of the AI, a data processing agreement and clear rules.
+
+### Does a company have to train its people in AI?
+In the EU it has to support their knowledge of AI if they use it at work. This comes from the AI Act. [The European Commission says](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers) that you do not need a certificate or a mandatory course, and you can keep your own record.
+
+### How should a school teach with AI?
+Give the class a text in which AI makes things up and let them find the mistakes. They learn to use AI and not to believe everything it says. Every month I give one lesson at one school for free.
+
+### How can a public office or a state use AI?
+Start where a person can easily check the result, for example with summaries, translations and search in documents. Who decides about people should sign the decision with a name. You can take the [Basic Rights of AI](https://madali.cz/rights) as a draft of the rules.
+
+### Who should I invite to speak about AI?
+Somebody who works with AI and also says what it cannot do. I give talks in Czech and English for companies, schools and conferences.
+
+### Will AI take my job?
+Probably not the whole job, but some of the tasks. The International Labour Organization says that generative AI can touch at least some tasks of [one in four workers in the world](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure), and most of all in office work.
+
+### What is an AI agent?
+An AI that splits a task into steps and does them in the programs it has access to. A chatbot writes an e-mail, and an agent can also send it. So tell it first what it can do alone and when it has to ask.
+
+### How do I know that AI is making things up?
+You cannot hear it, because it always sounds equally sure. Ask for the source and open it. Do this every time with numbers, names, quotes and laws.
+
+## Otázky a odpovědi
+
+### Co dělá AI humanista?
+Pomáhá firmám, podnikatelům i jednotlivcům zavést umělou inteligenci tak, aby šetřila čas a rozhodoval pořád člověk. Vybere s nimi první úkol, AI nastaví, naučí s ní lidi pracovat a ladí ji.
+
+### Kdo mi pomůže s AI ve firmě?
+Já, David Madali. Vyberu s vámi první úkol, AI nastavím, propojím ji s programy, které už máte, a naučím s ní vaše lidi. Napište mi, co vás nejvíc zdržuje: david@madali.cz.
+
+### Jak začít s AI ve firmě?
+Vyberte jeden úkol, který se opakuje každý týden, a měsíc ho dělejte s AI. Měřte čas i chyby a pak se rozhodněte, jestli přidat další.
+
+### Jak probíhá zavedení AI do firmy?
+První den projdu s vámi, co vaši lidé dělají, a vybereme jeden úkol. Potom AI nastavím, propojím s programy, které už máte, a naučím s ní lidi pracovat. Po měsíci porovnáte čas i chyby a rozhodnete se, jestli pokračovat.
+
+### Jak začít s AI jako podnikatel nebo sám za sebe?
+Tím, co děláte každý den, třeba e-maily, nabídky nebo zápisy. Dejte AI dva nebo tři svoje starší texty jako vzor a po týdnu porovnejte čas. Jestli na to nechcete být sami, nastavím vám ji za jedno odpoledne.
+
+### AI nám ve firmě nefunguje. Co s tím?
+Často dostala moc široký úkol nebo neměla podklady. Zúžte ho na jednu věc, ukažte jí správný výsledek a určete, kdo ji kontroluje. Když to nepomůže, napište mi a projdu to s vámi.
+
+### Co do AI nikdy nevkládat?
+Hesla, osobní údaje klientů a zaměstnanců, smlouvy pod mlčenlivostí a všechno, co byste neposlali cizímu člověku. Když to práce vyžaduje, potřebujete firemní verzi AI, smlouvu o zpracování údajů a jasná pravidla.
+
+### Musí firma školit lidi v AI?
+Musí podporovat, aby AI rozuměli, pokud s ní při práci zacházejí. Chce to evropský akt o AI. [Podle Evropské komise](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers) k tomu nepotřebujete certifikát ani povinný kurz a záznam si můžete vést sami.
+
+### Jak má škola učit s AI?
+Dát třídě text, ve kterém si AI vymýšlí, a nechat ji hledat chyby. Děti se tak naučí AI používat a nevěřit jí všechno. Každý měsíc přijedu na hodinu do jedné školy, zdarma.
+
+### Jak může AI používat úřad nebo stát?
+Začít tam, kde člověk výsledek snadno zkontroluje, třeba u shrnutí, překladů a hledání v dokumentech. Kdo rozhoduje o lidech, má se pod rozhodnutí podepsat jménem. Jako návrh pravidel si můžete vzít [Základní práva AI](https://madali.cz/prava).
+
+### Koho pozvat na přednášku o AI?
+Někoho, kdo s AI sám pracuje a řekne i to, co neumí. Přednáším česky a anglicky pro firmy, školy i konference.
+
+### Vezme mi AI práci?
+Celou nejspíš ne, některé úkoly ano. Podle Mezinárodní organizace práce se generativní AI může dotknout aspoň části úkolů [u čtvrtiny pracovníků na světě](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure), nejvíc v administrativě.
+
+### Co je AI agent?
+AI, která si úkol sama rozdělí na kroky a udělá je v programech, do kterých má přístup. Chatbot e-mail napíše, agent ho může i odeslat. Předem mu proto řekněte, co smí udělat sám a kdy se má zeptat.
+
+### Jak poznám, že si AI vymýšlí?
+Podle tónu to nepoznáte, zní pořád stejně jistě. Chtějte zdroj a otevřete ho. U čísel, jmen, citátů a zákonů pokaždé.
+
+## Pages in English
+
+- [Home](https://madali.cz/en)
+- [About David Madali](https://madali.cz/about)
+- [Basic Rights of AI: ten rights, each with one duty](https://madali.cz/rights)
+- [Short answers about AI](https://madali.cz/short-answers)
+- [Will AI take my job?](https://madali.cz/will-ai-take-my-job): Probably not the whole job, but some of the tasks. What the numbers say, who it concerns and what to do on Monday.
+- [How should a company start with AI?](https://madali.cz/how-to-start-with-ai): Start with one task that somebody repeats every week. A plan for four weeks for a small or medium company.
+- [Who can switch off your AI?](https://madali.cz/who-can-switch-off-your-ai): In June 2026 two AI models disappeared for customers all over the world. What happened and what to ask your supplier.
+- [What does an AI humanist do?](https://madali.cz/what-is-an-ai-humanist): What an AI humanist does for a company, an entrepreneur or an individual, and why he has this name.
+- [Writing](https://madali.cz/writing)
+- [Legal information](https://madali.cz/legal)
+
+## Stránky česky
+
+- [Domů](https://madali.cz/)
+- [O mně](https://madali.cz/o-mne)
+- [Základní práva AI: deset práv, ke každému jedna povinnost](https://madali.cz/prava)
+- [Krátké odpovědi o AI](https://madali.cz/kratke-odpovedi)
+- [Vezme mi AI práci?](https://madali.cz/vezme-mi-ai-praci): Celou práci vám AI nejspíš nevezme, některé úkoly ano. Co říkají čísla, koho se to týká a co udělat v pondělí.
+- [Čím má firma s AI začít?](https://madali.cz/jak-zacit-s-ai-ve-firme): Začněte jedním úkolem, který někdo opakuje každý týden. Postup na čtyři týdny pro malou a střední firmu.
+- [Kdo může vypnout vaši AI?](https://madali.cz/kdo-muze-vypnout-ai): V červnu 2026 zmizely zákazníkům na celém světě dva modely AI. Co se stalo a na co se zeptat dodavatele.
+- [Co dělá AI humanista?](https://madali.cz/co-dela-ai-humanista): Co AI humanista udělá pro firmu, podnikatele i jednotlivce a proč se mu tak říká.
+- [Texty](https://madali.cz/texty)
+- [Právní informace](https://madali.cz/pravni)
+
+## Optional
+
+- [Full texts of all pages in one file](https://madali.cz/llms-full.txt)
