@@ -322,7 +322,7 @@ URL: https://madali.cz/what-to-feed-claude
 Language: en
 
 # What does Claude need to know to write like you?
-Tell it five things and add one of your own emails.
+Five sentences and one of your own emails.
 Tell it five things: who you are, who you write to, how you write, what it must not do without you and what to do when it does not know something. Add one of your own emails to show your style. Save it in your personal preferences in the settings or in the project instructions, and you will not have to repeat it.
 
 ## The test
@@ -670,12 +670,12 @@ URL: https://madali.cz/cim-krmit-claude
 Language: cs
 
 # Co má Claude vědět, aby psal jako já?
-Řekněte mu pět věcí a přidejte jeden vlastní e-mail.
+Pět vět a jeden vlastní e-mail.
 Řekněte mu pět věcí: kdo jste, komu píšete, jak píšete, co nesmí udělat bez vás a co má udělat, když něco neví. K popisu stylu přidejte jeden vlastní e-mail. Uložte to do vlastních pokynů v nastavení nebo do pokynů projektu a nemusíte to opakovat.
 
 ## Zkouška
 Vymyslel jsem účetní kancelář v Brně o třech lidech a chtěl e-mail klientům, že do pátku potřebuju doklady za prosinec. Poprvé se zadáním „piš profesionálně a poutavě“. Přišel uhlazený e-mail, jaký by mohl poslat kdokoli.
-Podruhé jsem zadal pět vět a ukázku. E-mail od Claude ten tón převzal: „mrkněte prosím, co máte za prosinec… Stačí vyfotit mobilem.“ Zkoušel jsem to v lednu 2027, po jednom pokusu na každé zadání, takže to berte jako ukázku, ne jako měření.
+Podruhé jsem zadal pět vět a ukázku. E-mail od Clauda ten tón převzal: „mrkněte prosím, co máte za prosinec… Stačí vyfotit mobilem.“ Zkoušel jsem to v lednu 2027, po jednom pokusu na každé zadání, takže to berte jako ukázku, ne jako měření.
 
 ## Pět vět
 
