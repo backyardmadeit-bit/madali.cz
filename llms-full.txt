@@ -84,7 +84,7 @@ Give the supplier of your AI ten questions before you sign.
 ### Your school
 Let the class write the two missing lines. I come to one school a month for free.
 
-### A state or an institution
+### Anyone who wants to continue
 It is a draft, not a law. Take it, change it and say what you changed.
 
 ## What AI does not get.
@@ -130,9 +130,6 @@ On a course with me, online or in person, alone or with your team. You learn on 
 
 ## How should a school teach with AI?
 Give the class a text in which AI makes things up and let them find the mistakes. They learn to use AI and not to believe everything it says. Every month I give one lesson at one school for free.
-
-## How can a public office or a state use AI?
-I can help with the choice and the rules. Start where a person can easily check the result, for example with summaries, translations and search in documents. Who decides about people should sign the decision with a name. You can take the Basic Rights of AI as a draft of the rules.
 
 ## Who should I invite to speak about AI?
 Somebody who works with AI and also says what it cannot do. I give talks in Czech and English for companies, schools and conferences.
@@ -371,7 +368,7 @@ Dejte dodavateli AI deset otázek, než podepíšete smlouvu.
 ### Vaše škola
 Nechte třídu dopsat dva chybějící řádky. Do jedné školy měsíčně přijedu zdarma.
 
-### Stát nebo instituce
+### Kdo chce psát dál
 Je to návrh, ne zákon. Vezměte si ho, upravte ho a napište, co jste změnili.
 
 ## Co AI nedostane.
@@ -417,9 +414,6 @@ Na kurzu se mnou, online i naživo, sám nebo s celým týmem. Učíte se na vla
 
 ## Jak má škola učit s AI?
 Dát třídě text, ve kterém si AI vymýšlí, a nechat ji hledat chyby. Děti se tak naučí AI používat a nevěřit jí všechno. Každý měsíc přijedu na hodinu do jedné školy, zdarma.
-
-## Jak může AI používat úřad nebo stát?
-S výběrem i s pravidly vám pomůžu. Začít se má tam, kde člověk výsledek snadno zkontroluje, třeba u shrnutí, překladů a hledání v dokumentech. Kdo rozhoduje o lidech, má se pod rozhodnutí podepsat jménem. Jako návrh pravidel si můžete vzít Základní práva AI.
 
 ## Koho pozvat na přednášku o AI?
 Někoho, kdo s AI sám pracuje a řekne i to, co neumí. Přednáším česky a anglicky pro firmy, školy i konference.
