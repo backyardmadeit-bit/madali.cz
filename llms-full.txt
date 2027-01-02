@@ -606,19 +606,19 @@ URL: https://madali.cz/co-je-na-ai-nejzajimavejsi
 Language: cs
 
 # Co je na umělé inteligenci nejzajímavější?
-Nejzajímavější na AI je člověk.
-NACA, Kalifornie, 1949. Foto: NASA, volné dílo. Modrá tužka je moje. Pro mě člověk, který ji používá. Stejný nástroj mu jeden úkol urychlí a u druhého ho dovede k chybě. Jak to dopadne, záleží na tom, co nástroji zadá, co po něm zkontroluje a co udělá radši sám.
+Na AI mě nejvíc zajímá člověk.
+NACA, Kalifornie, 1949. Foto: NASA, volné dílo. Modrá tužka je moje. Za mě lidé, kteří ji používají. Stejný nástroj jim jednu práci výrazně usnadní a u jiné je zavede na scestí. Záleží na tom, co mu zadají, co po něm zkontrolují a co si raději udělají sami.
 
-## Když byl computer povolání
-V roce 1949 bylo „computer“ povolání. V kalifornském středisku NACA, předchůdce NASA, přepisovali lidé, většinou ženy, údaje ze zkušebních letů a počítali je na logaritmických pravítkách a kalkulačkách. Dnes tu práci dělá stroj. Otázka, co zůstane na nás, se ale vrací.
-V roce 2023 vědci sledovali [758 konzultantů firmy BCG](https://www.hbs.edu/faculty/publications/64700). U 18 úkolů, které GPT-4 zvládal, udělali lidé s AI o 12 % úkolů víc, byli o čtvrtinu rychlejší a odvedli lepší práci. Pak dostali složitý manažerský úkol, na který model nestačil. S AI ho vyřešili správně o 19 % méně často.
-V roce 2024 vyšel v časopise Nature Human Behaviour [souhrn 106 experimentů](https://www.nature.com/articles/s41562-024-02024-1). Člověk s AI si v průměru vedl lépe než člověk sám. Hůř ale než ten z nich dvou, který byl lepší, když pracoval sám. Pokud byl silnější člověk, spolupráce pomohla. Pokud AI, výsledek se zhoršil. Zahrnuté pokusy končí v polovině roku 2023, dnešní modely v nich nejsou.
+## Když počítal člověk
+Slovo „computer“ kdysi neoznačovalo stroj, ale povolání. V kalifornském středisku úřadu NACA, ze kterého později vznikla NASA, zpracovávali lidé, hlavně ženy, data ze zkušebních letů. Pomáhali si logaritmickým pravítkem a kalkulačkou. Dnes to za ně udělá stroj. Co ale zbude na nás?
+V roce 2023 to vědci zkusili na [758 konzultantech firmy BCG](https://www.hbs.edu/faculty/publications/64700). U 18 úkolů, na které GPT-4 stačil, stihli lidé s ním o 12 % víc úkolů, pracovali asi o čtvrtinu rychleji a odevzdali lepší práci. Potom dostali složitý manažerský úkol, na který model nestačil. Lidé s AI ho vyřešili správně o 19 % méně často než lidé bez ní.
+O rok později vyšel v časopise Nature Human Behaviour [přehled 106 experimentů](https://www.nature.com/articles/s41562-024-02024-1). Dvojice člověka a AI si v průměru vedla lépe než samotný člověk, ale hůře než ten z obou, kdo byl lepší sám. Když byl silnější člověk, AI mu pomohla. Když byla silnější AI, člověk výsledek zhoršil. Pokusy končí v polovině roku 2023, takže dnešní modely v nich nejsou.
 
 ## Kdo u toho sedí
-Proto mě víc než nový model zajímá, kdo u něj sedí. Ví, v čem je sám dobrý? Otevře si zdroj, když mu stroj odpoví sebejistě? U každé věci chci vědět, kdo za ní stojí a proč. U AI dvojnásob.
+Proto mě víc než nejnovější model zajímá, kdo s ním pracuje. Ví, v čem je sám dobrý? Otevře si zdroj, i když stroj odpovídá sebejistě?
 
-## Co udělat zítra
-Zítra si vyberte jeden úkol, který běžně dáváte AI. Udělejte ho jednou sami a oba výsledky porovnejte. Napište si, v čem jste byli lepší vy a v čem ona.
+## Vyzkoušejte si to
+Vyberte si úkol, který běžně dáváte AI, a jednou ho udělejte sami. Oba výsledky porovnejte. Uvidíte, v čem jste lepší vy a v čem ona.
 
 ## Zdroje
 
